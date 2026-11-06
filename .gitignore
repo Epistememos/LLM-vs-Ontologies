@@ -3,3 +3,4 @@ __pycache__/
 cache/
 *.egg-info/
 exp3/h2/stage/
+crossmodel/cache/
