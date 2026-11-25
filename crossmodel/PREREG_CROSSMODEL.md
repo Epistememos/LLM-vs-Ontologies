@@ -101,10 +101,45 @@ Each experiment's own scorer and its own pre-registered primary test, unchanged:
 No API spend: the models run locally. Cost is laptop time, estimated at roughly 10-20 hours per 3B model and about
 twice that per 7B model for the full TEST run.
 
+## Amendment 1 (2026-11-08): hosted models replace the two local 7B models
+
+Written before any answer from the models below existed. Reason: on the 6 GB laptop GPU, long prompts and long retries
+do not fit in GPU memory and run partly on the CPU, so the measured pace put Phase 1 at 5-6 more days and the whole study
+at 7-9 days (see LOG.md). Everything in this pre-registration still applies except what is listed here.
+
+- **Kept:** `llama3.2:3b`, local, as registered (the smallest model and the only fully local one).
+- **Dropped:** the local `qwen2.5:7b` and `mistral:7b`. The 39 `qwen2.5:7b` answers already saved (Experiment 1, B,
+  repeat 1) stay on disk and are reported as such, but are not analysed. `mistral:7b` was never run.
+- **Added, hosted through OpenRouter** (`openrouter_llm.py`): four models from four developers, spanning sizes the laptop
+  cannot run, plus one closed model as a reference:
+
+| Model (OpenRouter id) | Developer | Size | Context | Price, $/M input / output (2026-11-08) |
+|---|---|---|---|---|
+| `meta-llama/llama-3.1-8b-instruct` | Meta | 8B | 131,072 | 0.020 / 0.040 |
+| `mistralai/mistral-small-3.2-24b-instruct` | Mistral AI | 24B | 256,000 | 0.075 / 0.200 |
+| `qwen/qwen-2.5-72b-instruct` | Alibaba | 72B | 32,768 | 0.360 / 0.400 |
+| `openai/gpt-4o-mini` | OpenAI | not published (closed) | 128,000 | 0.150 / 0.600 |
+
+  None of the four has a separate reasoning mode. Hosted builds may run at a different numerical precision from a local
+  4-bit build, so a hosted model counts as its own model, not as a copy of a local one.
+- **Settings:** the same prompts, harnesses, questions, repeats (3), temperature 0, seed 0 and 8,192-token output limit.
+  Requests go only to hosts that support temperature and seed (`provider.require_parameters`); the host that answered
+  and OpenRouter's charge are recorded for every call. Transient network or host errors (429, 5xx, time-outs) are
+  retried with a back-off before the harness sees anything; they are not model retries.
+- **Order:** all conditions for each hosted model (Phase 1 conditions, then A and A3). The hosted runs may proceed
+  while the local `llama3.2:3b` run continues.
+- **Multiplicity rule:** five models (one local, four hosted) × three primary tests = fifteen tests. A single supported
+  or contradicted result is tentative unless the same direction appears for at least two of the five models.
+- **Budget:** about $8.45 with the 1.6× correction (dry-run estimates per model: $0.28, $1.15, $4.27, $2.74), within
+  the $5-10 I approved for this study. The OpenRouter key carries the credit limit.
+
 ## Frozen files (sha256, first 16 hex characters)
 
+`ollama_llm.py` was amended on 2026-11-07 (was `c905115ae3a43cf2`) and 2026-11-09 (was `04b2393e1a229d5f`); `run_crossmodel.py` on 2026-11-08 for hosted models (was `41b44d895c9c8a08`), when `openrouter_llm.py` was added: see LOG.md.
+
 ```
-c905115ae3a43cf2 ollama_llm.py
-41b44d895c9c8a08 run_crossmodel.py
+3f0a1714a99dba08 ollama_llm.py
+00a4a2b1c44a30c3 run_crossmodel.py
+d297afd764487e1c openrouter_llm.py
 1a431f66e631fed5 score_crossmodel.py
 ```

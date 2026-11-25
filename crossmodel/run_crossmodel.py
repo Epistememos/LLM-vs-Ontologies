@@ -1,6 +1,7 @@
-"""run_crossmodel.py - re-run a frozen experiment's questions with an open model served by local Ollama.
+"""run_crossmodel.py - re-run a frozen experiment's questions with another model: a local one served by Ollama
+(e.g. llama3.2:3b) or a hosted one through OpenRouter (any model name with a "/", e.g. qwen/qwen-2.5-72b-instruct).
 
-Nothing frozen is edited: this swaps ollama_llm.call in for exp1's llm.call at runtime and then calls each
+Nothing frozen is edited: this swaps ollama_llm.call or openrouter_llm.call in for exp1's llm.call at runtime and then calls each
 experiment's own harness functions (prompts, tools, sandboxes, retry budget and parsing unchanged). Results are
 written one record at a time to crossmodel/results/<model>/exp<N>/<condition>_r<repeat>_<split>.jsonl, so an
 interrupted run resumes where it stopped. The experiments' own results/ folders are never written.
@@ -20,17 +21,20 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path[:0] = [str(HERE), str(ROOT / "exp1")]
 import ollama_llm  # noqa: E402
+import openrouter_llm  # noqa: E402
+
+client = ollama_llm   # set in main(): openrouter_llm for hosted models
 
 CONDITIONS = {1: ("A", "B", "Bplus", "C"), 2: ("Bplus", "Bplusplus", "C2"), 3: ("A3", "B3", "C3")}
 SINGLE_CALL = {"A", "A3"}   # no retry: one call per question
 
 
 def load_harness(exp):
-    """Import the experiment's harness and point exp1's llm.call at the local model. Returns run(cond, q, k), qs()."""
+    """Import the experiment's harness and point exp1's llm.call at the chosen model. Returns run(cond, q, k), qs()."""
     os.environ.setdefault("ANTHROPIC_API_KEY", "unused-local-model")  # exp2 builds an (unused) client at import
     import llm
     import common
-    llm.call, llm.MODEL = ollama_llm.call, ollama_llm.MODEL
+    llm.call, llm.MODEL = client.call, client.MODEL
     if exp == 1:
         import run_A
         import run_B
@@ -67,12 +71,16 @@ def load_harness(exp):
 
 
 def out_path(model, exp, cond, k, split):
-    return HERE / "results" / ollama_llm._safe(model) / f"exp{exp}" / f"{cond}_r{k}_{split}.jsonl"
+    return HERE / "results" / client._safe(model) / f"exp{exp}" / f"{cond}_r{k}_{split}.jsonl"
 
 
 def dry_run(exp, conds, split, sizes, repeats, questions, system, question_prompt):
-    print(f"model {ollama_llm.MODEL}, context cap {ollama_llm.MAX_CTX:,} tokens, {repeats} repeat(s), split {split}")
-    total = 0
+    hosted = client is openrouter_llm
+    if hosted:
+        price_in, price_out, model_ctx = openrouter_llm.model_info(client.MODEL)
+        client.MAX_CTX = model_ctx
+    print(f"model {client.MODEL}, context cap {client.MAX_CTX:,} tokens, {repeats} repeat(s), split {split}")
+    total, tokens_in = 0, 0.0
     for cond in conds:
         qs = questions(cond, split, sizes)
         calls = len(qs) * (1.0 if cond in SINGLE_CALL else 1.2) * repeats
@@ -80,17 +88,24 @@ def dry_run(exp, conds, split, sizes, repeats, questions, system, question_promp
         print(f"{cond}: {len(qs)} questions, ~{calls:.0f} calls")
         for n in sorted({q['size'] for q in qs}):
             sub = [q for q in qs if q["size"] == n]
-            fits = [ollama_llm.context_for(system(cond, n), [{"role": "user", "content": question_prompt(q)}])
+            fits = [client.context_for(system(cond, n), [{"role": "user", "content": question_prompt(q)}])
                     for q in sub]
             over = sum(f[2] for f in fits)
+            tokens_in += sum(f[1] for f in fits) * (1.0 if cond in SINGLE_CALL else 1.2) * repeats
             print(f"  size {n}: {len(sub)} questions, prompt ~{max(f[1] for f in fits):,} tokens, "
                   f"window {max(f[0] for f in fits):,}" + (f", {over} OVER the cap" if over else ", fits"))
-    print(f"total ~{total:.0f} calls; local model, $0 API cost")
+    if not hosted:
+        print(f"total ~{total:.0f} calls; local model, $0 API cost")
+        return
+    tokens_out = total * 600   # ~550 output tokens per call with Haiku; weaker models run longer (the 1.6x margin)
+    cost = (tokens_in * price_in + tokens_out * price_out) / 1e6
+    print(f"total ~{total:.0f} calls, ~{tokens_in / 1e6:.2f}M input and ~{tokens_out / 1e6:.2f}M output tokens at "
+          f"${price_in:.3f}/${price_out:.3f} per M: ~${cost:.2f}, with the 1.6x correction ${cost * 1.6:.2f}")
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--model", required=True, help="Ollama model name, e.g. qwen2.5:7b")
+    p.add_argument("--model", required=True, help="Ollama name (llama3.2:3b) or OpenRouter id (qwen/qwen-2.5-72b-instruct)")
     p.add_argument("--exp", type=int, required=True, choices=(1, 2, 3))
     p.add_argument("--conditions", nargs="*", help="default: all of the experiment's conditions")
     p.add_argument("--split", default="dev", choices=("dev", "test"))
@@ -101,7 +116,9 @@ def main():
     p.add_argument("--limit", type=int, help="first N questions per condition (smoke tests)")
     p.add_argument("--dry-run", action="store_true", help="count questions and context sizes; call nothing")
     a = p.parse_args()
-    ollama_llm.MODEL, ollama_llm.MAX_CTX = a.model, a.max_ctx
+    global client
+    client = openrouter_llm if "/" in a.model else ollama_llm
+    client.MODEL, ollama_llm.MAX_CTX = a.model, a.max_ctx
     ollama_llm.THINK = {"default": None, "on": True, "off": False}[a.think]
     conds = a.conditions or CONDITIONS[a.exp]
     assert set(conds) <= set(CONDITIONS[a.exp]), f"experiment {a.exp} conditions: {CONDITIONS[a.exp]}"
@@ -109,10 +126,10 @@ def main():
     run, questions, system, question_prompt = load_harness(a.exp)
     if a.dry_run:
         return dry_run(a.exp, conds, a.split, sizes, a.repeats, questions, system, question_prompt)
-    if a.model not in ollama_llm.list_models():
-        sys.exit(f"{a.model} is not pulled into Ollama; run: ollama pull {a.model}")
+    if a.model not in client.list_models():
+        sys.exit(f"{a.model} is not available ({'run: ollama pull ' + a.model if client is ollama_llm else 'not listed on OpenRouter'})")
     for k in range(1, a.repeats + 1):
-        ollama_llm.REPEAT = k
+        client.REPEAT = k
         for cond in conds:
             qs = questions(cond, a.split, sizes)[:a.limit]
             path = out_path(a.model, a.exp, cond, k, a.split)

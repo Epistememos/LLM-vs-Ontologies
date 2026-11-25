@@ -8,11 +8,16 @@ number (each repeat is a fresh call, as in Experiment 3).
 Ollama silently drops the start of a prompt that does not fit its context window, so the window is sized per call
 from the prompt length, capped at MAX_CTX, and any call whose estimated prompt would not fit is flagged
 (context_overflow=True) rather than hidden.
+
+Before each new (uncached) call, the GPU must be below COOL_DOWN_C; if not, the call waits until it is below
+RESUME_C. This only paces the run on a laptop that overheats; it changes no prompt, setting or answer.
 """
 import hashlib
 import json
 import os
+import subprocess
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -25,6 +30,8 @@ MAX_CTX = 32768         # set by run_crossmodel.py (--max-ctx)
 THINK = None            # None: the model's default; True / False: sent as Ollama's "think" option
 HTTP_TIMEOUT_S = 3600   # local generation of a long answer can take minutes on a laptop GPU
 MAX_TOKENS = 8192       # identical to Experiments 1-3
+COOL_DOWN_C = 75        # wait before a new call when the GPU is at or above this temperature ...
+RESUME_C = 65           # ... until it is below this one
 
 
 def approx_tokens(text):
@@ -34,6 +41,27 @@ def approx_tokens(text):
 
 def _safe(name):
     return name.replace(":", "_").replace("/", "_")
+
+
+def gpu_temp():
+    """GPU temperature in degrees C from nvidia-smi, or None if it cannot be read."""
+    try:
+        out = subprocess.run(["nvidia-smi", "--query-gpu=temperature.gpu", "--format=csv,noheader,nounits"],
+                             capture_output=True, text=True, timeout=15).stdout
+        return int(out.split()[0])
+    except (OSError, ValueError, IndexError, subprocess.SubprocessError):
+        return None
+
+
+def cool_down():
+    """Block until the GPU is cool enough to start another call."""
+    t = gpu_temp()
+    if t is None or t < COOL_DOWN_C:
+        return
+    print(f"  GPU at {t} C: pausing until it is below {RESUME_C} C", flush=True)
+    while t is not None and t >= RESUME_C:
+        time.sleep(15)
+        t = gpu_temp()
 
 
 def context_for(system, messages, max_tokens=MAX_TOKENS):
@@ -52,6 +80,7 @@ def call(condition, system, messages, cache_system=False, model=None, max_tokens
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8")) | {"cached": True}
 
+    cool_down()
     num_ctx, est, overflow = context_for(system, messages, max_tokens)
     # keep_alive holds the model in GPU memory between calls, so the laptop GPU is not powered down and up again
     # every few minutes (a power-state change was the suspected cause of a driver crash on the first smoke test).
@@ -63,8 +92,16 @@ def call(condition, system, messages, cache_system=False, model=None, max_tokens
     req = urllib.request.Request(f"{HOST}/api/chat", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
     t0 = time.time()
-    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT_S) as r:
-        resp = json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT_S) as r:
+            resp = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        # Ollama aborts a generation stuck repeating the same tokens and returns HTTP 500 with no text. That is a
+        # runaway answer, so it is recorded as an empty reply (a failed answer), like one that hits the output limit.
+        body = e.read().decode(errors="replace")
+        if e.code != 500 or "repeat limit" not in body:
+            raise
+        resp = {"message": {"content": ""}, "done_reason": "repeat_limit"}
     latency = time.time() - t0
     msg = resp.get("message", {})
     rec = dict(condition=condition, model=model, key=key, repeat=REPEAT, stop_reason=resp.get("done_reason"),

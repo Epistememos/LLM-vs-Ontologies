@@ -1,0 +1,2064 @@
+﻿exp1: 20/20 unchanged (matched as {'raw': 20, 'LF': 0, 'CRLF': 0})
+exp2: 19/19 unchanged (matched as {'raw': 9, 'LF': 10, 'CRLF': 0})
+exp3: 32/32 unchanged (matched as {'raw': 32, 'LF': 0, 'CRLF': 0})
+crossmodel: 4/4 unchanged (matched as {'raw': 4, 'LF': 0, 'CRLF': 0})
+ALL FROZEN FILES UNCHANGED
+===== 2026-11-08T16:48:49 PHASE 1: primary-test conditions
+===== 2026-11-08T16:48:49 mistralai/mistral-small-3.2-24b-instruct exp1 B Bplus C (attempt 1)
+exp1 B repeat 1: 91 to run (0 already done)
+  [1/91] 20-L1-03 3s
+  [2/91] 20-L1-04 3s
+  [3/91] 20-L1-05 3s
+  [4/91] 20-L1-06 3s
+  [5/91] 20-L1-07 4s
+  [6/91] 20-L1-08 3s
+  [7/91] 20-L1-09 3s
+  [8/91] 20-L2-03 2s
+  [9/91] 20-L2-04 4s
+  [10/91] 20-L2-05 3s
+  [11/91] 20-L2-06 3s
+  [12/91] 20-L2-07 2s
+  [13/91] 20-L2-08 3s
+  [14/91] 20-L2-09 4s
+  [15/91] 20-L3-02 5s
+  [16/91] 20-L3-03 8s
+  [17/91] 20-L3-04 7s
+  [18/91] 20-L3-05 5s
+  [19/91] 20-L3-06 4s
+  [20/91] 20-L3-07 2s
+  [21/91] 20-L4-02 2s
+  [22/91] 20-L4-03 9s
+  [23/91] 20-L4-04 5s
+  [24/91] 20-L4-05 4s
+  [25/91] 20-L4-06 6s
+  [26/91] 20-L4-07 9s
+  [27/91] 20-L5-02 8s
+  [28/91] 20-L5-03 3s
+  [29/91] 20-L5-04 4s
+  [30/91] 100-L1-03 3s
+  [31/91] 100-L1-04 2s
+  [32/91] 100-L1-05 3s
+  [33/91] 100-L1-06 5s
+  [34/91] 100-L1-07 4s
+  [35/91] 100-L1-08 2s
+  [36/91] 100-L1-09 4s
+  [37/91] 100-L2-03 4s
+  [38/91] 100-L2-04 2s
+  [39/91] 100-L2-05 4s
+  [40/91] 100-L2-06 3s
+  [41/91] 100-L2-07 3s
+  [42/91] 100-L2-08 2s
+  [43/91] 100-L2-09 4s
+  [44/91] 100-L3-03 8s
+  [45/91] 100-L3-04 3s
+  [46/91] 100-L3-05 3s
+  [47/91] 100-L3-06 3s
+  [48/91] 100-L3-07 9s error: the program raised an error:
+Traceback (most recent call las
+  [49/91] 100-L3-08 9s
+  [50/91] 100-L3-09 3s
+  [51/91] 100-L4-03 4s
+  [52/91] 100-L4-04 2s
+  [53/91] 100-L4-05 4s
+  [54/91] 100-L4-06 6s
+  [55/91] 100-L4-07 4s
+  [56/91] 100-L4-08 4s
+  [57/91] 100-L4-09 9s
+  [58/91] 100-L5-02 4s
+  [59/91] 100-L5-03 3s
+  [60/91] 100-L5-04 7s error: the program raised an error:
+Traceback (most recent call las
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 3s
+  [63/91] 500-L1-05 2s
+  [64/91] 500-L1-06 3s
+  [65/91] 500-L1-07 3s
+  [66/91] 500-L1-08 2s
+  [67/91] 500-L1-09 2s
+  [68/91] 500-L2-03 3s
+  [69/91] 500-L2-04 5s
+  [70/91] 500-L2-05 2s
+  [71/91] 500-L2-06 2s
+  [72/91] 500-L2-07 3s
+  [73/91] 500-L2-08 2s
+  [74/91] 500-L2-09 2s
+  [75/91] 500-L3-03 4s
+  [76/91] 500-L3-04 6s
+  [77/91] 500-L3-05 6s
+  [78/91] 500-L3-06 3s
+  [79/91] 500-L3-07 5s
+  [80/91] 500-L3-08 6s
+  [81/91] 500-L3-09 8s error: the program raised an error:
+Traceback (most recent call las
+  [82/91] 500-L4-03 20s error: the program raised an error:
+Traceback (most recent call las
+  [83/91] 500-L4-04 34s
+  [84/91] 500-L4-05 8s
+  [85/91] 500-L4-06 12s error: the program raised an error:
+Traceback (most recent call las
+  [86/91] 500-L4-07 12s error: the program raised an error:
+~~~~~~~~^^^^^^^^^^^^^^^^^
+  Fil
+  [87/91] 500-L4-08 4s
+  [88/91] 500-L4-09 5s
+  [89/91] 500-L5-02 2s
+  [90/91] 500-L5-03 5s
+  [91/91] 500-L5-04 2s
+exp1 Bplus repeat 1: 91 to run (0 already done)
+  [1/91] 20-L1-03 2s
+  [2/91] 20-L1-04 5s
+  [3/91] 20-L1-05 5s
+  [4/91] 20-L1-06 2s
+  [5/91] 20-L1-07 5s
+  [6/91] 20-L1-08 11s error: the program printed no answer JSON object. Output ended with
+  [7/91] 20-L1-09 3s
+  [8/91] 20-L2-03 4s
+  [9/91] 20-L2-04 4s
+  [10/91] 20-L2-05 4s
+  [11/91] 20-L2-06 4s
+  [12/91] 20-L2-07 2s
+  [13/91] 20-L2-08 4s
+  [14/91] 20-L2-09 2s
+  [15/91] 20-L3-02 5s
+  [16/91] 20-L3-03 3s
+  [17/91] 20-L3-04 6s
+  [18/91] 20-L3-05 6s
+  [19/91] 20-L3-06 8s
+  [20/91] 20-L3-07 5s
+  [21/91] 20-L4-02 2s
+  [22/91] 20-L4-03 9s
+  [23/91] 20-L4-04 3s
+  [24/91] 20-L4-05 13s
+  [25/91] 20-L4-06 10s
+  [26/91] 20-L4-07 7s
+  [27/91] 20-L5-02 6s error: the program raised an error:
+Traceback (most recent call las
+  [28/91] 20-L5-03 4s
+  [29/91] 20-L5-04 5s
+  [30/91] 100-L1-03 4s
+  [31/91] 100-L1-04 4s
+  [32/91] 100-L1-05 1s
+  [33/91] 100-L1-06 2s
+  [34/91] 100-L1-07 2s
+  [35/91] 100-L1-08 2s
+  [36/91] 100-L1-09 4s
+  [37/91] 100-L2-03 3s
+  [38/91] 100-L2-04 4s
+  [39/91] 100-L2-05 2s
+  [40/91] 100-L2-06 2s
+  [41/91] 100-L2-07 2s
+  [42/91] 100-L2-08 4s
+  [43/91] 100-L2-09 3s
+  [44/91] 100-L3-03 5s
+  [45/91] 100-L3-04 7s
+  [46/91] 100-L3-05 3s
+  [47/91] 100-L3-06 4s
+  [48/91] 100-L3-07 7s
+  [49/91] 100-L3-08 5s
+  [50/91] 100-L3-09 6s
+  [51/91] 100-L4-03 8s
+  [52/91] 100-L4-04 5s
+  [53/91] 100-L4-05 13s
+  [54/91] 100-L4-06 9s
+  [55/91] 100-L4-07 5s
+  [56/91] 100-L4-08 11s
+  [57/91] 100-L4-09 10s
+  [58/91] 100-L5-02 2s
+  [59/91] 100-L5-03 7s error: the program raised an error:
+Traceback (most recent call las
+  [60/91] 100-L5-04 12s
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 3s
+  [63/91] 500-L1-05 1s
+  [64/91] 500-L1-06 4s
+  [65/91] 500-L1-07 2s
+  [66/91] 500-L1-08 2s
+  [67/91] 500-L1-09 2s
+  [68/91] 500-L2-03 3s
+  [69/91] 500-L2-04 3s
+  [70/91] 500-L2-05 4s
+  [71/91] 500-L2-06 2s
+  [72/91] 500-L2-07 3s
+  [73/91] 500-L2-08 2s
+  [74/91] 500-L2-09 3s
+  [75/91] 500-L3-03 4s
+  [76/91] 500-L3-04 13s
+  [77/91] 500-L3-05 4s
+  [78/91] 500-L3-06 4s
+  [79/91] 500-L3-07 3s
+  [80/91] 500-L3-08 2s
+  [81/91] 500-L3-09 8s
+  [82/91] 500-L4-03 14s
+  [83/91] 500-L4-04 4s
+  [84/91] 500-L4-05 9s
+  [85/91] 500-L4-06 5s
+  [86/91] 500-L4-07 8s
+  [87/91] 500-L4-08 6s
+  [88/91] 500-L4-09 9s
+  [89/91] 500-L5-02 4s
+  [90/91] 500-L5-03 4s
+  [91/91] 500-L5-04 2s
+exp1 C repeat 1: 91 to run (0 already done)
+  [1/91] 20-L1-03 1s
+  [2/91] 20-L1-04 2s
+  [3/91] 20-L1-05 3s error: the query failed (parse): ParseException: Expected end of te
+  [4/91] 20-L1-06 3s error: the query failed (parse): ParseException: Expected end of te
+  [5/91] 20-L1-07 1s
+  [6/91] 20-L1-08 1s
+  [7/91] 20-L1-09 2s
+  [8/91] 20-L2-03 2s error: the query failed (parse): ParseException: Expected end of te
+  [9/91] 20-L2-04 1s
+  [10/91] 20-L2-05 2s error: the query failed (parse): ParseException: Expected end of te
+  [11/91] 20-L2-06 4s error: the query failed (parse): ParseException: Expected end of te
+  [12/91] 20-L2-07 1s
+  [13/91] 20-L2-08 2s error: the query failed (parse): ParseException: Expected end of te
+  [14/91] 20-L2-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [15/91] 20-L3-02 2s
+  [16/91] 20-L3-03 2s
+  [17/91] 20-L3-04 2s
+  [18/91] 20-L3-05 4s error: the query failed (parse): ParseException: Expected SelectQue
+  [19/91] 20-L3-06 3s
+  [20/91] 20-L3-07 3s
+  [21/91] 20-L4-02 5s error: the query failed (parse): ParseException: Expected end of te
+  [22/91] 20-L4-03 8s
+  [23/91] 20-L4-04 3s
+  [24/91] 20-L4-05 6s
+  [25/91] 20-L4-06 4s
+  [26/91] 20-L4-07 7s error: the query failed (parse): ParseException: Expected end of te
+  [27/91] 20-L5-02 2s
+  [28/91] 20-L5-03 3s error: the query failed (parse): ParseException: Expected SelectQue
+  [29/91] 20-L5-04 9s error: the query failed (parse): ParseException: Expected end of te
+  [30/91] 100-L1-03 1s
+  [31/91] 100-L1-04 2s
+  [32/91] 100-L1-05 1s
+  [33/91] 100-L1-06 2s
+  [34/91] 100-L1-07 2s error: the query failed (parse): ParseException: Expected end of te
+  [35/91] 100-L1-08 2s error: the query failed (parse): ParseException: Expected end of te
+  [36/91] 100-L1-09 2s error: the query failed (parse): ParseException: Expected end of te
+  [37/91] 100-L2-03 2s
+  [38/91] 100-L2-04 2s error: the query failed (parse): ParseException: Expected end of te
+  [39/91] 100-L2-05 2s
+  [40/91] 100-L2-06 2s
+  [41/91] 100-L2-07 3s
+  [42/91] 100-L2-08 2s error: the query failed (parse): ParseException: Expected end of te
+  [43/91] 100-L2-09 1s
+  [44/91] 100-L3-03 0s
+  [45/91] 100-L3-04 1s error: the query failed (parse): ParseException: Expected SelectQue
+  [46/91] 100-L3-05 0s
+  [47/91] 100-L3-06 3s error: the query failed (parse): ParseException: Expected end of te
+  [48/91] 100-L3-07 3s
+  [49/91] 100-L3-08 0s
+  [50/91] 100-L3-09 0s
+  [51/91] 100-L4-03 4s
+  [52/91] 100-L4-04 1s error: the query failed (parse): ParseException: Expected end of te
+  [53/91] 100-L4-05 14s error: the query failed (parse): ParseException: Expected end of te
+  [54/91] 100-L4-06 0s
+  [55/91] 100-L4-07 4s
+  [56/91] 100-L4-08 4s
+  [57/91] 100-L4-09 1s
+  [58/91] 100-L5-02 2s
+  [59/91] 100-L5-03 2s
+  [60/91] 100-L5-04 5s error: the query failed (parse): ParseException: Expected end of te
+  [61/91] 500-L1-03 3s
+  [62/91] 500-L1-04 2s
+  [63/91] 500-L1-05 2s
+  [64/91] 500-L1-06 2s
+  [65/91] 500-L1-07 1s
+  [66/91] 500-L1-08 2s
+  [67/91] 500-L1-09 2s error: the query failed (parse): ParseException: Expected end of te
+  [68/91] 500-L2-03 2s
+  [69/91] 500-L2-04 4s error: the query failed (parse): ParseException: Expected end of te
+  [70/91] 500-L2-05 2s
+  [71/91] 500-L2-06 1s
+  [72/91] 500-L2-07 5s error: the query failed (parse): ParseException: Expected end of te
+  [73/91] 500-L2-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [74/91] 500-L2-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [75/91] 500-L3-03 3s
+  [76/91] 500-L3-04 0s
+  [77/91] 500-L3-05 3s error: the query failed (parse): ParseException: Expected end of te
+  [78/91] 500-L3-06 2s
+  [79/91] 500-L3-07 1s error: the query failed (parse): ParseException: Expected SelectQue
+  [80/91] 500-L3-08 0s
+  [81/91] 500-L3-09 0s
+  [82/91] 500-L4-03 22s
+  [83/91] 500-L4-04 24s
+  [84/91] 500-L4-05 6s error: the query failed (parse): ParseException: Expected end of te
+  [85/91] 500-L4-06 1s
+  [86/91] 500-L4-07 9s
+  [87/91] 500-L4-08 6s
+  [88/91] 500-L4-09 4s
+  [89/91] 500-L5-02 5s
+  [90/91] 500-L5-03 9s
+  [91/91] 500-L5-04 5s
+exp1 B repeat 2: 91 to run (0 already done)
+  [1/91] 20-L1-03 2s
+  [2/91] 20-L1-04 2s
+  [3/91] 20-L1-05 2s
+  [4/91] 20-L1-06 3s
+  [5/91] 20-L1-07 3s
+  [6/91] 20-L1-08 3s
+  [7/91] 20-L1-09 4s
+  [8/91] 20-L2-03 3s
+  [9/91] 20-L2-04 3s
+  [10/91] 20-L2-05 3s
+  [11/91] 20-L2-06 5s
+  [12/91] 20-L2-07 2s
+  [13/91] 20-L2-08 3s
+  [14/91] 20-L2-09 3s
+  [15/91] 20-L3-02 8s
+  [16/91] 20-L3-03 3s
+  [17/91] 20-L3-04 5s
+  [18/91] 20-L3-05 4s
+  [19/91] 20-L3-06 3s
+  [20/91] 20-L3-07 3s
+  [21/91] 20-L4-02 3s
+  [22/91] 20-L4-03 5s
+  [23/91] 20-L4-04 3s
+  [24/91] 20-L4-05 3s
+  [25/91] 20-L4-06 12s
+  [26/91] 20-L4-07 6s
+  [27/91] 20-L5-02 7s error: the program raised an error:
+Traceback (most recent call las
+  [28/91] 20-L5-03 7s
+  [29/91] 20-L5-04 2s
+  [30/91] 100-L1-03 5s
+  [31/91] 100-L1-04 3s
+  [32/91] 100-L1-05 3s
+  [33/91] 100-L1-06 3s
+  [34/91] 100-L1-07 3s
+  [35/91] 100-L1-08 2s
+  [36/91] 100-L1-09 3s
+  [37/91] 100-L2-03 3s
+  [38/91] 100-L2-04 4s
+  [39/91] 100-L2-05 3s
+  [40/91] 100-L2-06 3s
+  [41/91] 100-L2-07 3s
+  [42/91] 100-L2-08 3s
+  [43/91] 100-L2-09 4s
+  [44/91] 100-L3-03 4s
+  [45/91] 100-L3-04 3s
+  [46/91] 100-L3-05 5s
+  [47/91] 100-L3-06 5s
+  [48/91] 100-L3-07 8s
+  [49/91] 100-L3-08 3s
+  [50/91] 100-L3-09 6s
+  [51/91] 100-L4-03 12s
+  [52/91] 100-L4-04 2s
+  [53/91] 100-L4-05 5s
+  [54/91] 100-L4-06 2s
+  [55/91] 100-L4-07 10s
+  [56/91] 100-L4-08 11s
+  [57/91] 100-L4-09 4s
+  [58/91] 100-L5-02 5s
+  [59/91] 100-L5-03 6s error: the program raised an error:
+Traceback (most recent call las
+  [60/91] 100-L5-04 7s error: the program raised an error:
+Traceback (most recent call las
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 2s
+  [63/91] 500-L1-05 1s
+  [64/91] 500-L1-06 2s
+  [65/91] 500-L1-07 3s
+  [66/91] 500-L1-08 2s
+  [67/91] 500-L1-09 5s
+  [68/91] 500-L2-03 2s
+  [69/91] 500-L2-04 2s
+  [70/91] 500-L2-05 4s
+  [71/91] 500-L2-06 2s
+  [72/91] 500-L2-07 2s
+  [73/91] 500-L2-08 4s
+  [74/91] 500-L2-09 4s
+  [75/91] 500-L3-03 3s
+  [76/91] 500-L3-04 2s
+  [77/91] 500-L3-05 9s
+  [78/91] 500-L3-06 4s
+  [79/91] 500-L3-07 2s
+  [80/91] 500-L3-08 7s
+  [81/91] 500-L3-09 7s error: the program raised an error:
+Traceback (most recent call las
+  [82/91] 500-L4-03 12s
+  [83/91] 500-L4-04 6s
+  [84/91] 500-L4-05 6s
+  [85/91] 500-L4-06 10s
+  [86/91] 500-L4-07 5s
+  [87/91] 500-L4-08 10s error: the program raised an error:
+58, in main
+    if not is_servi
+  [88/91] 500-L4-09 10s
+  [89/91] 500-L5-02 2s
+  [90/91] 500-L5-03 2s
+  [91/91] 500-L5-04 2s
+exp1 Bplus repeat 2: 91 to run (0 already done)
+  [1/91] 20-L1-03 2s
+  [2/91] 20-L1-04 3s
+  [3/91] 20-L1-05 3s
+  [4/91] 20-L1-06 3s
+  [5/91] 20-L1-07 1s
+  [6/91] 20-L1-08 1s
+  [7/91] 20-L1-09 3s
+  [8/91] 20-L2-03 5s
+  [9/91] 20-L2-04 4s
+  [10/91] 20-L2-05 2s
+  [11/91] 20-L2-06 3s
+  [12/91] 20-L2-07 2s
+  [13/91] 20-L2-08 2s
+  [14/91] 20-L2-09 2s
+  [15/91] 20-L3-02 4s
+  [16/91] 20-L3-03 3s
+  [17/91] 20-L3-04 3s
+  [18/91] 20-L3-05 3s
+  [19/91] 20-L3-06 4s
+  [20/91] 20-L3-07 7s
+  [21/91] 20-L4-02 4s
+  [22/91] 20-L4-03 6s
+  [23/91] 20-L4-04 5s
+  [24/91] 20-L4-05 13s error: the program raised an error:
+Traceback (most recent call las
+  [25/91] 20-L4-06 10s error: the program raised an error:
+l last):
+  File "C:\Users\YOUDA
+  [26/91] 20-L4-07 10s
+  [27/91] 20-L5-02 6s
+  [28/91] 20-L5-03 7s
+  [29/91] 20-L5-04 4s
+  [30/91] 100-L1-03 4s
+  [31/91] 100-L1-04 2s
+  [32/91] 100-L1-05 1s
+  [33/91] 100-L1-06 4s
+  [34/91] 100-L1-07 5s
+  [35/91] 100-L1-08 2s
+  [36/91] 100-L1-09 2s
+  [37/91] 100-L2-03 5s
+  [38/91] 100-L2-04 5s
+  [39/91] 100-L2-05 3s
+  [40/91] 100-L2-06 4s
+  [41/91] 100-L2-07 5s
+  [42/91] 100-L2-08 2s
+  [43/91] 100-L2-09 5s
+  [44/91] 100-L3-03 3s
+  [45/91] 100-L3-04 3s
+  [46/91] 100-L3-05 4s
+  [47/91] 100-L3-06 3s
+  [48/91] 100-L3-07 7s
+  [49/91] 100-L3-08 3s
+  [50/91] 100-L3-09 3s
+  [51/91] 100-L4-03 14s error: the program raised an error:
+Traceback (most recent call las
+  [52/91] 100-L4-04 2s
+  [53/91] 100-L4-05 8s
+  [54/91] 100-L4-06 5s
+  [55/91] 100-L4-07 5s
+  [56/91] 100-L4-08 23s
+  [57/91] 100-L4-09 5s
+  [58/91] 100-L5-02 2s
+  [59/91] 100-L5-03 4s error: the program raised an error:
+Traceback (most recent call las
+  [60/91] 100-L5-04 6s error: the program raised an error:
+Traceback (most recent call las
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 3s
+  [63/91] 500-L1-05 8s
+  [64/91] 500-L1-06 4s
+  [65/91] 500-L1-07 2s
+  [66/91] 500-L1-08 2s
+  [67/91] 500-L1-09 5s
+  [68/91] 500-L2-03 4s
+  [69/91] 500-L2-04 4s
+  [70/91] 500-L2-05 3s
+  [71/91] 500-L2-06 4s
+  [72/91] 500-L2-07 4s
+  [73/91] 500-L2-08 3s
+  [74/91] 500-L2-09 5s
+  [75/91] 500-L3-03 4s
+  [76/91] 500-L3-04 6s
+  [77/91] 500-L3-05 7s
+  [78/91] 500-L3-06 7s
+  [79/91] 500-L3-07 7s
+  [80/91] 500-L3-08 7s
+  [81/91] 500-L3-09 6s
+  [82/91] 500-L4-03 16s
+  [83/91] 500-L4-04 7s
+  [84/91] 500-L4-05 15s error: the program raised an error:
+Traceback (most recent call las
+  [85/91] 500-L4-06 5s
+  [86/91] 500-L4-07 7s
+  [87/91] 500-L4-08 8s
+  [88/91] 500-L4-09 15s
+  [89/91] 500-L5-02 6s
+  [90/91] 500-L5-03 9s error: the program raised an error:
+Traceback (most recent call las
+  [91/91] 500-L5-04 2s
+exp1 C repeat 2: 91 to run (0 already done)
+  [1/91] 20-L1-03 1s
+  [2/91] 20-L1-04 3s error: the query failed (parse): ParseException: Expected end of te
+  [3/91] 20-L1-05 2s error: the query failed (parse): ParseException: Expected end of te
+  [4/91] 20-L1-06 3s error: the query failed (parse): ParseException: Expected end of te
+  [5/91] 20-L1-07 3s
+  [6/91] 20-L1-08 2s
+  [7/91] 20-L1-09 1s
+  [8/91] 20-L2-03 3s error: the query failed (parse): ParseException: Expected end of te
+  [9/91] 20-L2-04 1s
+  [10/91] 20-L2-05 3s
+  [11/91] 20-L2-06 3s
+  [12/91] 20-L2-07 3s
+  [13/91] 20-L2-08 1s
+  [14/91] 20-L2-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [15/91] 20-L3-02 2s
+  [16/91] 20-L3-03 2s
+  [17/91] 20-L3-04 3s
+  [18/91] 20-L3-05 2s
+  [19/91] 20-L3-06 2s
+  [20/91] 20-L3-07 2s
+  [21/91] 20-L4-02 2s
+  [22/91] 20-L4-03 9s error: the query failed (parse): ParseException: Expected end of te
+  [23/91] 20-L4-04 3s
+  [24/91] 20-L4-05 6s error: the query failed (parse): ParseException: Expected end of te
+  [25/91] 20-L4-06 7s
+  [26/91] 20-L4-07 8s error: the query failed (parse): ParseException: Expected end of te
+  [27/91] 20-L5-02 2s
+  [28/91] 20-L5-03 3s
+  [29/91] 20-L5-04 2s
+  [30/91] 100-L1-03 2s
+  [31/91] 100-L1-04 2s
+  [32/91] 100-L1-05 2s
+  [33/91] 100-L1-06 1s
+  [34/91] 100-L1-07 2s
+  [35/91] 100-L1-08 2s
+  [36/91] 100-L1-09 2s
+  [37/91] 100-L2-03 2s
+  [38/91] 100-L2-04 2s
+  [39/91] 100-L2-05 2s
+  [40/91] 100-L2-06 2s error: the query failed (parse): ParseException: Expected end of te
+  [41/91] 100-L2-07 3s error: the query failed (parse): ParseException: Expected end of te
+  [42/91] 100-L2-08 2s error: the query failed (parse): ParseException: Expected end of te
+  [43/91] 100-L2-09 2s error: the query failed (parse): ParseException: Expected end of te
+  [44/91] 100-L3-03 0s
+  [45/91] 100-L3-04 0s
+  [46/91] 100-L3-05 0s
+  [47/91] 100-L3-06 2s
+  [48/91] 100-L3-07 3s
+  [49/91] 100-L3-08 0s
+  [50/91] 100-L3-09 0s
+  [51/91] 100-L4-03 8s error: the query failed (parse): ParseException: Expected end of te
+  [52/91] 100-L4-04 0s
+  [53/91] 100-L4-05 54s
+  [54/91] 100-L4-06 0s
+  [55/91] 100-L4-07 66s
+  [56/91] 100-L4-08 3s
+  [57/91] 100-L4-09 1s
+  [58/91] 100-L5-02 6s error: the query failed (parse): ParseException: Expected end of te
+  [59/91] 100-L5-03 7s error: the query failed (parse): ParseException: Expected end of te
+  [60/91] 100-L5-04 4s error: the query failed (parse): ParseException: Expected end of te
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 3s error: the query failed (parse): ParseException: Expected end of te
+  [63/91] 500-L1-05 2s
+  [64/91] 500-L1-06 2s
+  [65/91] 500-L1-07 2s error: the query failed (parse): ParseException: Expected end of te
+  [66/91] 500-L1-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [67/91] 500-L1-09 4s
+  [68/91] 500-L2-03 3s
+  [69/91] 500-L2-04 3s
+  [70/91] 500-L2-05 3s
+  [71/91] 500-L2-06 3s
+  [72/91] 500-L2-07 4s error: the query failed (parse): ParseException: Expected end of te
+  [73/91] 500-L2-08 2s
+  [74/91] 500-L2-09 3s
+  [75/91] 500-L3-03 3s
+  [76/91] 500-L3-04 1s
+  [77/91] 500-L3-05 3s
+  [78/91] 500-L3-06 4s
+  [79/91] 500-L3-07 1s
+  [80/91] 500-L3-08 1s
+  [81/91] 500-L3-09 1s
+  [82/91] 500-L4-03 75s
+  [83/91] 500-L4-04 11s
+  [84/91] 500-L4-05 3s
+  [85/91] 500-L4-06 1s error: the query failed (parse): ParseException: Expected end of te
+  [86/91] 500-L4-07 8s error: the query failed (parse): ParseException: Expected end of te
+  [87/91] 500-L4-08 45s
+  [88/91] 500-L4-09 6s error: the query failed (parse): ParseException: Expected end of te
+  [89/91] 500-L5-02 6s error: the query failed (parse): ParseException: Expected end of te
+  [90/91] 500-L5-03 3s
+  [91/91] 500-L5-04 4s error: the query failed (execution): Exception: What do I do with t
+exp1 B repeat 3: 91 to run (0 already done)
+  [1/91] 20-L1-03 2s
+  [2/91] 20-L1-04 3s
+  [3/91] 20-L1-05 4s
+  [4/91] 20-L1-06 4s
+  [5/91] 20-L1-07 2s
+  [6/91] 20-L1-08 2s
+  [7/91] 20-L1-09 6s
+  [8/91] 20-L2-03 3s
+  [9/91] 20-L2-04 3s
+  [10/91] 20-L2-05 2s
+  [11/91] 20-L2-06 4s
+  [12/91] 20-L2-07 3s
+  [13/91] 20-L2-08 2s
+  [14/91] 20-L2-09 2s
+  [15/91] 20-L3-02 3s
+  [16/91] 20-L3-03 8s
+  [17/91] 20-L3-04 3s
+  [18/91] 20-L3-05 4s
+  [19/91] 20-L3-06 3s
+  [20/91] 20-L3-07 5s
+  [21/91] 20-L4-02 7s
+  [22/91] 20-L4-03 11s
+  [23/91] 20-L4-04 7s
+  [24/91] 20-L4-05 11s error: the program raised an error:
+, line 88, in <module>
+    main
+  [25/91] 20-L4-06 8s
+  [26/91] 20-L4-07 8s
+  [27/91] 20-L5-02 6s
+  [28/91] 20-L5-03 2s
+  [29/91] 20-L5-04 5s
+  [30/91] 100-L1-03 2s
+  [31/91] 100-L1-04 5s
+  [32/91] 100-L1-05 2s
+  [33/91] 100-L1-06 2s
+  [34/91] 100-L1-07 2s
+  [35/91] 100-L1-08 2s
+  [36/91] 100-L1-09 4s
+  [37/91] 100-L2-03 5s
+  [38/91] 100-L2-04 4s
+  [39/91] 100-L2-05 4s
+  [40/91] 100-L2-06 4s
+  [41/91] 100-L2-07 4s
+  [42/91] 100-L2-08 4s
+  [43/91] 100-L2-09 4s
+  [44/91] 100-L3-03 4s
+  [45/91] 100-L3-04 3s
+  [46/91] 100-L3-05 3s
+  [47/91] 100-L3-06 6s
+  [48/91] 100-L3-07 9s error: the program raised an error:
+0\main.py", line 54, in <module
+  [49/91] 100-L3-08 3s
+  [50/91] 100-L3-09 8s
+  [51/91] 100-L4-03 3s
+  [52/91] 100-L4-04 3s
+  [53/91] 100-L4-05 7s
+  [54/91] 100-L4-06 7s
+  [55/91] 100-L4-07 5s
+  [56/91] 100-L4-08 12s
+  [57/91] 100-L4-09 5s
+  [58/91] 100-L5-02 3s
+  [59/91] 100-L5-03 3s
+  [60/91] 100-L5-04 3s
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 3s
+  [63/91] 500-L1-05 2s
+  [64/91] 500-L1-06 3s
+  [65/91] 500-L1-07 4s
+  [66/91] 500-L1-08 4s
+  [67/91] 500-L1-09 3s
+  [68/91] 500-L2-03 3s
+  [69/91] 500-L2-04 4s
+  [70/91] 500-L2-05 3s
+  [71/91] 500-L2-06 3s
+  [72/91] 500-L2-07 6s
+  [73/91] 500-L2-08 4s
+  [74/91] 500-L2-09 4s
+  [75/91] 500-L3-03 3s
+  [76/91] 500-L3-04 5s
+  [77/91] 500-L3-05 3s
+  [78/91] 500-L3-06 7s
+  [79/91] 500-L3-07 3s
+  [80/91] 500-L3-08 6s
+  [81/91] 500-L3-09 16s
+  [82/91] 500-L4-03 4s
+  [83/91] 500-L4-04 5s
+  [84/91] 500-L4-05 7s
+  [85/91] 500-L4-06 11s
+  [86/91] 500-L4-07 14s error: the program raised an error:
+ File "<class 'networkx.utils.d
+  [87/91] 500-L4-08 11s
+  [88/91] 500-L4-09 11s
+  [89/91] 500-L5-02 2s
+  [90/91] 500-L5-03 6s error: the program raised an error:
+Traceback (most recent call las
+  [91/91] 500-L5-04 6s
+exp1 Bplus repeat 3: 91 to run (0 already done)
+  [1/91] 20-L1-03 5s
+  [2/91] 20-L1-04 2s
+  [3/91] 20-L1-05 3s
+  [4/91] 20-L1-06 4s
+  [5/91] 20-L1-07 4s
+  [6/91] 20-L1-08 1s
+  [7/91] 20-L1-09 6s
+  [8/91] 20-L2-03 2s
+  [9/91] 20-L2-04 3s
+  [10/91] 20-L2-05 6s
+  [11/91] 20-L2-06 3s
+  [12/91] 20-L2-07 2s
+  [13/91] 20-L2-08 4s
+  [14/91] 20-L2-09 2s
+  [15/91] 20-L3-02 2s
+  [16/91] 20-L3-03 6s
+  [17/91] 20-L3-04 5s
+  [18/91] 20-L3-05 6s
+  [19/91] 20-L3-06 7s
+  [20/91] 20-L3-07 4s
+  [21/91] 20-L4-02 2s
+  [22/91] 20-L4-03 7s
+  [23/91] 20-L4-04 7s
+  [24/91] 20-L4-05 4s
+  [25/91] 20-L4-06 11s error: the program raised an error:
+Traceback (most recent call las
+  [26/91] 20-L4-07 6s
+  [27/91] 20-L5-02 5s
+  [28/91] 20-L5-03 8s
+  [29/91] 20-L5-04 2s
+  [30/91] 100-L1-03 3s
+  [31/91] 100-L1-04 3s
+  [32/91] 100-L1-05 4s
+  [33/91] 100-L1-06 3s
+  [34/91] 100-L1-07 2s
+  [35/91] 100-L1-08 4s
+  [36/91] 100-L1-09 2s
+  [37/91] 100-L2-03 3s
+  [38/91] 100-L2-04 3s
+  [39/91] 100-L2-05 4s
+  [40/91] 100-L2-06 4s
+  [41/91] 100-L2-07 3s
+  [42/91] 100-L2-08 3s
+  [43/91] 100-L2-09 3s
+  [44/91] 100-L3-03 4s
+  [45/91] 100-L3-04 3s
+  [46/91] 100-L3-05 5s
+  [47/91] 100-L3-06 3s
+  [48/91] 100-L3-07 3s
+  [49/91] 100-L3-08 8s
+  [50/91] 100-L3-09 5s
+  [51/91] 100-L4-03 8s
+  [52/91] 100-L4-04 4s
+  [53/91] 100-L4-05 7s
+  [54/91] 100-L4-06 7s
+  [55/91] 100-L4-07 5s
+  [56/91] 100-L4-08 4s
+  [57/91] 100-L4-09 8s
+  [58/91] 100-L5-02 4s
+  [59/91] 100-L5-03 8s error: the program raised an error:
+Traceback (most recent call las
+  [60/91] 100-L5-04 7s error: the program raised an error:
+Traceback (most recent call las
+  [61/91] 500-L1-03 1s
+  [62/91] 500-L1-04 4s
+  [63/91] 500-L1-05 4s
+  [64/91] 500-L1-06 3s
+  [65/91] 500-L1-07 2s
+  [66/91] 500-L1-08 2s
+  [67/91] 500-L1-09 2s
+  [68/91] 500-L2-03 4s
+  [69/91] 500-L2-04 4s
+  [70/91] 500-L2-05 3s
+  [71/91] 500-L2-06 2s
+  [72/91] 500-L2-07 4s
+  [73/91] 500-L2-08 41s
+  [74/91] 500-L2-09 11s
+  [75/91] 500-L3-03 1741s
+  [76/91] 500-L3-04 4s
+  [77/91] 500-L3-05 6s
+  [78/91] 500-L3-06 5s
+  [79/91] 500-L3-07 3s
+  [80/91] 500-L3-08 3s
+  [81/91] 500-L3-09 2s
+  [82/91] 500-L4-03 8s
+  [83/91] 500-L4-04 5s
+  [84/91] 500-L4-05 5s
+  [85/91] 500-L4-06 9s
+  [86/91] 500-L4-07 9s
+  [87/91] 500-L4-08 5s
+  [88/91] 500-L4-09 5s
+  [89/91] 500-L5-02 3s
+  [90/91] 500-L5-03 3s
+  [91/91] 500-L5-04 3s
+exp1 C repeat 3: 91 to run (0 already done)
+  [1/91] 20-L1-03 2s
+  [2/91] 20-L1-04 2s
+  [3/91] 20-L1-05 4s error: the query failed (parse): ParseException: Expected end of te
+  [4/91] 20-L1-06 2s
+  [5/91] 20-L1-07 5s
+  [6/91] 20-L1-08 3s
+  [7/91] 20-L1-09 2s
+  [8/91] 20-L2-03 5s
+  [9/91] 20-L2-04 3s
+  [10/91] 20-L2-05 3s
+  [11/91] 20-L2-06 3s error: the query failed (parse): ParseException: Expected end of te
+  [12/91] 20-L2-07 4s error: the query failed (parse): ParseException: Expected end of te
+  [13/91] 20-L2-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [14/91] 20-L2-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [15/91] 20-L3-02 3s
+  [16/91] 20-L3-03 6s error: the query failed (parse): ParseException: Expected SelectQue
+  [17/91] 20-L3-04 5s
+  [18/91] 20-L3-05 4s
+  [19/91] 20-L3-06 3s
+  [20/91] 20-L3-07 2s
+  [21/91] 20-L4-02 2s
+  [22/91] 20-L4-03 4s
+  [23/91] 20-L4-04 6s error: the query failed (parse): ParseException: Expected end of te
+  [24/91] 20-L4-05 7s
+  [25/91] 20-L4-06 5s
+  [26/91] 20-L4-07 4s
+  [27/91] 20-L5-02 3s
+  [28/91] 20-L5-03 20s
+  [29/91] 20-L5-04 3s
+  [30/91] 100-L1-03 2s
+  [31/91] 100-L1-04 6s
+  [32/91] 100-L1-05 6s
+  [33/91] 100-L1-06 4s error: the query failed (parse): ParseException: Expected end of te
+  [34/91] 100-L1-07 3s error: the query failed (parse): ParseException: Expected end of te
+  [35/91] 100-L1-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [36/91] 100-L1-09 5s
+  [37/91] 100-L2-03 5s
+  [38/91] 100-L2-04 5s
+  [39/91] 100-L2-05 3s
+  [40/91] 100-L2-06 9s
+  [41/91] 100-L2-07 4s error: the query failed (parse): ParseException: Expected end of te
+  [42/91] 100-L2-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [43/91] 100-L2-09 2s
+  [44/91] 100-L3-03 1s
+  [45/91] 100-L3-04 1s
+  [46/91] 100-L3-05 1s
+  [47/91] 100-L3-06 5s error: the query failed (parse): ParseException: Expected end of te
+  [48/91] 100-L3-07 8s
+  [49/91] 100-L3-08 1s
+  [50/91] 100-L3-09 1s error: the query failed (parse): ParseException: Expected SelectQue
+  [51/91] 100-L4-03 19s
+  [52/91] 100-L4-04 1s
+  [53/91] 100-L4-05 5s
+  [54/91] 100-L4-06 2s error: the query failed (parse): ParseException: Expected end of te
+  [55/91] 100-L4-07 4s
+  [56/91] 100-L4-08 3s
+  [57/91] 100-L4-09 7s
+  [58/91] 100-L5-02 9s error: the query failed (parse): ParseException: Expected end of te
+  [59/91] 100-L5-03 3s
+  [60/91] 100-L5-04 15s error: the query failed (parse): ParseException: Expected end of te
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 4s error: the query failed (parse): ParseException: Expected end of te
+  [63/91] 500-L1-05 2s
+  [64/91] 500-L1-06 5s
+  [65/91] 500-L1-07 2s
+  [66/91] 500-L1-08 4s
+  [67/91] 500-L1-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [68/91] 500-L2-03 2s
+  [69/91] 500-L2-04 2s
+  [70/91] 500-L2-05 3s error: the query failed (parse): ParseException: Expected end of te
+  [71/91] 500-L2-06 6s
+  [72/91] 500-L2-07 2s
+  [73/91] 500-L2-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [74/91] 500-L2-09 4s error: the query failed (parse): ParseException: Expected end of te
+  [75/91] 500-L3-03 2s
+  [76/91] 500-L3-04 1s
+  [77/91] 500-L3-05 4s error: the query failed (parse): ParseException: Expected end of te
+  [78/91] 500-L3-06 5s error: the query failed (parse): ParseException: Expected end of te
+  [79/91] 500-L3-07 1s
+  [80/91] 500-L3-08 1s
+  [81/91] 500-L3-09 1s
+  [82/91] 500-L4-03 16s
+  [83/91] 500-L4-04 123s error: the query failed (timeout): query timed out after 60 s
+  [84/91] 500-L4-05 4s
+  [85/91] 500-L4-06 2s
+  [86/91] 500-L4-07 6s error: the query failed (parse): ParseException: Expected end of te
+  [87/91] 500-L4-08 28s
+  [88/91] 500-L4-09 7s error: the query failed (parse): ParseException: Expected end of te
+  [89/91] 500-L5-02 5s error: the query failed (execution): Exception: Weird - _eval got a
+  [90/91] 500-L5-03 11s error: the query failed (parse): ParseException: Expected end of te
+  [91/91] 500-L5-04 5s error: the query failed (execution): Exception: Weird - _eval got a
+===== 2026-11-08T18:22:56 mistralai/mistral-small-3.2-24b-instruct exp1 attempt 1 finished (exit 0)
+===== 2026-11-08T18:22:56 mistralai/mistral-small-3.2-24b-instruct exp2 Bplus Bplusplus C2 (attempt 1)
+exp2 Bplus repeat 1: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 14s error: the program raised an error:
+Traceback (most recent call las
+  [2/51] e2-20-L4-07 4s
+  [3/51] e2-20-L4-08 4s
+  [4/51] e2-20-L4-09 4s
+  [5/51] e2-20-L4-10 8s
+  [6/51] e2-20-L4-11 5s
+  [7/51] e2-20-L4-12 9s
+  [8/51] e2-20-L4-13 4s
+  [9/51] e2-20-L4-14 9s
+  [10/51] e2-20-L4-15 4s
+  [11/51] e2-20-L4-16 7s
+  [12/51] e2-20-L4-17 4s
+  [13/51] e2-20-L4-18 6s
+  [14/51] e2-20-L4-19 5s
+  [15/51] e2-20-L4-20 8s
+  [16/51] e2-20-L4-21 5s
+  [17/51] e2-20-L4-22 3s
+  [18/51] e2-100-L4-06 4s
+  [19/51] e2-100-L4-07 4s
+  [20/51] e2-100-L4-08 11s error: the program raised an error:
+sers\YOUDAS~1\AppData\Local\Tem
+  [21/51] e2-100-L4-09 3s
+  [22/51] e2-100-L4-10 4s
+  [23/51] e2-100-L4-11 4s
+  [24/51] e2-100-L4-12 5s
+  [25/51] e2-100-L4-13 3s
+  [26/51] e2-100-L4-14 5s
+  [27/51] e2-100-L4-15 5s
+  [28/51] e2-100-L4-16 5s
+  [29/51] e2-100-L4-17 4s
+  [30/51] e2-100-L4-18 5s
+  [31/51] e2-100-L4-19 4s
+  [32/51] e2-100-L4-20 8s
+  [33/51] e2-100-L4-21 5s
+  [34/51] e2-100-L4-22 7s
+  [35/51] e2-500-L4-06 4s
+  [36/51] e2-500-L4-07 5s
+  [37/51] e2-500-L4-08 4s
+  [38/51] e2-500-L4-09 8s
+  [39/51] e2-500-L4-10 9s
+  [40/51] e2-500-L4-11 5s
+  [41/51] e2-500-L4-12 3s
+  [42/51] e2-500-L4-13 7s
+  [43/51] e2-500-L4-14 13s
+  [44/51] e2-500-L4-15 10s
+  [45/51] e2-500-L4-16 3s
+  [46/51] e2-500-L4-17 5s
+  [47/51] e2-500-L4-18 21s
+  [48/51] e2-500-L4-19 5s
+  [49/51] e2-500-L4-20 4s
+  [50/51] e2-500-L4-21 10s
+  [51/51] e2-500-L4-22 3s
+exp2 Bplusplus repeat 1: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 2s
+  [2/51] e2-20-L4-07 1s
+  [3/51] e2-20-L4-08 3s error: the program printed no answer JSON object. Output ended with
+  [4/51] e2-20-L4-09 2s
+  [5/51] e2-20-L4-10 1s
+  [6/51] e2-20-L4-11 3s
+  [7/51] e2-20-L4-12 1s
+  [8/51] e2-20-L4-13 2s
+  [9/51] e2-20-L4-14 2s
+  [10/51] e2-20-L4-15 2s
+  [11/51] e2-20-L4-16 2s
+  [12/51] e2-20-L4-17 3s
+  [13/51] e2-20-L4-18 2s
+  [14/51] e2-20-L4-19 4s
+  [15/51] e2-20-L4-20 2s
+  [16/51] e2-20-L4-21 1s
+  [17/51] e2-20-L4-22 8s error: the program printed no answer JSON object. Output ended with
+  [18/51] e2-100-L4-06 2s
+  [19/51] e2-100-L4-07 2s
+  [20/51] e2-100-L4-08 1s
+  [21/51] e2-100-L4-09 3s
+  [22/51] e2-100-L4-10 4s
+  [23/51] e2-100-L4-11 1s
+  [24/51] e2-100-L4-12 1s
+  [25/51] e2-100-L4-13 5s
+  [26/51] e2-100-L4-14 4s
+  [27/51] e2-100-L4-15 4s
+  [28/51] e2-100-L4-16 2s
+  [29/51] e2-100-L4-17 4s
+  [30/51] e2-100-L4-18 3s
+  [31/51] e2-100-L4-19 3s
+  [32/51] e2-100-L4-20 2s
+  [33/51] e2-100-L4-21 3s
+  [34/51] e2-100-L4-22 1s
+  [35/51] e2-500-L4-06 1s
+  [36/51] e2-500-L4-07 3s error: the program printed no answer JSON object. Output ended with
+  [37/51] e2-500-L4-08 1s
+  [38/51] e2-500-L4-09 2s
+  [39/51] e2-500-L4-10 9s
+  [40/51] e2-500-L4-11 1s
+  [41/51] e2-500-L4-12 7s
+  [42/51] e2-500-L4-13 4s
+  [43/51] e2-500-L4-14 6s error: the program printed no answer JSON object. Output ended with
+  [44/51] e2-500-L4-15 1s
+  [45/51] e2-500-L4-16 5s
+  [46/51] e2-500-L4-17 1s
+  [47/51] e2-500-L4-18 7s error: the program printed no answer JSON object. Output ended with
+  [48/51] e2-500-L4-19 3s
+  [49/51] e2-500-L4-20 3s
+  [50/51] e2-500-L4-21 3s
+  [51/51] e2-500-L4-22 6s
+exp2 C2 repeat 1: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 2s
+  [2/51] e2-20-L4-07 2s
+  [3/51] e2-20-L4-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [4/51] e2-20-L4-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [5/51] e2-20-L4-10 2s
+  [6/51] e2-20-L4-11 6s
+  [7/51] e2-20-L4-12 1s
+  [8/51] e2-20-L4-13 4s
+  [9/51] e2-20-L4-14 3s error: the query failed (parse): ParseException: Expected SelectQue
+  [10/51] e2-20-L4-15 3s error: the query failed (parse): ParseException: Expected end of te
+  [11/51] e2-20-L4-16 2s
+  [12/51] e2-20-L4-17 4s
+  [13/51] e2-20-L4-18 2s
+  [14/51] e2-20-L4-19 3s error: the query failed (parse): ParseException: Expected end of te
+  [15/51] e2-20-L4-20 5s
+  [16/51] e2-20-L4-21 3s error: the query failed (parse): ParseException: Expected end of te
+  [17/51] e2-20-L4-22 4s error: the query failed (parse): ParseException: Expected end of te
+  [18/51] e2-100-L4-06 2s
+  [19/51] e2-100-L4-07 2s
+  [20/51] e2-100-L4-08 1s
+  [21/51] e2-100-L4-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [22/51] e2-100-L4-10 4s error: the query failed (parse): ParseException: Expected end of te
+  [23/51] e2-100-L4-11 2s
+  [24/51] e2-100-L4-12 2s
+  [25/51] e2-100-L4-13 5s error: the query failed (parse): ParseException: Expected end of te
+  [26/51] e2-100-L4-14 6s
+  [27/51] e2-100-L4-15 3s error: the query failed (parse): ParseException: Expected end of te
+  [28/51] e2-100-L4-16 2s
+  [29/51] e2-100-L4-17 2s
+  [30/51] e2-100-L4-18 2s
+  [31/51] e2-100-L4-19 2s
+  [32/51] e2-100-L4-20 1s
+  [33/51] e2-100-L4-21 1s error: the query failed (parse): ParseException: Expected end of te
+  [34/51] e2-100-L4-22 3s error: the query failed (parse): ParseException: Expected end of te
+  [35/51] e2-500-L4-06 3s
+  [36/51] e2-500-L4-07 2s
+  [37/51] e2-500-L4-08 3s error: the query failed (parse): ParseException: Expected end of te
+  [38/51] e2-500-L4-09 2s
+  [39/51] e2-500-L4-10 6s
+  [40/51] e2-500-L4-11 2s
+  [41/51] e2-500-L4-12 8s error: the query failed (parse): ParseException: Expected end of te
+  [42/51] e2-500-L4-13 3s error: the query failed (parse): ParseException: Expected end of te
+  [43/51] e2-500-L4-14 1s
+  [44/51] e2-500-L4-15 2s
+  [45/51] e2-500-L4-16 1s error: the query failed (parse): ParseException: Expected end of te
+  [46/51] e2-500-L4-17 3s error: the query failed (parse): ParseException: Expected end of te
+  [47/51] e2-500-L4-18 1s error: the query failed (parse): ParseException: Expected end of te
+  [48/51] e2-500-L4-19 3s
+  [49/51] e2-500-L4-20 2s
+  [50/51] e2-500-L4-21 3s
+  [51/51] e2-500-L4-22 4s error: the query failed (parse): ParseException: Expected end of te
+exp2 Bplus repeat 2: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 34s error: the program raised an error:
+['type'] in ['Service', 'Custom
+  [2/51] e2-20-L4-07 13s
+  [3/51] e2-20-L4-08 4s
+  [4/51] e2-20-L4-09 3s
+  [5/51] e2-20-L4-10 11s error: the program raised an error:
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+  Fi
+  [6/51] e2-20-L4-11 16s
+  [7/51] e2-20-L4-12 5s
+  [8/51] e2-20-L4-13 8s
+  [9/51] e2-20-L4-14 12s
+  [10/51] e2-20-L4-15 4s
+  [11/51] e2-20-L4-16 4s
+  [12/51] e2-20-L4-17 7s
+  [13/51] e2-20-L4-18 5s
+  [14/51] e2-20-L4-19 6s
+  [15/51] e2-20-L4-20 19s error: the program raised an error:
+Traceback (most recent call las
+  [16/51] e2-20-L4-21 5s
+  [17/51] e2-20-L4-22 2s
+  [18/51] e2-100-L4-06 6s
+  [19/51] e2-100-L4-07 26s
+  [20/51] e2-100-L4-08 5s
+  [21/51] e2-100-L4-09 3s
+  [22/51] e2-100-L4-10 4s
+  [23/51] e2-100-L4-11 10s
+  [24/51] e2-100-L4-12 3s
+  [25/51] e2-100-L4-13 7s
+  [26/51] e2-100-L4-14 8s
+  [27/51] e2-100-L4-15 9s
+  [28/51] e2-100-L4-16 11s
+  [29/51] e2-100-L4-17 9s
+  [30/51] e2-100-L4-18 12s
+  [31/51] e2-100-L4-19 4s
+  [32/51] e2-100-L4-20 17s
+  [33/51] e2-100-L4-21 7s
+  [34/51] e2-100-L4-22 16s
+  [35/51] e2-500-L4-06 6s
+  [36/51] e2-500-L4-07 5s
+  [37/51] e2-500-L4-08 5s
+  [38/51] e2-500-L4-09 7s
+  [39/51] e2-500-L4-10 7s
+  [40/51] e2-500-L4-11 5s
+  [41/51] e2-500-L4-12 3s
+  [42/51] e2-500-L4-13 4s
+  [43/51] e2-500-L4-14 18s error: the program raised an error:
+Traceback (most recent call las
+  [44/51] e2-500-L4-15 8s
+  [45/51] e2-500-L4-16 3s
+  [46/51] e2-500-L4-17 7s
+  [47/51] e2-500-L4-18 5s
+  [48/51] e2-500-L4-19 5s
+  [49/51] e2-500-L4-20 7s
+  [50/51] e2-500-L4-21 7s
+  [51/51] e2-500-L4-22 4s
+exp2 Bplusplus repeat 2: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 4s error: the program printed no answer JSON object. Output ended with
+  [2/51] e2-20-L4-07 3s
+  [3/51] e2-20-L4-08 1s
+  [4/51] e2-20-L4-09 3s error: the program printed no answer JSON object. Output ended with
+  [5/51] e2-20-L4-10 3s
+  [6/51] e2-20-L4-11 2s
+  [7/51] e2-20-L4-12 3s
+  [8/51] e2-20-L4-13 1s
+  [9/51] e2-20-L4-14 2s
+  [10/51] e2-20-L4-15 4s
+  [11/51] e2-20-L4-16 1s
+  [12/51] e2-20-L4-17 2s
+  [13/51] e2-20-L4-18 2s
+  [14/51] e2-20-L4-19 2s
+  [15/51] e2-20-L4-20 1s
+  [16/51] e2-20-L4-21 2s
+  [17/51] e2-20-L4-22 2s
+  [18/51] e2-100-L4-06 1s
+  [19/51] e2-100-L4-07 1s
+  [20/51] e2-100-L4-08 2s
+  [21/51] e2-100-L4-09 2s
+  [22/51] e2-100-L4-10 2s
+  [23/51] e2-100-L4-11 1s
+  [24/51] e2-100-L4-12 3s
+  [25/51] e2-100-L4-13 3s
+  [26/51] e2-100-L4-14 4s
+  [27/51] e2-100-L4-15 2s
+  [28/51] e2-100-L4-16 2s
+  [29/51] e2-100-L4-17 1s
+  [30/51] e2-100-L4-18 2s
+  [31/51] e2-100-L4-19 1s
+  [32/51] e2-100-L4-20 6s error: the program printed no answer JSON object. Output ended with
+  [33/51] e2-100-L4-21 2s
+  [34/51] e2-100-L4-22 1s
+  [35/51] e2-500-L4-06 1s
+  [36/51] e2-500-L4-07 2s
+  [37/51] e2-500-L4-08 3s
+  [38/51] e2-500-L4-09 1s
+  [39/51] e2-500-L4-10 2s
+  [40/51] e2-500-L4-11 3s
+  [41/51] e2-500-L4-12 2s
+  [42/51] e2-500-L4-13 1s
+  [43/51] e2-500-L4-14 4s error: the program printed no answer JSON object. Output ended with
+  [44/51] e2-500-L4-15 1s
+  [45/51] e2-500-L4-16 2s
+  [46/51] e2-500-L4-17 1s
+  [47/51] e2-500-L4-18 3s
+  [48/51] e2-500-L4-19 1s
+  [49/51] e2-500-L4-20 1s
+  [50/51] e2-500-L4-21 2s
+  [51/51] e2-500-L4-22 1s
+exp2 C2 repeat 2: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 2s
+  [2/51] e2-20-L4-07 1s
+  [3/51] e2-20-L4-08 1s
+  [4/51] e2-20-L4-09 4s error: the query failed (parse): ParseException: Expected end of te
+  [5/51] e2-20-L4-10 3s error: the query failed (parse): ParseException: Expected end of te
+  [6/51] e2-20-L4-11 4s error: the query failed (parse): ParseException: Expected end of te
+  [7/51] e2-20-L4-12 2s
+  [8/51] e2-20-L4-13 3s error: the query failed (parse): ParseException: Expected end of te
+  [9/51] e2-20-L4-14 3s error: the query failed (parse): ParseException: Expected SelectQue
+  [10/51] e2-20-L4-15 3s error: the query failed (parse): ParseException: Expected end of te
+  [11/51] e2-20-L4-16 3s error: the query failed (parse): ParseException: Expected end of te
+  [12/51] e2-20-L4-17 3s error: the query failed (parse): ParseException: Expected end of te
+  [13/51] e2-20-L4-18 4s
+  [14/51] e2-20-L4-19 3s error: the query failed (parse): ParseException: Expected end of te
+  [15/51] e2-20-L4-20 3s error: the query failed (parse): ParseException: Expected end of te
+  [16/51] e2-20-L4-21 1s
+  [17/51] e2-20-L4-22 2s error: the query failed (parse): ParseException: Expected end of te
+  [18/51] e2-100-L4-06 1s
+  [19/51] e2-100-L4-07 1s
+  [20/51] e2-100-L4-08 1s
+  [21/51] e2-100-L4-09 4s error: the query failed (parse): ParseException: Expected end of te
+  [22/51] e2-100-L4-10 2s
+  [23/51] e2-100-L4-11 3s
+  [24/51] e2-100-L4-12 2s
+  [25/51] e2-100-L4-13 5s error: the query failed (parse): ParseException: Expected end of te
+  [26/51] e2-100-L4-14 4s
+  [27/51] e2-100-L4-15 2s
+  [28/51] e2-100-L4-16 3s error: the query failed (parse): ParseException: Expected end of te
+  [29/51] e2-100-L4-17 2s
+  [30/51] e2-100-L4-18 2s
+  [31/51] e2-100-L4-19 2s
+  [32/51] e2-100-L4-20 1s
+  [33/51] e2-100-L4-21 1s error: the query failed (parse): ParseException: Expected end of te
+  [34/51] e2-100-L4-22 1s
+  [35/51] e2-500-L4-06 2s
+  [36/51] e2-500-L4-07 1s
+  [37/51] e2-500-L4-08 2s
+  [38/51] e2-500-L4-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [39/51] e2-500-L4-10 3s
+  [40/51] e2-500-L4-11 2s
+  [41/51] e2-500-L4-12 3s error: the query failed (parse): ParseException: Expected end of te
+  [42/51] e2-500-L4-13 3s error: the query failed (parse): ParseException: Expected end of te
+  [43/51] e2-500-L4-14 1s
+  [44/51] e2-500-L4-15 2s
+  [45/51] e2-500-L4-16 1s error: the query failed (parse): ParseException: Expected end of te
+  [46/51] e2-500-L4-17 3s error: the query failed (parse): ParseException: Expected end of te
+  [47/51] e2-500-L4-18 1s
+  [48/51] e2-500-L4-19 3s error: the query failed (parse): ParseException: Expected end of te
+  [49/51] e2-500-L4-20 3s error: the query failed (parse): ParseException: Expected end of te
+  [50/51] e2-500-L4-21 4s
+  [51/51] e2-500-L4-22 4s error: the query failed (parse): ParseException: Expected end of te
+exp2 Bplus repeat 3: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 7s
+  [2/51] e2-20-L4-07 4s
+  [3/51] e2-20-L4-08 4s
+  [4/51] e2-20-L4-09 3s
+  [5/51] e2-20-L4-10 5s
+  [6/51] e2-20-L4-11 12s
+  [7/51] e2-20-L4-12 8s
+  [8/51] e2-20-L4-13 7s
+  [9/51] e2-20-L4-14 9s error: the program raised an error:
+Traceback (most recent call las
+  [10/51] e2-20-L4-15 3s
+  [11/51] e2-20-L4-16 5s
+  [12/51] e2-20-L4-17 7s
+  [13/51] e2-20-L4-18 7s
+  [14/51] e2-20-L4-19 9s
+  [15/51] e2-20-L4-20 5s
+  [16/51] e2-20-L4-21 4s
+  [17/51] e2-20-L4-22 3s
+  [18/51] e2-100-L4-06 11s
+  [19/51] e2-100-L4-07 4s
+  [20/51] e2-100-L4-08 5s
+  [21/51] e2-100-L4-09 4s
+  [22/51] e2-100-L4-10 6s
+  [23/51] e2-100-L4-11 10s
+  [24/51] e2-100-L4-12 6s
+  [25/51] e2-100-L4-13 6s
+  [26/51] e2-100-L4-14 11s
+  [27/51] e2-100-L4-15 9s
+  [28/51] e2-100-L4-16 14s
+  [29/51] e2-100-L4-17 6s
+  [30/51] e2-100-L4-18 13s
+  [31/51] e2-100-L4-19 6s
+  [32/51] e2-100-L4-20 15s
+  [33/51] e2-100-L4-21 14s
+  [34/51] e2-100-L4-22 10s error: the program raised an error:
+Traceback (most recent call las
+  [35/51] e2-500-L4-06 3s
+  [36/51] e2-500-L4-07 5s
+  [37/51] e2-500-L4-08 10s
+  [38/51] e2-500-L4-09 8s
+  [39/51] e2-500-L4-10 6s
+  [40/51] e2-500-L4-11 13s
+  [41/51] e2-500-L4-12 3s
+  [42/51] e2-500-L4-13 13s error: the program raised an error:
+ call last):
+  File "C:\Users\Y
+  [43/51] e2-500-L4-14 5s
+  [44/51] e2-500-L4-15 10s
+  [45/51] e2-500-L4-16 3s
+  [46/51] e2-500-L4-17 5s
+  [47/51] e2-500-L4-18 6s
+  [48/51] e2-500-L4-19 4s
+  [49/51] e2-500-L4-20 3s
+  [50/51] e2-500-L4-21 7s
+  [51/51] e2-500-L4-22 5s
+exp2 Bplusplus repeat 3: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 1s
+  [2/51] e2-20-L4-07 3s error: the program printed no answer JSON object. Output ended with
+  [3/51] e2-20-L4-08 2s
+  [4/51] e2-20-L4-09 2s
+  [5/51] e2-20-L4-10 1s
+  [6/51] e2-20-L4-11 2s
+  [7/51] e2-20-L4-12 1s
+  [8/51] e2-20-L4-13 2s
+  [9/51] e2-20-L4-14 3s
+  [10/51] e2-20-L4-15 3s
+  [11/51] e2-20-L4-16 2s
+  [12/51] e2-20-L4-17 1s
+  [13/51] e2-20-L4-18 2s
+  [14/51] e2-20-L4-19 1s
+  [15/51] e2-20-L4-20 1s
+  [16/51] e2-20-L4-21 2s
+  [17/51] e2-20-L4-22 2s
+  [18/51] e2-100-L4-06 1s
+  [19/51] e2-100-L4-07 1s
+  [20/51] e2-100-L4-08 1s
+  [21/51] e2-100-L4-09 4s
+  [22/51] e2-100-L4-10 3s error: the program printed no answer JSON object. Output ended with
+  [23/51] e2-100-L4-11 1s
+  [24/51] e2-100-L4-12 2s
+  [25/51] e2-100-L4-13 3s
+  [26/51] e2-100-L4-14 2s
+  [27/51] e2-100-L4-15 3s
+  [28/51] e2-100-L4-16 1s
+  [29/51] e2-100-L4-17 1s
+  [30/51] e2-100-L4-18 2s
+  [31/51] e2-100-L4-19 2s
+  [32/51] e2-100-L4-20 2s
+  [33/51] e2-100-L4-21 2s
+  [34/51] e2-100-L4-22 2s
+  [35/51] e2-500-L4-06 2s
+  [36/51] e2-500-L4-07 1s
+  [37/51] e2-500-L4-08 1s
+  [38/51] e2-500-L4-09 1s
+  [39/51] e2-500-L4-10 3s
+  [40/51] e2-500-L4-11 2s
+  [41/51] e2-500-L4-12 5s
+  [42/51] e2-500-L4-13 8s error: the program printed no answer JSON object. Output ended with
+  [43/51] e2-500-L4-14 3s
+  [44/51] e2-500-L4-15 2s
+  [45/51] e2-500-L4-16 2s
+  [46/51] e2-500-L4-17 1s
+  [47/51] e2-500-L4-18 5s error: the program printed no answer JSON object. Output ended with
+  [48/51] e2-500-L4-19 2s
+  [49/51] e2-500-L4-20 1s
+  [50/51] e2-500-L4-21 2s
+  [51/51] e2-500-L4-22 2s
+exp2 C2 repeat 3: 51 to run (0 already done)
+  [1/51] e2-20-L4-06 2s
+  [2/51] e2-20-L4-07 1s
+  [3/51] e2-20-L4-08 1s
+  [4/51] e2-20-L4-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [5/51] e2-20-L4-10 1s
+  [6/51] e2-20-L4-11 3s
+  [7/51] e2-20-L4-12 2s
+  [8/51] e2-20-L4-13 2s
+  [9/51] e2-20-L4-14 4s
+  [10/51] e2-20-L4-15 7s error: the query failed (parse): ParseException: Expected end of te
+  [11/51] e2-20-L4-16 2s
+  [12/51] e2-20-L4-17 4s error: the query failed (parse): ParseException: Expected end of te
+  [13/51] e2-20-L4-18 3s
+  [14/51] e2-20-L4-19 1s
+  [15/51] e2-20-L4-20 4s error: the query failed (parse): ParseException: Expected end of te
+  [16/51] e2-20-L4-21 3s error: the query failed (parse): ParseException: Expected end of te
+  [17/51] e2-20-L4-22 2s error: the query failed (parse): ParseException: Expected end of te
+  [18/51] e2-100-L4-06 1s
+  [19/51] e2-100-L4-07 1s
+  [20/51] e2-100-L4-08 1s
+  [21/51] e2-100-L4-09 2s
+  [22/51] e2-100-L4-10 2s
+  [23/51] e2-100-L4-11 2s
+  [24/51] e2-100-L4-12 1s
+  [25/51] e2-100-L4-13 3s error: the query failed (parse): ParseException: Expected end of te
+  [26/51] e2-100-L4-14 3s error: the query failed (parse): ParseException: Expected end of te
+  [27/51] e2-100-L4-15 2s
+  [28/51] e2-100-L4-16 2s
+  [29/51] e2-100-L4-17 2s
+  [30/51] e2-100-L4-18 2s
+  [31/51] e2-100-L4-19 2s
+  [32/51] e2-100-L4-20 1s
+  [33/51] e2-100-L4-21 1s error: the query failed (parse): ParseException: Expected end of te
+  [34/51] e2-100-L4-22 1s
+  [35/51] e2-500-L4-06 1s
+  [36/51] e2-500-L4-07 2s
+  [37/51] e2-500-L4-08 2s
+  [38/51] e2-500-L4-09 2s
+  [39/51] e2-500-L4-10 2s
+  [40/51] e2-500-L4-11 2s
+  [41/51] e2-500-L4-12 2s error: the query failed (parse): ParseException: Expected end of te
+  [42/51] e2-500-L4-13 2s
+  [43/51] e2-500-L4-14 1s
+  [44/51] e2-500-L4-15 1s
+  [45/51] e2-500-L4-16 1s error: the query failed (parse): ParseException: Expected end of te
+  [46/51] e2-500-L4-17 3s error: the query failed (parse): ParseException: Expected end of te
+  [47/51] e2-500-L4-18 1s
+  [48/51] e2-500-L4-19 2s
+  [49/51] e2-500-L4-20 2s
+  [50/51] e2-500-L4-21 2s
+  [51/51] e2-500-L4-22 4s error: the query failed (parse): ParseException: Expected end of te
+===== 2026-11-08T18:53:24 mistralai/mistral-small-3.2-24b-instruct exp2 attempt 1 finished (exit 0)
+===== 2026-11-08T18:53:24 mistralai/mistral-small-3.2-24b-instruct exp3 B3 C3 (attempt 1)
+exp3 B3 repeat 1: 53 to run (0 already done)
+  [1/53] e3-20-07 1s
+  [2/53] e3-20-08 1s
+  [3/53] e3-20-09 2s
+  [4/53] e3-20-10 1s
+  [5/53] e3-20-11 2s
+  [6/53] e3-20-12 4s
+  [7/53] e3-20-13 1s
+  [8/53] e3-20-14 2s
+  [9/53] e3-20-15 3s error: the program printed no answer JSON object. Output ended with
+  [10/53] e3-20-16 2s
+  [11/53] e3-20-17 2s
+  [12/53] e3-20-18 1s
+  [13/53] e3-20-19 2s
+  [14/53] e3-20-20 4s error: the program printed no answer JSON object. Output ended with
+  [15/53] e3-20-21 3s
+  [16/53] e3-20-22 1s
+  [17/53] e3-20-23 3s
+  [18/53] e3-100-08 3s
+  [19/53] e3-100-09 4s error: the program printed no answer JSON object. Output ended with
+  [20/53] e3-100-10 2s
+  [21/53] e3-100-11 2s
+  [22/53] e3-100-12 3s
+  [23/53] e3-100-13 1s
+  [24/53] e3-100-14 1s
+  [25/53] e3-100-15 2s
+  [26/53] e3-100-16 2s
+  [27/53] e3-100-17 5s error: the program printed no answer JSON object. Output ended with
+  [28/53] e3-100-18 2s
+  [29/53] e3-100-19 1s
+  [30/53] e3-100-20 3s
+  [31/53] e3-100-21 2s
+  [32/53] e3-100-22 2s
+  [33/53] e3-100-23 3s
+  [34/53] e3-100-24 5s error: the program printed no answer JSON object. Output ended with
+  [35/53] e3-100-25 2s
+  [36/53] e3-500-08 2s
+  [37/53] e3-500-09 2s
+  [38/53] e3-500-10 5s error: the program printed no answer JSON object. Output ended with
+  [39/53] e3-500-11 2s
+  [40/53] e3-500-12 2s
+  [41/53] e3-500-13 3s error: the program printed no answer JSON object. Output ended with
+  [42/53] e3-500-14 2s
+  [43/53] e3-500-15 4s
+  [44/53] e3-500-16 2s
+  [45/53] e3-500-17 3s error: the program printed no answer JSON object. Output ended with
+  [46/53] e3-500-18 2s
+  [47/53] e3-500-19 8s
+  [48/53] e3-500-20 2s
+  [49/53] e3-500-21 2s
+  [50/53] e3-500-22 2s
+  [51/53] e3-500-23 2s
+  [52/53] e3-500-24 2s
+  [53/53] e3-500-25 2s
+exp3 C3 repeat 1: 53 to run (0 already done)
+  [1/53] e3-20-07 3s
+  [2/53] e3-20-08 2s
+  [3/53] e3-20-09 2s
+  [4/53] e3-20-10 3s
+  [5/53] e3-20-11 2s
+  [6/53] e3-20-12 4s
+  [7/53] e3-20-13 4s error: the query failed (parse): ParseException: Expected end of te
+  [8/53] e3-20-14 4s
+  [9/53] e3-20-15 4s
+  [10/53] e3-20-16 6s error: the query failed (parse): ParseException: Expected SelectQue
+  [11/53] e3-20-17 3s
+  [12/53] e3-20-18 3s error: the query failed (parse): ParseException: Expected end of te
+  [13/53] e3-20-19 7s error: the query failed (parse): ParseException: Expected SelectQue
+  [14/53] e3-20-20 3s error: the query failed (parse): ParseException: Expected end of te
+  [15/53] e3-20-21 2s
+  [16/53] e3-20-22 2s
+  [17/53] e3-20-23 3s error: the query failed (parse): ParseException: Expected end of te
+  [18/53] e3-100-08 8s error: the query failed (parse): ParseException: Expected end of te
+  [19/53] e3-100-09 5s
+  [20/53] e3-100-10 2s
+  [21/53] e3-100-11 3s error: the query failed (parse): ParseException: Expected end of te
+  [22/53] e3-100-12 3s error: the query failed (parse): ParseException: Expected end of te
+  [23/53] e3-100-13 1s
+  [24/53] e3-100-14 2s
+  [25/53] e3-100-15 4s error: the query failed (parse): ParseException: Expected end of te
+  [26/53] e3-100-16 8s error: the query failed (parse): ParseException: Expected end of te
+  [27/53] e3-100-17 3s
+  [28/53] e3-100-18 3s
+  [29/53] e3-100-19 1s
+  [30/53] e3-100-20 6s
+  [31/53] e3-100-21 4s
+  [32/53] e3-100-22 2s
+  [33/53] e3-100-23 3s
+  [34/53] e3-100-24 2s
+  [35/53] e3-100-25 2s
+  [36/53] e3-500-08 4s
+  [37/53] e3-500-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [38/53] e3-500-10 2s
+  [39/53] e3-500-11 3s
+  [40/53] e3-500-12 4s
+  [41/53] e3-500-13 4s
+  [42/53] e3-500-14 1s
+  [43/53] e3-500-15 3s
+  [44/53] e3-500-16 4s error: the query failed (parse): ParseException: Expected AskQuery,
+  [45/53] e3-500-17 8s
+  [46/53] e3-500-18 3s
+  [47/53] e3-500-19 3s error: the query failed (parse): ParseException: Expected end of te
+  [48/53] e3-500-20 3s
+  [49/53] e3-500-21 4s
+  [50/53] e3-500-22 2s
+  [51/53] e3-500-23 4s error: the query failed (parse): ParseException: Expected end of te
+  [52/53] e3-500-24 3s error: the query failed (parse): ParseException: Expected end of te
+  [53/53] e3-500-25 3s error: the query failed (parse): ParseException: Expected end of te
+exp3 B3 repeat 2: 53 to run (0 already done)
+  [1/53] e3-20-07 2s
+  [2/53] e3-20-08 2s
+  [3/53] e3-20-09 1s
+  [4/53] e3-20-10 2s
+  [5/53] e3-20-11 1s
+  [6/53] e3-20-12 3s
+  [7/53] e3-20-13 2s
+  [8/53] e3-20-14 2s
+  [9/53] e3-20-15 2s
+  [10/53] e3-20-16 3s
+  [11/53] e3-20-17 2s
+  [12/53] e3-20-18 5s error: the program printed no answer JSON object. Output ended with
+  [13/53] e3-20-19 2s
+  [14/53] e3-20-20 1s
+  [15/53] e3-20-21 1s
+  [16/53] e3-20-22 2s
+  [17/53] e3-20-23 5s error: the program printed no answer JSON object. Output ended with
+  [18/53] e3-100-08 1s
+  [19/53] e3-100-09 2s
+  [20/53] e3-100-10 4s error: the program printed no answer JSON object. Output ended with
+  [21/53] e3-100-11 3s
+  [22/53] e3-100-12 2s
+  [23/53] e3-100-13 5s
+  [24/53] e3-100-14 5s error: the program printed no answer JSON object. Output ended with
+  [25/53] e3-100-15 2s
+  [26/53] e3-100-16 6s
+  [27/53] e3-100-17 6s
+  [28/53] e3-100-18 2s
+  [29/53] e3-100-19 2s
+  [30/53] e3-100-20 2s
+  [31/53] e3-100-21 1s
+  [32/53] e3-100-22 5s
+  [33/53] e3-100-23 109s
+  [34/53] e3-100-24 6106s
+  [35/53] e3-100-25 1s
+  [36/53] e3-500-08 2s
+  [37/53] e3-500-09 2s
+  [38/53] e3-500-10 5s
+  [39/53] e3-500-11 2s
+  [40/53] e3-500-12 2s
+  [41/53] e3-500-13 1s
+  [42/53] e3-500-14 2s
+  [43/53] e3-500-15 2s
+  [44/53] e3-500-16 2s
+  [45/53] e3-500-17 5s error: the program printed no answer JSON object. Output ended with
+  [46/53] e3-500-18 2s
+  [47/53] e3-500-19 2s
+  [48/53] e3-500-20 2s
+  [49/53] e3-500-21 2s
+  [50/53] e3-500-22 3s error: the program printed no answer JSON object. Output ended with
+  [51/53] e3-500-23 2s
+  [52/53] e3-500-24 2s
+  [53/53] e3-500-25 4s error: the program printed no answer JSON object. Output ended with
+exp3 C3 repeat 2: 53 to run (0 already done)
+  [1/53] e3-20-07 3s error: the query failed (parse): ParseException: Expected end of te
+  [2/53] e3-20-08 2s
+  [3/53] e3-20-09 2s
+  [4/53] e3-20-10 3s error: the query failed (parse): ParseException: Expected end of te
+  [5/53] e3-20-11 4s error: the query failed (parse): ParseException: Expected end of te
+  [6/53] e3-20-12 4s
+  [7/53] e3-20-13 2s
+  [8/53] e3-20-14 3s
+  [9/53] e3-20-15 3s
+  [10/53] e3-20-16 2s
+  [11/53] e3-20-17 3s
+  [12/53] e3-20-18 4s
+  [13/53] e3-20-19 7s error: the query failed (parse): ParseException: Expected SelectQue
+  [14/53] e3-20-20 4s
+  [15/53] e3-20-21 4s
+  [16/53] e3-20-22 4s
+  [17/53] e3-20-23 4s
+  [18/53] e3-100-08 4s error: the query failed (parse): ParseException: Expected end of te
+  [19/53] e3-100-09 3s
+  [20/53] e3-100-10 5s
+  [21/53] e3-100-11 6s
+  [22/53] e3-100-12 4s error: the query failed (parse): ParseException: Expected end of te
+  [23/53] e3-100-13 1s
+  [24/53] e3-100-14 4s
+  [25/53] e3-100-15 3s
+  [26/53] e3-100-16 9s error: the query failed (parse): ParseException: Expected SelectQue
+  [27/53] e3-100-17 4s
+  [28/53] e3-100-18 2s
+  [29/53] e3-100-19 1s
+  [30/53] e3-100-20 3s
+  [31/53] e3-100-21 4s error: the query failed (parse): ParseException: Expected end of te
+  [32/53] e3-100-22 5s
+  [33/53] e3-100-23 11s
+  [34/53] e3-100-24 5s
+  [35/53] e3-100-25 7s
+  [36/53] e3-500-08 3s
+  [37/53] e3-500-09 4s error: the query failed (parse): ParseException: Expected end of te
+  [38/53] e3-500-10 4s error: the query failed (parse): ParseException: Expected end of te
+  [39/53] e3-500-11 5s
+  [40/53] e3-500-12 5s
+  [41/53] e3-500-13 3s error: the query failed (parse): ParseException: Expected end of te
+  [42/53] e3-500-14 2s
+  [43/53] e3-500-15 4s
+  [44/53] e3-500-16 4s error: the query failed (parse): ParseException: Expected AskQuery,
+  [45/53] e3-500-17 3s
+  [46/53] e3-500-18 3s
+  [47/53] e3-500-19 7s
+  [48/53] e3-500-20 3s
+  [49/53] e3-500-21 3s
+  [50/53] e3-500-22 2s
+  [51/53] e3-500-23 3s error: the query failed (parse): ParseException: Expected end of te
+  [52/53] e3-500-24 4s error: the query failed (parse): ParseException: Expected end of te
+  [53/53] e3-500-25 3s error: the query failed (parse): ParseException: Expected end of te
+exp3 B3 repeat 3: 53 to run (0 already done)
+  [1/53] e3-20-07 1s
+  [2/53] e3-20-08 2s
+  [3/53] e3-20-09 1s
+  [4/53] e3-20-10 6s
+  [5/53] e3-20-11 2s
+  [6/53] e3-20-12 4s
+  [7/53] e3-20-13 2s
+  [8/53] e3-20-14 3s
+  [9/53] e3-20-15 5s error: the program printed no answer JSON object. Output ended with
+  [10/53] e3-20-16 2s
+  [11/53] e3-20-17 2s
+  [12/53] e3-20-18 2s
+  [13/53] e3-20-19 3s
+  [14/53] e3-20-20 2s
+  [15/53] e3-20-21 4s
+  [16/53] e3-20-22 1s
+  [17/53] e3-20-23 2s
+  [18/53] e3-100-08 1s
+  [19/53] e3-100-09 1s
+  [20/53] e3-100-10 2s
+  [21/53] e3-100-11 5s error: the program printed no answer JSON object. Output ended with
+  [22/53] e3-100-12 1s
+  [23/53] e3-100-13 3s
+  [24/53] e3-100-14 7s error: the program printed no answer JSON object. Output ended with
+  [25/53] e3-100-15 2s
+  [26/53] e3-100-16 2s
+  [27/53] e3-100-17 5s
+  [28/53] e3-100-18 6s error: the program printed no answer JSON object. Output ended with
+  [29/53] e3-100-19 1s
+  [30/53] e3-100-20 1s
+  [31/53] e3-100-21 1s
+  [32/53] e3-100-22 1s
+  [33/53] e3-100-23 12s
+  [34/53] e3-100-24 4s
+  [35/53] e3-100-25 2s
+  [36/53] e3-500-08 4s
+  [37/53] e3-500-09 1s
+  [38/53] e3-500-10 2s
+  [39/53] e3-500-11 5s
+  [40/53] e3-500-12 6s
+  [41/53] e3-500-13 6s
+  [42/53] e3-500-14 2s
+  [43/53] e3-500-15 2s
+  [44/53] e3-500-16 3s
+  [45/53] e3-500-17 7s error: the program printed no answer JSON object. Output ended with
+  [46/53] e3-500-18 2s
+  [47/53] e3-500-19 2s
+  [48/53] e3-500-20 2s
+  [49/53] e3-500-21 1s
+  [50/53] e3-500-22 2s
+  [51/53] e3-500-23 5s error: the program printed no answer JSON object. Output ended with
+  [52/53] e3-500-24 2s
+  [53/53] e3-500-25 5s error: the program printed no answer JSON object. Output ended with
+exp3 C3 repeat 3: 53 to run (0 already done)
+  [1/53] e3-20-07 6s
+  [2/53] e3-20-08 2s
+  [3/53] e3-20-09 2s
+  [4/53] e3-20-10 5s
+  [5/53] e3-20-11 5s
+  [6/53] e3-20-12 3s
+  [7/53] e3-20-13 3s error: the query failed (parse): ParseException: Expected end of te
+  [8/53] e3-20-14 3s
+  [9/53] e3-20-15 3s
+  [10/53] e3-20-16 5s error: the query failed (parse): ParseException: Expected SelectQue
+  [11/53] e3-20-17 3s
+  [12/53] e3-20-18 4s error: the query failed (parse): ParseException: Expected end of te
+  [13/53] e3-20-19 3s error: the query failed (parse): ParseException: Expected end of te
+  [14/53] e3-20-20 3s error: the query failed (parse): ParseException: Expected end of te
+  [15/53] e3-20-21 3s
+  [16/53] e3-20-22 3s error: the query failed (parse): ParseException: Expected end of te
+  [17/53] e3-20-23 3s error: the query failed (parse): ParseException: Expected end of te
+  [18/53] e3-100-08 4s error: the query failed (parse): ParseException: Expected end of te
+  [19/53] e3-100-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [20/53] e3-100-10 2s
+  [21/53] e3-100-11 3s error: the query failed (parse): ParseException: Expected end of te
+  [22/53] e3-100-12 3s error: the query failed (parse): ParseException: Expected end of te
+  [23/53] e3-100-13 1s
+  [24/53] e3-100-14 4s
+  [25/53] e3-100-15 4s error: the query failed (parse): ParseException: Expected end of te
+  [26/53] e3-100-16 3s
+  [27/53] e3-100-17 4s
+  [28/53] e3-100-18 3s
+  [29/53] e3-100-19 1s
+  [30/53] e3-100-20 3s
+  [31/53] e3-100-21 3s
+  [32/53] e3-100-22 2s
+  [33/53] e3-100-23 6s error: the query failed (parse): ParseException: Expected end of te
+  [34/53] e3-100-24 2s
+  [35/53] e3-100-25 3s
+  [36/53] e3-500-08 3s
+  [37/53] e3-500-09 3s error: the query failed (parse): ParseException: Expected end of te
+  [38/53] e3-500-10 5s
+  [39/53] e3-500-11 4s
+  [40/53] e3-500-12 3s
+  [41/53] e3-500-13 3s error: the query failed (parse): ParseException: Expected end of te
+  [42/53] e3-500-14 1s
+  [43/53] e3-500-15 3s
+  [44/53] e3-500-16 4s
+  [45/53] e3-500-17 3s
+  [46/53] e3-500-18 3s
+  [47/53] e3-500-19 3s error: the query failed (parse): ParseException: Expected end of te
+  [48/53] e3-500-20 3s
+  [49/53] e3-500-21 3s
+  [50/53] e3-500-22 1s
+  [51/53] e3-500-23 3s error: the query failed (parse): ParseException: Expected end of te
+  [52/53] e3-500-24 4s
+  [53/53] e3-500-25 4s
+===== 2026-11-08T20:53:04 mistralai/mistral-small-3.2-24b-instruct exp3 attempt 1 finished (exit 0)
+===== 2026-11-08T20:53:04 PHASE 2: LLM-alone conditions
+===== 2026-11-08T20:53:04 mistralai/mistral-small-3.2-24b-instruct exp1 A (attempt 1)
+exp1 A repeat 1: 91 to run (0 already done)
+  [1/91] 20-L1-03 1s
+  [2/91] 20-L1-04 1s
+  [3/91] 20-L1-05 1s
+  [4/91] 20-L1-06 1s
+  [5/91] 20-L1-07 2s
+  [6/91] 20-L1-08 1s
+  [7/91] 20-L1-09 1s
+  [8/91] 20-L2-03 1s
+  [9/91] 20-L2-04 3s
+  [10/91] 20-L2-05 4s
+  [11/91] 20-L2-06 4s
+  [12/91] 20-L2-07 2s
+  [13/91] 20-L2-08 1s
+  [14/91] 20-L2-09 2s
+  [15/91] 20-L3-02 2s
+  [16/91] 20-L3-03 1s
+  [17/91] 20-L3-04 1s
+  [18/91] 20-L3-05 5s
+  [19/91] 20-L3-06 1s
+  [20/91] 20-L3-07 3s
+  [21/91] 20-L4-02 5s
+  [22/91] 20-L4-03 5s
+  [23/91] 20-L4-04 1s
+  [24/91] 20-L4-05 9s
+  [25/91] 20-L4-06 9s
+  [26/91] 20-L4-07 5s
+  [27/91] 20-L5-02 2s
+  [28/91] 20-L5-03 2s
+  [29/91] 20-L5-04 1s
+  [30/91] 100-L1-03 1s
+  [31/91] 100-L1-04 1s
+  [32/91] 100-L1-05 1s
+  [33/91] 100-L1-06 1s
+  [34/91] 100-L1-07 1s
+  [35/91] 100-L1-08 1s
+  [36/91] 100-L1-09 1s
+  [37/91] 100-L2-03 2s
+  [38/91] 100-L2-04 1s
+  [39/91] 100-L2-05 2s
+  [40/91] 100-L2-06 13s
+  [41/91] 100-L2-07 1s
+  [42/91] 100-L2-08 1s
+  [43/91] 100-L2-09 1s
+  [44/91] 100-L3-03 5s
+  [45/91] 100-L3-04 2s
+  [46/91] 100-L3-05 1s
+  [47/91] 100-L3-06 5s
+  [48/91] 100-L3-07 1s
+  [49/91] 100-L3-08 15s
+  [50/91] 100-L3-09 1s
+  [51/91] 100-L4-03 54s
+  [52/91] 100-L4-04 2s
+  [53/91] 100-L4-05 88s
+  [54/91] 100-L4-06 1s
+  [55/91] 100-L4-07 33s
+  [56/91] 100-L4-08 38s
+  [57/91] 100-L4-09 2s
+  [58/91] 100-L5-02 1s
+  [59/91] 100-L5-03 4s
+  [60/91] 100-L5-04 1s
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 1s
+  [63/91] 500-L1-05 3s
+  [64/91] 500-L1-06 1s
+  [65/91] 500-L1-07 1s
+  [66/91] 500-L1-08 1s
+  [67/91] 500-L1-09 1s
+  [68/91] 500-L2-03 6s
+  [69/91] 500-L2-04 1s
+  [70/91] 500-L2-05 60s
+  [71/91] 500-L2-06 4s
+  [72/91] 500-L2-07 1s
+  [73/91] 500-L2-08 1s
+  [74/91] 500-L2-09 87s
+  [75/91] 500-L3-03 1s
+  [76/91] 500-L3-04 1s
+  [77/91] 500-L3-05 1s
+  [78/91] 500-L3-06 4s
+  [79/91] 500-L3-07 33s
+  [80/91] 500-L3-08 6s
+  [81/91] 500-L3-09 1s
+  [82/91] 500-L4-03 102s error: no parseable answer
+  [83/91] 500-L4-04 60s
+  [84/91] 500-L4-05 2s
+  [85/91] 500-L4-06 25s
+  [86/91] 500-L4-07 26s error: no parseable answer
+  [87/91] 500-L4-08 25s
+  [88/91] 500-L4-09 2s
+  [89/91] 500-L5-02 1s
+  [90/91] 500-L5-03 1s
+  [91/91] 500-L5-04 4s
+exp1 A repeat 2: 91 to run (0 already done)
+  [1/91] 20-L1-03 1s
+  [2/91] 20-L1-04 1s
+  [3/91] 20-L1-05 1s
+  [4/91] 20-L1-06 1s
+  [5/91] 20-L1-07 1s
+  [6/91] 20-L1-08 0s
+  [7/91] 20-L1-09 0s
+  [8/91] 20-L2-03 1s
+  [9/91] 20-L2-04 1s
+  [10/91] 20-L2-05 3s
+  [11/91] 20-L2-06 1s
+  [12/91] 20-L2-07 1s
+  [13/91] 20-L2-08 2s
+  [14/91] 20-L2-09 1s
+  [15/91] 20-L3-02 1s
+  [16/91] 20-L3-03 2s
+  [17/91] 20-L3-04 3s
+  [18/91] 20-L3-05 6s
+  [19/91] 20-L3-06 2s
+  [20/91] 20-L3-07 4s
+  [21/91] 20-L4-02 6s
+  [22/91] 20-L4-03 7s
+  [23/91] 20-L4-04 1s
+  [24/91] 20-L4-05 8s
+  [25/91] 20-L4-06 1s
+  [26/91] 20-L4-07 7s
+  [27/91] 20-L5-02 2s
+  [28/91] 20-L5-03 2s
+  [29/91] 20-L5-04 1s
+  [30/91] 100-L1-03 1s
+  [31/91] 100-L1-04 1s
+  [32/91] 100-L1-05 1s
+  [33/91] 100-L1-06 1s
+  [34/91] 100-L1-07 1s
+  [35/91] 100-L1-08 1s
+  [36/91] 100-L1-09 1s
+  [37/91] 100-L2-03 21s
+  [38/91] 100-L2-04 18s
+  [39/91] 100-L2-05 17s
+  [40/91] 100-L2-06 1s
+  [41/91] 100-L2-07 1s
+  [42/91] 100-L2-08 1s
+  [43/91] 100-L2-09 4s
+  [44/91] 100-L3-03 1s
+  [45/91] 100-L3-04 11s
+  [46/91] 100-L3-05 1s
+  [47/91] 100-L3-06 1s
+  [48/91] 100-L3-07 1s
+  [49/91] 100-L3-08 2s
+  [50/91] 100-L3-09 2s
+  [51/91] 100-L4-03 31s
+  [52/91] 100-L4-04 34s
+  [53/91] 100-L4-05 1s
+  [54/91] 100-L4-06 1s
+  [55/91] 100-L4-07 38s
+  [56/91] 100-L4-08 2s
+  [57/91] 100-L4-09 2s
+  [58/91] 100-L5-02 2s
+  [59/91] 100-L5-03 5s
+  [60/91] 100-L5-04 1s
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 1s
+  [63/91] 500-L1-05 3s
+  [64/91] 500-L1-06 1s
+  [65/91] 500-L1-07 1s
+  [66/91] 500-L1-08 1s
+  [67/91] 500-L1-09 1s
+  [68/91] 500-L2-03 11s
+  [69/91] 500-L2-04 2s
+  [70/91] 500-L2-05 1s
+  [71/91] 500-L2-06 1s
+  [72/91] 500-L2-07 1s
+  [73/91] 500-L2-08 1s
+  [74/91] 500-L2-09 65s
+  [75/91] 500-L3-03 1s
+  [76/91] 500-L3-04 1s
+  [77/91] 500-L3-05 2s
+  [78/91] 500-L3-06 9s
+  [79/91] 500-L3-07 4s
+  [80/91] 500-L3-08 1s
+  [81/91] 500-L3-09 101s error: no parseable answer
+  [82/91] 500-L4-03 11s
+  [83/91] 500-L4-04 5s
+  [84/91] 500-L4-05 18s
+  [85/91] 500-L4-06 1s
+  [86/91] 500-L4-07 36s
+  [87/91] 500-L4-08 37s
+  [88/91] 500-L4-09 2s
+  [89/91] 500-L5-02 3s
+  [90/91] 500-L5-03 2s
+  [91/91] 500-L5-04 7s
+exp1 A repeat 3: 91 to run (0 already done)
+  [1/91] 20-L1-03 1s
+  [2/91] 20-L1-04 1s
+  [3/91] 20-L1-05 1s
+  [4/91] 20-L1-06 1s
+  [5/91] 20-L1-07 1s
+  [6/91] 20-L1-08 1s
+  [7/91] 20-L1-09 1s
+  [8/91] 20-L2-03 4s
+  [9/91] 20-L2-04 4s
+  [10/91] 20-L2-05 1s
+  [11/91] 20-L2-06 1s
+  [12/91] 20-L2-07 1s
+  [13/91] 20-L2-08 1s
+  [14/91] 20-L2-09 1s
+  [15/91] 20-L3-02 3s
+  [16/91] 20-L3-03 1s
+  [17/91] 20-L3-04 1s
+  [18/91] 20-L3-05 4s
+  [19/91] 20-L3-06 1s
+  [20/91] 20-L3-07 4s
+  [21/91] 20-L4-02 1s
+  [22/91] 20-L4-03 1s
+  [23/91] 20-L4-04 4s
+  [24/91] 20-L4-05 12s
+  [25/91] 20-L4-06 1s
+  [26/91] 20-L4-07 5s
+  [27/91] 20-L5-02 4s
+  [28/91] 20-L5-03 1s
+  [29/91] 20-L5-04 2s
+  [30/91] 100-L1-03 1s
+  [31/91] 100-L1-04 1s
+  [32/91] 100-L1-05 0s
+  [33/91] 100-L1-06 1s
+  [34/91] 100-L1-07 1s
+  [35/91] 100-L1-08 0s
+  [36/91] 100-L1-09 0s
+  [37/91] 100-L2-03 1s
+  [38/91] 100-L2-04 7s
+  [39/91] 100-L2-05 12s
+  [40/91] 100-L2-06 10s
+  [41/91] 100-L2-07 3s
+  [42/91] 100-L2-08 2s
+  [43/91] 100-L2-09 1s
+  [44/91] 100-L3-03 1s
+  [45/91] 100-L3-04 1s
+  [46/91] 100-L3-05 1s
+  [47/91] 100-L3-06 1s
+  [48/91] 100-L3-07 1s
+  [49/91] 100-L3-08 18s
+  [50/91] 100-L3-09 1s
+  [51/91] 100-L4-03 1s
+  [52/91] 100-L4-04 1s
+  [53/91] 100-L4-05 4s
+  [54/91] 100-L4-06 20s
+  [55/91] 100-L4-07 35s
+  [56/91] 100-L4-08 21s
+  [57/91] 100-L4-09 2s
+  [58/91] 100-L5-02 1s
+  [59/91] 100-L5-03 5s
+  [60/91] 100-L5-04 4s
+  [61/91] 500-L1-03 2s
+  [62/91] 500-L1-04 1s
+  [63/91] 500-L1-05 3s
+  [64/91] 500-L1-06 1s
+  [65/91] 500-L1-07 1s
+  [66/91] 500-L1-08 1s
+  [67/91] 500-L1-09 1s
+  [68/91] 500-L2-03 32s
+  [69/91] 500-L2-04 6s
+  [70/91] 500-L2-05 47s
+  [71/91] 500-L2-06 1s
+  [72/91] 500-L2-07 2s
+  [73/91] 500-L2-08 0s
+  [74/91] 500-L2-09 9s
+  [75/91] 500-L3-03 10s
+  [76/91] 500-L3-04 1s
+  [77/91] 500-L3-05 2s
+  [78/91] 500-L3-06 4s
+  [79/91] 500-L3-07 4s
+  [80/91] 500-L3-08 7s
+  [81/91] 500-L3-09 8s
+  [82/91] 500-L4-03 11s
+  [83/91] 500-L4-04 3s
+  [84/91] 500-L4-05 22s
+  [85/91] 500-L4-06 7s
+  [86/91] 500-L4-07 33s error: no parseable answer
+  [87/91] 500-L4-08 52s
+  [88/91] 500-L4-09 41s
+  [89/91] 500-L5-02 2s
+  [90/91] 500-L5-03 2s
+  [91/91] 500-L5-04 1s
+===== 2026-11-08T21:25:51 mistralai/mistral-small-3.2-24b-instruct exp1 attempt 1 finished (exit 0)
+===== 2026-11-08T21:25:51 mistralai/mistral-small-3.2-24b-instruct exp3 A3 (attempt 1)
+exp3 A3 repeat 1: 35 to run (0 already done)
+  [1/35] e3-20-07 1s
+  [2/35] e3-20-08 1s
+  [3/35] e3-20-09 1s
+  [4/35] e3-20-10 1s
+  [5/35] e3-20-11 1s
+  [6/35] e3-20-12 1s
+  [7/35] e3-20-13 6s
+  [8/35] e3-20-14 10s
+  [9/35] e3-20-15 14s
+  [10/35] e3-20-16 1s
+  [11/35] e3-20-17 4s
+  [12/35] e3-20-18 1s
+  [13/35] e3-20-19 1s
+  [14/35] e3-20-20 4s
+  [15/35] e3-20-21 1s
+  [16/35] e3-20-22 1s
+  [17/35] e3-20-23 1s
+  [18/35] e3-100-08 7s
+  [19/35] e3-100-09 24s
+  [20/35] e3-100-10 1s
+  [21/35] e3-100-11 1s
+  [22/35] e3-100-12 6s
+  [23/35] e3-100-13 1767s
+  [24/35] e3-100-14 1s
+  [25/35] e3-100-15 1s
+  [26/35] e3-100-16 1s
+  [27/35] e3-100-17 1s
+  [28/35] e3-100-18 3s
+  [29/35] e3-100-19 1s
+  [30/35] e3-100-20 16s
+  [31/35] e3-100-21 4s
+  [32/35] e3-100-22 1s
+  [33/35] e3-100-23 1s
+  [34/35] e3-100-24 7s
+  [35/35] e3-100-25 1s
+exp3 A3 repeat 2: 35 to run (0 already done)
+  [1/35] e3-20-07 7s
+  [2/35] e3-20-08 1s
+  [3/35] e3-20-09 1s
+  [4/35] e3-20-10 1s
+  [5/35] e3-20-11 5s
+  [6/35] e3-20-12 1s
+  [7/35] e3-20-13 1s
+  [8/35] e3-20-14 11s
+  [9/35] e3-20-15 1s
+  [10/35] e3-20-16 1s
+  [11/35] e3-20-17 4s
+  [12/35] e3-20-18 4s
+  [13/35] e3-20-19 7s
+  [14/35] e3-20-20 6s
+  [15/35] e3-20-21 1s
+  [16/35] e3-20-22 9s
+  [17/35] e3-20-23 4s
+  [18/35] e3-100-08 1s
+  [19/35] e3-100-09 27s
+  [20/35] e3-100-10 1s
+  [21/35] e3-100-11 1s
+  [22/35] e3-100-12 1s
+  [23/35] e3-100-13 22s
+  [24/35] e3-100-14 1s
+  [25/35] e3-100-15 1s
+  [26/35] e3-100-16 15s
+  [27/35] e3-100-17 1s
+  [28/35] e3-100-18 2s
+  [29/35] e3-100-19 2s
+  [30/35] e3-100-20 43s
+  [31/35] e3-100-21 5s
+  [32/35] e3-100-22 2s
+  [33/35] e3-100-23 35s
+  [34/35] e3-100-24 4s
+  [35/35] e3-100-25 1s
+exp3 A3 repeat 3: 35 to run (0 already done)
+  [1/35] e3-20-07 1s
+  [2/35] e3-20-08 1s
+  [3/35] e3-20-09 11s
+  [4/35] e3-20-10 11s
+  [5/35] e3-20-11 616s
+  [6/35] e3-20-12 1s
+  [7/35] e3-20-13 5s
+  [8/35] e3-20-14 1s
+  [9/35] e3-20-15 1s
+  [10/35] e3-20-16 7s
+  [11/35] e3-20-17 4s
+  [12/35] e3-20-18 6s
+  [13/35] e3-20-19 8s
+  [14/35] e3-20-20 4s
+  [15/35] e3-20-21 14s
+  [16/35] e3-20-22 8s
+  [17/35] e3-20-23 1s
+  [18/35] e3-100-08 7s
+  [19/35] e3-100-09 1s
+  [20/35] e3-100-10 1s
+  [21/35] e3-100-11 1s
+  [22/35] e3-100-12 47s
+  [23/35] e3-100-13 1s
+  [24/35] e3-100-14 1s
+  [25/35] e3-100-15 1s
+  [26/35] e3-100-16 31s
+  [27/35] e3-100-17 1s
+  [28/35] e3-100-18 2s
+  [29/35] e3-100-19 1s
+  [30/35] e3-100-20 34s
+  [31/35] e3-100-21 1s
+  [32/35] e3-100-22 1s
+  [33/35] e3-100-23 1s
+  [34/35] e3-100-24 10s
+  [35/35] e3-100-25 8s
+===== 2026-11-08T22:15:23 mistralai/mistral-small-3.2-24b-instruct exp3 attempt 1 finished (exit 0)
+===== 2026-11-08T22:15:23 ALL DONE

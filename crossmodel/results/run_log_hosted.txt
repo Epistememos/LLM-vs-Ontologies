@@ -1,0 +1,19 @@
+﻿exp1: 20/20 unchanged (matched as {'raw': 20, 'LF': 0, 'CRLF': 0})
+exp2: 19/19 unchanged (matched as {'raw': 9, 'LF': 10, 'CRLF': 0})
+exp3: 32/32 unchanged (matched as {'raw': 32, 'LF': 0, 'CRLF': 0})
+crossmodel: 4/4 unchanged (matched as {'raw': 4, 'LF': 0, 'CRLF': 0})
+ALL FROZEN FILES UNCHANGED
+===== 2026-11-08T16:47:11 PHASE 1: primary-test conditions
+===== 2026-11-08T16:47:11 meta-llama/llama-3.1-8b-instruct exp1 B Bplus C (attempt 1)
+exp1 B repeat 1: 91 to run (0 already done)
+  [1/91] 20-L1-03 5s
+  [2/91] 20-L1-04 7s
+  [3/91] 20-L1-05 14s error: the program raised an error:
+Traceback (most recent call las
+  [4/91] 20-L1-06 11s
+  [5/91] 20-L1-07 6s
+  [6/91] 20-L1-08 13s error: the program raised an error:
+Traceback (most recent call las
+  [7/91] 20-L1-09 14s error: the program raised an error:
+Traceback (most recent call las
+  [8/91] 20-L2-03 12s
