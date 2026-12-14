@@ -43,7 +43,7 @@ counted with `git diff --numstat` against the frozen artifacts (added / removed 
 The approved, larger versions of the B3 and C3 edits (`glue.py` +3/−1, `rules3.py` +3/−1) are kept in `h2/approved/`;
 the deviation to the smaller edits is logged in `LOG3.md`.
 
-## Review time
+## Build time
 
 | Artifact | Hours |
 |---|---|

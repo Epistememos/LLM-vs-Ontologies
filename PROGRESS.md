@@ -1,8 +1,8 @@
 # Progress log
 
 Every commit and tag in this repository, in order (the latest entry is the commit that adds it, so it is listed by message: a commit cannot contain its own hash), with the decisions behind it and why I made them. Times are
-commit times (local). Each experiment's own log (`exp1/PROMPT_LOG.md`, `exp2/LOG.md`, `exp3/LOG3.md`) has the
-line-level detail.
+commit times (local). Each experiment's own log (`exp1/PROMPT_LOG.md`, `exp2/LOG.md`, `exp3/LOG3.md`,
+`crossmodel/LOG.md`, `exp4/LOG4.md`) has the line-level detail.
 
 ## Summary
 
@@ -28,7 +28,16 @@ line-level detail.
 | 16 | 2026-10-20 12:21 | `f7cab91` | Project README: a critical Palantir section |
 | 17 | 2026-10-21 11:40 | `1c24a5e` | Experiment 3: TEST results |
 | 18 | 2026-10-21 16:53 | `7062d91` | Experiment 3: H2 change test |
-| 19 | 2026-10-21 | "Exp3 write-up" | Experiment 3 write-up, notebook, project README |
+| 19 | 2026-10-21 17:05 | `18bfc60` | Experiment 3 write-up, notebook, project README |
+| 20 | 2026-10-22 21:57 | `2943939` | Consolidated report |
+| 21 | 2026-10-29 11:54 | `1f225c3` | Docs wording |
+| 22-24 | 2026-10-30 10:03-10:06 | `b4c3ae9`, `d46643e`, `2e3677e` | Project README revision, essay, summary figure |
+| 25 | 2026-11-06 14:52 | `43b8145` | Cross-model study: pre-registration |
+| 26 | 2026-11-25 13:52 | `f1b0424` | Cross-model study: all five models complete |
+| 27 | 2026-12-13 20:38 | `2c67a44` | Cross-model write-up |
+| 28 | 2026-12-13 20:38 | `8efb40b` | Experiment 4: data, key, questions, setups, DEV, pre-registration |
+| 29 | 2026-12-14 08:28 | `cb98c20` | Experiment 4: TEST results |
+| 30 | 2026-12-14 | "Exp4 write-up" | Experiment 4 write-up, notebook, project README |
 
 ---
 
@@ -205,7 +214,7 @@ standing-rules file at the root.
   file no condition ever sees.
 - **Conditions:** B3 (Python glue) and C3 (ontology and rules) get the same mappings, the same information and the same
   effort, and resolve entities completely. A3 (LLM alone) runs on the two smaller graphs only. I log line counts, fix
-  counts and my own review hours for both artifacts.
+  counts and my own build hours for both artifacts.
 - **Headroom controlled in the generator, not by looking at results:** a pilot on DEV with a pre-registered ceiling
   rule (no condition above 0.90 mean F1, otherwise raise the difficulty knobs and re-pilot, at most 2 rounds).
 - **Repeats:** 3 per question at temperature 0, bypassing the cache, stored separately, with answer variation reported.
@@ -309,7 +318,7 @@ the edited artifacts, and the results of both phases.
   the minimal edit, so I kept them and logged the deviation; the approved versions are kept as the alternative.
 - **Phase (b):** B3 0.981, C3 1.000, with 4 changed code lines each. H2 spend $1.17.
 
-### 19. Exp3 write-up (2026-10-21)
+### 19. `18bfc60` Exp3 write-up (2026-10-21 17:05)
 
 **What changed:** `exp3/README.md`, `exp3/EFFORT3.md`, the research notebook (Experiment 3 added), the project README
 and this file, plus one corrected total in `exp3/LOG3.md` (C3's H2 code lines are 4, not 5).
@@ -317,9 +326,72 @@ and this file, plus one corrected total in `exp3/LOG3.md` (C3's H2 code lines ar
 **Decisions and why:** I wanted the write-up to lead with the pre-registered H1 result, then the A3 contrast, then H2
 labelled exploratory, with the deviation to the minimal edits and every limitation stated.
 
+### 20-24. Report and documentation (2026-10-22 to 2026-10-30)
+
+**What changed:** `REPORT.md`, a consolidated technical report on Experiments 1-3 (`2943939`); wording fixes in the
+Experiment 3 write-up, this file and the notebook (`1f225c3`); a revised project README, the essay moved to `ESSAY.md`,
+and the summary figure (`tools/summary_figure.py`, `notebook/summary_ci.png`) (`b4c3ae9`, `d46643e`, `2e3677e`).
+
+**Decisions and why:** I wanted one technical report for readers who want the numbers, and a README that leads with
+the results for everyone else.
+
+## Cross-model study
+
+### 25. `43b8145` Cross-model pre-registration (2026-11-06 14:52)
+
+**What changed:** `crossmodel/`: drop-ins for Experiment 1's model call (local Ollama, later hosted OpenRouter), the
+runner and scorer, and `PREREG_CROSSMODEL.md`, added to `tools/verify_frozen.py`.
+
+**Decisions and why:** Experiments 1-3 used one model and ended at a ceiling; re-running them unchanged with other
+models tests whether the results hold. The commit came a few minutes after the TEST run started; this is logged in
+`crossmodel/LOG.md`.
+
+### 26. `f1b0424` Cross-model study: all five models complete (2026-11-25 13:52)
+
+**What changed:** Amendment 1 (four hosted models replace two local 7B models, which would have taken 7-9 more days
+on the laptop), the OpenRouter client and run drivers, GPU cool-down pacing, and every model's TEST results.
+
+**Decisions and why:** The amendment was pre-registered before any hosted model answered. Every stop, restart and
+deviation is in `crossmodel/LOG.md`.
+
+### 27. `2c67a44` Cross-model write-up (2026-12-13 20:38)
+
+**What changed:** the project README and the notebook (a live-computed cross-model section).
+
+**Decisions and why:** I kept the 2-of-5-models rule in front: against code carrying the same knowledge the ontology
+was never reliably better; against prose it was, for the more capable models.
+
+## Experiment 4
+
+### 28. `8efb40b` Exp4 pre-registration (2026-12-13 20:38)
+
+**What changed:** `exp4/`: a frozen snapshot of three NYC public-school datasets (2018-19) with the city's ID
+crosswalk as the hidden answer key; exports, key and 151 questions in three strata; the shared matching rules; B4's
+glue and C4's ontology, converter and rules; the harness, scorer and analysis; the memorisation check and DEV pilot;
+`PREREG_EXP4.md` with 38 file hashes, added to `tools/verify_frozen.py`.
+
+**Decisions and why:** Real data with an official crosswalk gives real mess and an exact answer key. Both setups share
+one matcher so that H1 compares forms; C4 became a Python program over the graph so that both could check for unlinked
+records. After DEV put every model at the ceiling, I added the exposed and h3 strata, by rule and before any model saw
+them, and logged each step.
+
+### 29. `cb98c20` Exp4 TEST results (2026-12-14 08:28)
+
+**What changed:** every TEST answer (three models, two repeats), the analysis output, and the log, including one
+deviation: a stopped run restarted in the background, so 949 answers were saved twice; the first saved answer counts
+and the others are archived.
+
+### 30. Exp4 write-up (2026-12-14)
+
+**What changed:** `exp4/README.md`, the notebook (Experiment 4 section), the project README and this file; corrected
+line counts and the build time in `exp4/LOG4.md`.
+
+**Decisions and why:** I led with H1, which for the first time came out against the ontology (two of three models),
+then the silent-error finding, with the deviation and the post-DEV strata stated as limitations.
+
 ---
 
 ## Current status
 
-All three experiments are complete. Total API spend: $7.99 (Experiment 1 $3.08, Experiment 2 $0.84, Experiment 3
-$4.07).
+Experiments 1-4 and the cross-model study are complete. Total API spend: Experiments 1-3 $7.99 (Experiment 1 $3.08,
+Experiment 2 $0.84, Experiment 3 $4.07); cross-model study $4.23; Experiment 4 $6.58.

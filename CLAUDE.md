@@ -28,5 +28,6 @@
 
 ## Current status
 
-Experiment 3 TEST done (H1 not supported, C3 - B3 = 0.000) and H2 change test done (exploratory; see `exp3/LOG3.md`);
-Experiment 3 write-up done (`exp3/README.md`, notebook, project README, PROGRESS.md). All three experiments complete.
+Experiments 1-3 complete. Cross-model study complete (`crossmodel/`). Experiment 4 complete: pre-registered in
+`exp4/PREREG_EXP4.md` (38 hashed files, now frozen), TEST done (H1: C4 below B4 for 2 of 3 models; H2 no difference),
+write-up in `exp4/README.md`, notebook, project README and PROGRESS.md. Experiment 4 spend $6.58 of its $9 cap.

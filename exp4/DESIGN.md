@@ -146,7 +146,7 @@ was made after scoring; later changes are limited to bugs, each logged.
   condition, each logged.
 - **Memorisation check before DEV:** ask each model, with no data, for facts the questions need (a school's building
   or enrolment). Questions the model can answer from memory are reported separately.
-- The B4 and C4 artefacts get the same information and effort; I log line counts, fix counts and review time for each.
+- The B4 and C4 artefacts get the same information and effort; I log line counts, fix counts and build time for each.
 
 ## Decisions (2026-12-13)
 

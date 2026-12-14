@@ -2,9 +2,10 @@
 
 ## TL;DR
 
-Three pre-registered experiments tested whether an AI model answers infrastructure questions better when it works
-from an ontology than from the same knowledge in other forms. In every head-to-head test, the ontology tied with
-ordinary code carrying the same knowledge. What made the difference was the work done before the AI saw anything:
+Four pre-registered experiments tested whether an AI model answers questions about how systems depend on each other
+better when it works from an ontology than from the same knowledge in other forms. In no head-to-head test did the
+ontology beat ordinary code carrying the same knowledge, and on real data it did worse for two of three models. What
+made the difference was the work done before the AI saw anything:
 
 1. **Resolving entities across sources.** With two conflicting sources, the AI alone scored 0.47; once the sources were
    resolved for it, by Python or by an ontology, it scored 1.00 (Experiment 3).
@@ -18,9 +19,13 @@ A pre-registered re-run with five other models, from a 3B model on my laptop to 
 gave the same answer: against code carrying the same knowledge, the ontology was never reliably better. Against prose,
 it was clearly better for the more capable models.
 
+Experiment 4 moved to real data (New York City public schools) with imperfect matching between sources. The ontology
+again gave no advantage, two of three models made more mistakes writing queries against it than calling equivalent
+Python, and every model passed matching errors on as confident, unflagged answers, whichever form it used.
+
 Read more: [research notebook](notebook/blast_radius.ipynb) ·
 [Experiment 1](exp1/README.md) · [Experiment 2](exp2/README.md) · [Experiment 3](exp3/README.md) ·
-[consolidated report](REPORT.md)
+[Experiment 4](exp4/README.md) · [consolidated report](REPORT.md)
 
 ![Every pre-registered comparison with its 95% confidence interval](notebook/summary_ci.png)
 
@@ -35,6 +40,7 @@ the pre-registered primary tests.*
 | **[Experiment 2](exp2/README.md)** | Do *executable* definitions encoded in an ontology (rule-defined classes, materialized before querying) beat the same definitions written as prose? | C2 − B+ = **+0.026** [0.000, +0.071]: **not supported**. Ontology rules and equivalent Python helpers tie exactly (C2 − B++ = 0.000, as predicted) | Ceiling: prose scored 0.97 and both encoded forms 1.00, so little room was left to show a difference | complete, tag `exp2-final` |
 | **[Experiment 3](exp3/README.md)** | Do ontologies pay off with two sources that name the same entities differently (H1), and when definitions change over time (H2)? | C3 − B3 = **0.000** [0.000, 0.000]: **not supported**, both perfect, as expected on ceiling grounds. Both beat the LLM alone (B3 − A3 = C3 − A3 = +0.532 [+0.377, +0.687], two smaller graphs). H2 (exploratory): unchanged C3 broke loudly on all 53 questions, unchanged B3 silently on 18; after 4 changed code lines each, B3 0.981, C3 1.000 | Ceiling: both resolving setups were perfect, so the test could not have shown a difference either way. H2 is two changes, tried once each | complete |
 | **[Cross-model re-run](#cross-model-re-run-does-it-hold-with-other-models)** | Do the three primary tests come out the same way with five other models, from 3B to GPT-4o-mini? | Ontology vs equivalent code (C3 − B3): **no reliable advantage for any model** (Mistral 24B −0.125, contradicted; the rest include 0). Ontology vs prose: **better for 2 of 5 models** in Experiment 1 and **3 of 5** in Experiment 2 | Results count only when the same direction appears for at least 2 of the 5 models. The two smallest models often failed to produce a usable answer when they had to write code or queries | complete, TEST, 3 repeats |
+| **[Experiment 4](exp4/README.md)** | On real data (NYC public schools) with imperfect matching, does an ontology beat code holding the same knowledge (H1), and does either handle matching errors better (H2)? Three models | H1 C4 − B4: Haiku **0.000**, GPT-4o-mini **−0.243** [−0.363, −0.134], Qwen **−0.089** [−0.178, −0.022]: **ontology worse** (2 of 3). H2 silent errors: **no difference**; no model flagged a single matching error | Both setups share one matcher (no wrong links, 97-100% found), so H1 compares forms. The h3 and exposed question sets were added after the DEV pilot, before pre-registration | complete, TEST, 2 repeats |
 
 All differences are mean paired F1 differences on the pre-registered exam questions, with 95% bootstrap confidence
 intervals. The condition codes (A, B, B+, C, ...) are explained in the [legend](#condition-codes).
@@ -154,6 +160,9 @@ Each experiment gives the same AI the same questions about the same company, but
 | **A3** | 3 | AI alone, reading both raw, conflicting sources |
 | **B3** | 3 | AI + ready-made tools: Python glue that resolves both sources and implements every definition |
 | **C3** | 3 | AI + ontology: both sources resolved into one RDF graph with rules, then one SPARQL query |
+| **A4** | 4 | AI alone, reading the three raw school exports (District 1 only) |
+| **B4** | 4 | AI + glue: a Python program over the exports with a library that matches the sources and implements every definition |
+| **C4** | 4 | AI + ontology: a Python program over an RDF graph built from the same matches, with every definition materialized by rules (queried with rdflib/SPARQL) |
 
 ### How answers are scored
 
@@ -342,13 +351,45 @@ cross-source questions; AI alone in Exp 3 on the two smaller companies only):
 
 Details: [pre-registration](crossmodel/PREREG_CROSSMODEL.md), [log](crossmodel/LOG.md).
 
+### Experiment 4: real data, imperfect matching
+
+**Setup.** Experiments 1-3 used made-up companies on which both setups matched every entity perfectly. Experiment 4
+uses three real New York City datasets about the same public schools (the school locations list, a demographic
+snapshot and a building capacity report, 2018-19), produced by different offices, so a school's name differs between
+them: "Sunset Park Prep" in one is "I.S. 821 - K" in another. The city's own ID crosswalk serves as the hidden answer
+key. Buildings play the part of datacenters: "If building M064 closes, how many students in grades 6 to 8 attend the
+schools that have no other building?" Both setups take their links from the same matching rules, which made no wrong
+link and found 97-100% of them, so they hold exactly the same knowledge; a separate set of questions involves the
+schools the rules missed. Three models (Haiku 4.5, GPT-4o-mini, Qwen 2.5 72B) answered every exam question twice.
+
+**Results** (pre-registered; a direction counts if at least 2 of 3 models show it):
+
+| Test | Haiku 4.5 | GPT-4o-mini | Qwen 2.5 72B | Verdict |
+|---|---|---|---|---|
+| H1: ontology − Python glue, clean questions | 0.000 | **−0.243** | **−0.089** | ontology worse (2 of 3) |
+| H2: ontology − Python glue, silent-error rate on questions with a matching error | 0.000 | +0.200 | +0.050 | no difference |
+| H3 (exploratory): questions outside the built-in vocabulary | −0.083 | +0.117 | −0.133 | no consistent direction |
+
+- **The ontology lost on query writing, not knowledge.** With identical knowledge, GPT-4o-mini's ontology programs
+  often failed to run or listed a school as its own neighbour, and Qwen's often found nothing; their Python programs
+  were nearly perfect. Haiku was perfect with both.
+- **Matching errors became silent wrong answers.** Where the shared rules had missed a school, 40-60% of answers
+  were wrong with either form, and in 240 such answers not one model added a caveat, although the unmatched records
+  were one call away.
+- **Real data was more resolvable than I expected.** Equal enrolment across sources did most of the matching; the
+  misses were schools some offices count and others do not (charter schools, special-education programmes).
+
+Details: [Experiment 4 write-up](exp4/README.md), [pre-registration](exp4/PREREG_EXP4.md), [log](exp4/LOG4.md).
+
 ---
 
 ## What this means for ontologies
 
 The usual pitch for ontologies in the age of AI goes like this: write down your business formally, in the standard
 languages, and AI will reason about it more reliably. These experiments do not support that version of the claim.
-In every head-to-head comparison where the same knowledge was available in another form, the formal ontology tied.
+In every head-to-head comparison where the same knowledge was available in another form, the formal ontology tied,
+or, on real data in Experiment 4, did worse for two of three models, because they wrote queries less reliably than
+Python.
 
 But three things clearly did matter, and they are all things an ontology is *supposed* to provide.
 
@@ -358,6 +399,11 @@ When two systems call the same service by different names, and some of their rec
 AI reading both raw sources scored 0.47 on Experiment 3's exam questions. When the identities and conflicts were
 resolved first, by a program applying a clear rulebook, it scored 1.00. The lesson: **an AI model is a poor
 place to do data cleaning and matching. A layer in front of it that has already done that work is a very good one.**
+
+The flip side showed up on real data in Experiment 4: when that layer gets a match wrong, the AI repeats the error
+with full confidence. Every model, in either form, passed matching mistakes on without a word of warning, even with
+the list of unmatched records one call away. **Checking the matching has to be part of the layer, not left to the
+AI.**
 
 ### 2. Defining important ideas once, in a form a computer can execute
 
@@ -370,11 +416,12 @@ that are only described.**
 ### 3. The format does not matter; the work does
 
 Python code and an RDF/OWL ontology carrying the same resolved facts and the same executable definitions performed
-identically. The ontology version also took more effort to build: in Experiment 3, 201 lines of conversion, rules and
-schema against 83 lines of Python for exactly the same behaviour. When the data and a definition changed, both needed
-the same small fix (4 lines of code each). The one real difference was how they broke before the fix: the ontology
-failed loudly, while the AI patched around the Python failure and gave silently wrong answers. That came from where the
-failure was caught, not from the ontology format.
+identically on synthetic data, and on real data the ontology did worse for two of three models. The ontology version
+also took more code to build: in Experiment 3, 201 lines of conversion, rules and schema against 83 lines of Python
+for exactly the same behaviour; in Experiment 4, 179 lines against 75, in the same build time. When the data and a
+definition changed, both needed the same small fix (4 lines of code each). The one real difference was how they broke
+before the fix: the ontology failed loudly, while the AI patched around the Python failure and gave silently wrong
+answers. That came from where the failure was caught, not from the ontology format.
 
 ### The bottom line
 
@@ -396,17 +443,19 @@ support that approach and where they cut against it. It is commentary and infere
 
 ## What these experiments cannot tell you
 
-- **The data is synthetic.** The companies are generated by a program. Real infrastructure is messier in ways a
-  generator cannot fully imitate.
+- **Mostly synthetic data.** Experiments 1-3 use generated companies. Experiment 4 uses real data, but from one city
+  and one domain, chosen because an official ID crosswalk made an exact answer key possible; messier domains have
+  none.
 - **Few models, none at the frontier.** Experiments 1-3 used Haiku 4.5; the re-run added five models up to Qwen 2.5
-  72B and GPT-4o-mini. A much stronger model might behave differently.
-- **One run per question** in Experiments 1 and 2 with Haiku, three in Experiment 3 and in the cross-model re-run.
-  Small differences could be noise.
+  72B and GPT-4o-mini, and Experiment 4 used three. A much stronger model might behave differently.
+- **One run per question** in Experiments 1 and 2 with Haiku, three in Experiment 3 and in the cross-model re-run,
+  two in Experiment 4. Small differences could be noise.
 - **I built everything.** I wrote the generator, the questions, the answer key and every tool the AI setups used.
   That makes it easier to keep the comparisons fair, but it also means the questions fit the tools by construction.
 - **Small numbers.** Each experiment has a few dozen exam questions, so breakdowns by size or question type are
   exploratory.
-- **The cost of building an ontology is only partly measured** (lines of code, not people's time).
+- **The cost of building an ontology is only partly measured**: lines of code throughout, build time only in
+  Experiment 4.
 
 Each experiment's write-up lists its own limitations in full.
 
@@ -424,17 +473,19 @@ bootstrap CIs for model comparisons). Do not add unverified references. -->
 
 ## Future work
 
-With Haiku, the three experiments could not separate the conditions, mostly because both arms were given perfect
-knowledge and hit a ceiling. The cross-model re-run moved the ceiling by changing the model and still found no
-advantage for the ontology over equivalent code. A possible Experiment 4 that tests what was left out:
+With Haiku, the first three experiments could not separate the conditions, mostly because both arms were given
+perfect knowledge and hit a ceiling. The cross-model re-run moved the ceiling by changing the model, and Experiment 4
+added real data, imperfect matching and questions outside the built-in vocabulary; neither found an advantage for the
+ontology. What is still open:
 
-- **Imperfect, noisy entity resolution.** Give both arms a resolution layer that is wrong some of the time, and measure
-  how resolution errors propagate into answers and whether either arm can detect them.
-- **Questions outside the precomputed vocabulary**, where neither the helpers nor the rules already hold the answer.
-- **An ontology arm with Python + rdflib** instead of SPARQL only, to remove the SPARQL-fluency confound seen in
-  Experiment 1.
-- **A larger maintenance test (H2)**, with more changes, made by someone other than the person who built the
-  artifacts.
+- **An ontology without a query language.** In Experiment 4 the ontology arm was a Python program, but the models still
+  wrote SPARQL inside it, and that is where they failed. An arm that reads the same graph through typed Python objects
+  would separate the knowledge form from query-language fluency.
+- **Error detection built into the layer.** No model used the list of unmatched records. Test a layer that refuses or
+  flags answers touching an unmatched record, in code and as ontology constraints (for example SHACL).
+- **Matching without an answer key.** Domains where no official crosswalk exists, scored on a hand-labelled sample.
+- **A larger maintenance test (H2 of Experiment 3)**, with more changes, made by someone other than the person who
+  built the artifacts.
 
 As with the earlier experiments, any of this would be pre-registered before a single exam question is run.
 
@@ -474,6 +525,11 @@ As with the earlier experiments, any of this would be pre-registered before a si
   entities, authority rules, stale records and definitions), C3 (the same resolution and definitions as an ontology
   with materialized rules). Primary test C3 − B3 with a cluster bootstrap by question text and graph seed, three
   repeats per question.
+- **Experiment 4:** A4 (LLM alone, the three school exports in the prompt, District 1 only), B4 (a Python program over
+  the exports with glue that applies the shared matching rules and every definition), C4 (a Python program over an RDF
+  graph built from the same matches, definitions materialized by SPARQL rules, queried with rdflib). Primary tests
+  C4 − B4 on F1 (clean questions) and on the silent-error rate (exposed questions), per-question paired bootstrap at
+  97.5%, two repeats per question, three models; a direction counts if at least 2 of 3 models show it.
 
 ### Repository layout
 
@@ -498,14 +554,20 @@ crossmodel/              re-run of Experiments 1-3 with five other models
   ollama_llm.py openrouter_llm.py   drop-ins for exp1's llm.call (local Ollama, hosted OpenRouter)
   run_crossmodel.py score_crossmodel.py run_all.ps1 run_hosted.ps1
   results/               raw responses per model, experiment, condition and repeat; run logs
+exp4/                    Experiment 4: real NYC school data, imperfect matching, three models
+  README.md PREREG_EXP4.md LOG4.md DESIGN.md
+  fetch4.py key4.py truth4.py questions4.py match4.py glue4.py to_rdf4.py ontology4.ttl rules4.py
+  docs4.py run4.py score4.py analyze4.py verify4.py verify_match4.py test_run4.py
+  data/                  raw snapshot, exports per slice, questions, rdf/; data/hidden/ crosswalk, key, answers
+  results/               raw responses per model, condition, repeat and split; analysis_test.txt
 notebook/                research notebook across experiments; summary_ci.png
 tools/                   verify_frozen.py, run_exp2_check_docs.py, summary_figure.py
-REPORT.md                consolidated technical report on all three experiments
+REPORT.md                consolidated technical report on Experiments 1-3
 ESSAY.md                 commentary: what the results suggest about operational ontologies
 pyproject.toml           dependencies; makes exp1's shared modules importable everywhere
 ```
 
-Experiments 2 and 3 reuse Experiment 1's modules (`truth`, `llm`, `sandbox`, `score`, ...) unmodified;
+Experiments 2-4 reuse Experiment 1's modules (`truth`, `llm`, `sandbox`, `score`, ...) unmodified;
 `pip install -e .` puts `exp1/` on the import path.
 
 ### Setup and reproduce
@@ -516,7 +578,7 @@ Requires Python 3.11 or later (`requires-python = ">=3.11"` in `pyproject.toml`)
 and results:
 
 ```
-python tools/verify_frozen.py                    # every pre-registered file hash, exp1, exp2 and exp3
+python tools/verify_frozen.py                    # every pre-registered file hash, all experiments
 python exp1/test_score.py                        # exp1 scorer tests
 python exp1/test_harness.py                      # exp1 offline harness tests
 python exp2/verify_defs.py                       # exp2 helpers and rules reproduce ground truth
@@ -526,11 +588,15 @@ python exp3/truth3.py                            # exp3 exports consistent with 
 python exp3/verify3.py                           # exp3 glue and rules match the key and ground truth
 python exp3/test_run3.py                         # exp3 docs check, hidden-data guard, offline reproduction
 python exp3/h2/verify_h2.py                      # exp3 H2 edited artifacts reproduce the new ground truth
+python exp4/verify_match4.py                     # exp4 matching rules against the hidden key
+python exp4/verify4.py                           # exp4 glue and rules agree on every question
+python exp4/test_run4.py                         # exp4 offline harness checks
 
 python exp1/score.py test                        # exp1 tables and the paired bootstrap
 python exp2/score2.py test                       # exp2 cluster and per-question bootstraps
 python exp3/analyze3.py                          # exp3 pre-registered TEST analysis
 python crossmodel/score_crossmodel.py --model qwen/qwen-2.5-72b-instruct --exp 3   # cross-model, per model and experiment
+python exp4/analyze4.py --split test             # exp4 pre-registered TEST analysis
 python tools/summary_figure.py                   # the summary figure; checks every CI against the write-ups
 ```
 
@@ -573,6 +639,12 @@ so re-runs of completed experiments cost nothing. Raw responses for every questi
   and checked by `tools/verify_frozen.py`. TEST ran from 2026-11-06 to 2026-11-19. The local model is the 4-bit Ollama
   build identified by its digest; hosted calls record the host that answered. Every stop, restart and deviation is in
   `crossmodel/LOG.md`.
+- **Experiment 4:** pre-registered in `exp4/PREREG_EXP4.md` (committed 2026-12-13, after the DEV pilot and before any
+  TEST call), with the hashes of 38 files (code, data snapshot, key, questions, exports, graphs) checked by
+  `tools/verify_frozen.py`. TEST ran on 2026-12-13. One deviation is logged in `exp4/LOG4.md`: stopping the runs once
+  restarted them in the background, so 949 answers were saved twice; the first saved answer counts and the others are
+  archived.
 - **Cost:** Experiment 1 $3.08, Experiment 2 $0.84, Experiment 3 $4.07 (DEV pilot $0.68, TEST $2.22, H2 $1.17); $7.99 in
   total. Cross-model re-run: $4.23 in OpenRouter charges recorded with the saved answers (the local model is free).
+  Experiment 4: $6.58 (memorisation check and DEV $1.19, TEST $5.39, of which $2.11 duplicates).
 
