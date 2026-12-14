@@ -23,14 +23,24 @@ Experiment 4 moved to real data (New York City public schools) with imperfect ma
 again gave no advantage, two of three models made more mistakes writing queries against it than calling equivalent
 Python, and every model passed matching errors on as confident, unflagged answers, whichever form it used.
 
+### Why I did this project
+
+Ontologies are sold as the way to make AI reliable on business data, and they cost a lot to build. But the evidence
+usually compares an AI given an ontology with an AI given much less, so it cannot say whether the gain comes from the
+ontology or simply from the knowledge put into it. I wanted a fair test: give both sides exactly the same knowledge,
+change only its form, and decide in advance what result would count. The answer matters to anyone choosing between
+investing in ontology tooling and investing in the data work underneath it.
+
 Read more: [research notebook](notebook/blast_radius.ipynb) ·
 [Experiment 1](exp1/README.md) · [Experiment 2](exp2/README.md) · [Experiment 3](exp3/README.md) ·
 [Experiment 4](exp4/README.md) · [consolidated report](REPORT.md)
 
-![Every pre-registered comparison with its 95% confidence interval](notebook/summary_ci.png)
+![Every pre-registered comparison with its confidence interval, for Experiments 1-3, the cross-model re-run and Experiment 4](notebook/summary_ci.png)
 
-*Each experiment's comparisons, recomputed from the committed results by `tools/summary_figure.py`. Bold rows are
-the pre-registered primary tests.*
+*Every study's comparisons, recomputed from the committed results by `tools/summary_figure.py` and checked against the
+published values: Experiments 1-3 (Haiku 4.5), the cross-model re-run's ontology-vs-equivalent-code test for each of
+its five models, and Experiment 4's H1 for each of its three models (97.5% intervals, as pre-registered). Bold rows
+are the pre-registered primary tests.*
 
 ### All results at a glance
 
@@ -56,7 +66,12 @@ Which services stop working, which customers are affected, which contracts are b
 Companies increasingly want AI assistants, built on large language models (the kind of AI behind assistants like
 ChatGPT or Claude), to answer questions like this. A popular claim is that these assistants work much better if they
 are given an **ontology**: a formal, machine-readable description of what exists in the business and how it all
-connects. <!-- TODO: add 2-3 citations to sources making this claim (vendor, practitioner or research). --> Ontologies
+connects. A widely cited benchmark from data.world reported that GPT-4 answered enterprise questions correctly 54% of
+the time over a knowledge graph against 16% over the raw SQL database
+([Sequeda, Allemang and Jacob, 2023](https://arxiv.org/abs/2311.07509)); a follow-up by two of the same authors is
+titled "Ontologies to the Rescue!" ([Allemang and Sequeda, 2024](https://arxiv.org/abs/2405.11706)); and Palantir
+presents its Ontology as the layer through which its AI platform works with an organisation's data, logic and actions
+([Palantir Foundry documentation](https://www.palantir.com/docs/foundry/platform-overview/overview/)). Ontologies
 are expensive to build, so it matters whether the claim is true.
 
 This repository is a series of small, carefully controlled experiments that test it:
@@ -273,9 +288,9 @@ Two hypotheses were tested separately:
 |---|---|---|
 | 0.47 (two smaller companies only) | 1.00 | 1.00 |
 
-The AI alone (A3) was run on the two smaller companies only, as pre-registered.
-<!-- TODO: state why A3 was limited to the two smaller graphs. No reason is recorded in exp3/PREREG_EXP3.md,
-exp3/LOG3.md or exp3/README.md; do not assume context length without checking. -->
+The AI alone (A3) was run on the two smaller companies only, as pre-registered, to save cost: on the largest company
+every A3 question carries both full raw exports in the prompt, and A3 was a descriptive comparison, not part of the
+primary test.
 
 - **The ontology (C3) tied with the Python glue (B3): both were perfect**, so by the rules I wrote in advance H1 was
   **not supported**. **Caveat: this is a ceiling**, and I expected it before the exam: in the practice round both
@@ -435,10 +450,6 @@ Formal standards like RDF and OWL are one way to build that layer. On these task
 than ordinary code. The future of ontologies, on this evidence, is less about formal logic and more about building that
 operational layer well.
 
-I wrote a separate essay on what these results suggest about operational ontologies such as Palantir's, where they
-support that approach and where they cut against it. It is commentary and inference, not a tested result:
-[ESSAY.md](ESSAY.md).
-
 ---
 
 ## What these experiments cannot tell you
@@ -463,11 +474,31 @@ Each experiment's write-up lists its own limitations in full.
 
 ## Related work
 
-<!-- TODO: add 3-5 references, verified, covering (1) LLMs combined with knowledge graphs or ontologies,
-(2) text-to-SPARQL / LLM query generation, (3) evaluation methodology (pre-registration, benchmark contamination,
-bootstrap CIs for model comparisons). Do not add unverified references. -->
+**AI models combined with knowledge graphs and ontologies.** [Pan et al. (2024)](https://arxiv.org/abs/2306.08302),
+*Unifying Large Language Models and Knowledge Graphs: A Roadmap* (IEEE TKDE), surveys the ways the two are combined.
+The closest work to these experiments is the data.world benchmark
+([Sequeda, Allemang and Jacob, 2023](https://arxiv.org/abs/2311.07509)) and its follow-up
+([Allemang and Sequeda, 2024](https://arxiv.org/abs/2405.11706)), which found large accuracy gains from a knowledge
+graph over a raw SQL database. As I read it, that comparison changes the form and the knowledge at once: the
+knowledge-graph side carries a business ontology the SQL side does not have. My experiments hold the knowledge equal and
+change only its form, and then the advantage disappears. GraphRAG
+([Edge et al., 2024](https://arxiv.org/abs/2404.16130)) uses a graph for a different purpose, summarising large text
+collections, and is not tested here.
 
-*To be added.*
+**AI models writing SPARQL.** [Diallo, Reyd and Zouaq (2024)](https://arxiv.org/abs/2304.07772) (IEEE Access), in a
+comparison of neural approaches to SPARQL generation, found that large language models fell short of the desired
+results, and
+[Meyer et al. (2024)](https://arxiv.org/abs/2409.05925) found that the best models fix syntax errors easily but often
+fail to write semantically correct SELECT queries. That matches what I saw: the ontology setups lost when models had
+to write the query logic themselves (Experiment 1's region-failure queries, Experiment 4's GPT-4o-mini and Qwen).
+
+**How the experiments were evaluated.** Pre-registration follows
+[Nosek et al. (2018)](https://doi.org/10.1073/pnas.1708274114), *The preregistration revolution* (PNAS); the paired
+bootstrap confidence intervals follow the practice discussed by
+[Dror et al. (2018)](https://aclanthology.org/P18-1128/), *The Hitchhiker's Guide to Testing Statistical Significance
+in Natural Language Processing* (ACL); and the memorisation check in Experiment 4 answers the contamination risk raised
+by [Sainz et al. (2023)](https://aclanthology.org/2023.findings-emnlp.722/), *NLP Evaluation in trouble* (Findings of
+EMNLP).
 
 ---
 
@@ -562,8 +593,7 @@ exp4/                    Experiment 4: real NYC school data, imperfect matching,
   results/               raw responses per model, condition, repeat and split; analysis_test.txt
 notebook/                research notebook across experiments; summary_ci.png
 tools/                   verify_frozen.py, run_exp2_check_docs.py, summary_figure.py
-REPORT.md                consolidated technical report on Experiments 1-3
-ESSAY.md                 commentary: what the results suggest about operational ontologies
+REPORT.md                consolidated technical report on all the studies
 pyproject.toml           dependencies; makes exp1's shared modules importable everywhere
 ```
 
@@ -648,3 +678,12 @@ so re-runs of completed experiments cost nothing. Raw responses for every questi
   total. Cross-model re-run: $4.23 in OpenRouter charges recorded with the saved answers (the local model is free).
   Experiment 4: $6.58 (memorisation check and DEV $1.19, TEST $5.39, of which $2.11 duplicates).
 
+---
+
+## License
+
+- **Code** (every `.py` file, the ontologies and rules, the run scripts): [MIT](LICENSE).
+- **Text, figures and results** (the write-ups, logs, report, notebook, questions, answer keys and recorded model
+  answers): [CC BY 4.0](LICENSE-CC-BY-4.0). You may share and adapt them with attribution.
+- **Experiment 4's source data** comes from [NYC Open Data](https://opendata.cityofnewyork.us/) and stays under the
+  city's terms of use; the snapshot in `exp4/data/` is included so the results can be checked.

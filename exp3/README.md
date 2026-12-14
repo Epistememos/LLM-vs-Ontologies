@@ -190,7 +190,9 @@ one of its breaks was loud, while 18 of B3's were silent.
   verified against the hidden key. Imperfect resolution, the hard part in practice, was not tested, and it is why H1
   hit the ceiling.
 - **A3 on two sizes only.** The A3 contrast covers the 22- and 120-node graphs (30 cross-source questions), as
-  pre-registered; there is no A3 result on the 567-node graph.
+  pre-registered; there is no A3 result on the 567-node graph. I limited A3 to save cost: on the largest graph every
+  A3 question would carry both full raw exports in the prompt, and A3 was a descriptive comparison, not part of the
+  primary test.
 - **The 22-node A3 explanation is an unregistered inference.**
 - **H2 is two changes with one run each** (n = 1 per change), descriptive only, and the edits were made by the same
   process that wrote the artifacts.
