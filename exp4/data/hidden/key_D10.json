@@ -1,0 +1,5802 @@
+{
+ "slice": "D10",
+ "districts": [
+  "10"
+ ],
+ "schools": {
+  "10X003": {
+   "loc_names": [
+    "P.S. 3 Raul Julia Micro Society"
+   ],
+   "loc_rows": [
+    73
+   ],
+   "demo_name": "P.S. 3 Raul Julia Micro Society",
+   "cap_name": "P.S. 3 - X",
+   "category": "K-8",
+   "primary_building": "X003",
+   "cap_rows": [
+    {
+     "row": 0,
+     "bldg_id": "X003",
+     "org_enroll": 321,
+     "org_target_cap": 474
+    }
+   ],
+   "demo_row": 67,
+   "demo": {
+    "school_name": "P.S. 3 Raul Julia Micro Society",
+    "total_enrollment": 321,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 26,
+    "grade_k": 39,
+    "grade_1": 30,
+    "grade_2": 31,
+    "grade_3": 27,
+    "grade_4": 31,
+    "grade_5": 35,
+    "grade_6": 42,
+    "grade_7": 29,
+    "grade_8": 31,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 179,
+    "male": 142,
+    "asian": 0,
+    "black": 91,
+    "hispanic": 229,
+    "multi_racial": 0,
+    "native_american": 0,
+    "white": 1,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 70,
+    "english_language_learners": 48,
+    "poverty": "Above 95%",
+    "economic_need_index": "91.6%"
+   }
+  },
+  "10X007": {
+   "loc_names": [
+    "Milton Fein School"
+   ],
+   "loc_rows": [
+    45
+   ],
+   "demo_name": "Milton Fein School",
+   "cap_name": "P.S. 7 - X",
+   "category": "Elementary",
+   "primary_building": "X007",
+   "cap_rows": [
+    {
+     "row": 1,
+     "bldg_id": "X007",
+     "org_enroll": 688,
+     "org_target_cap": 569
+    }
+   ],
+   "demo_row": 41,
+   "demo": {
+    "school_name": "Milton Fein School",
+    "total_enrollment": 688,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 78,
+    "grade_1": 82,
+    "grade_2": 84,
+    "grade_3": 103,
+    "grade_4": 189,
+    "grade_5": 152,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 349,
+    "male": 339,
+    "asian": 44,
+    "black": 41,
+    "hispanic": 543,
+    "multi_racial": 2,
+    "native_american": 2,
+    "white": 56,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 86,
+    "english_language_learners": 139,
+    "poverty": "554",
+    "economic_need_index": "75.2%"
+   }
+  },
+  "10X008": {
+   "loc_names": [
+    "P.S. 008 Isaac Varian"
+   ],
+   "loc_rows": [
+    48
+   ],
+   "demo_name": "P.S. 008 Isaac Varian",
+   "cap_name": "P.S. 8 - X",
+   "category": "Elementary",
+   "primary_building": "X008",
+   "cap_rows": [
+    {
+     "row": 3,
+     "bldg_id": "X008",
+     "org_enroll": 809,
+     "org_target_cap": 687
+    },
+    {
+     "row": 141,
+     "bldg_id": "X808",
+     "org_enroll": 130,
+     "org_target_cap": 102
+    }
+   ],
+   "demo_row": 44,
+   "demo": {
+    "school_name": "P.S. 008 Isaac Varian",
+    "total_enrollment": 939,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 141,
+    "grade_1": 146,
+    "grade_2": 151,
+    "grade_3": 140,
+    "grade_4": 169,
+    "grade_5": 192,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 466,
+    "male": 473,
+    "asian": 54,
+    "black": 71,
+    "hispanic": 742,
+    "multi_racial": 2,
+    "native_american": 7,
+    "white": 62,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 212,
+    "english_language_learners": 240,
+    "poverty": "823",
+    "economic_need_index": "86.0%"
+   }
+  },
+  "10X009": {
+   "loc_names": [
+    "P.S. 9 Ryer Avenue Elementary School"
+   ],
+   "loc_rows": [
+    80
+   ],
+   "demo_name": "P.S. 9 Ryer Avenue Elementary School",
+   "cap_name": "P.S. 9 - X",
+   "category": "Elementary",
+   "primary_building": "X009",
+   "cap_rows": [
+    {
+     "row": 5,
+     "bldg_id": "X009",
+     "org_enroll": 675,
+     "org_target_cap": 768
+    },
+    {
+     "row": 160,
+     "bldg_id": "X930",
+     "org_enroll": 155,
+     "org_target_cap": 122
+    }
+   ],
+   "demo_row": 74,
+   "demo": {
+    "school_name": "P.S. 9 Ryer Avenue Elementary School",
+    "total_enrollment": 830,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 69,
+    "grade_k": 101,
+    "grade_1": 121,
+    "grade_2": 117,
+    "grade_3": 142,
+    "grade_4": 145,
+    "grade_5": 135,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 422,
+    "male": 408,
+    "asian": 17,
+    "black": 124,
+    "hispanic": 670,
+    "multi_racial": 1,
+    "native_american": 10,
+    "white": 8,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 185,
+    "english_language_learners": 262,
+    "poverty": "774",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X015": {
+   "loc_names": [
+    "P.S. X015 Institute for Environmental Learning"
+   ],
+   "loc_rows": [
+    81
+   ],
+   "demo_name": "P.S. X015 Institute for Environmental Learning",
+   "cap_name": "P.S. 15 - X",
+   "category": "K-8",
+   "primary_building": "X015",
+   "cap_rows": [
+    {
+     "row": 7,
+     "bldg_id": "X015",
+     "org_enroll": 475,
+     "org_target_cap": 329
+    }
+   ],
+   "demo_row": 75,
+   "demo": {
+    "school_name": "P.S. X015 Institute for Environmental Learning",
+    "total_enrollment": 475,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 45,
+    "grade_1": 47,
+    "grade_2": 52,
+    "grade_3": 50,
+    "grade_4": 46,
+    "grade_5": 62,
+    "grade_6": 59,
+    "grade_7": 59,
+    "grade_8": 55,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 261,
+    "male": 214,
+    "asian": 7,
+    "black": 54,
+    "hispanic": 409,
+    "multi_racial": 3,
+    "native_american": 2,
+    "white": 0,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 98,
+    "english_language_learners": 54,
+    "poverty": "375",
+    "economic_need_index": "86.7%"
+   }
+  },
+  "10X020": {
+   "loc_names": [
+    "PS/MS 20 P.O.George J. Werdann, III"
+   ],
+   "loc_rows": [
+    90
+   ],
+   "demo_name": "PS/MS 20 P.O.George J. Werdann, III",
+   "cap_name": "P.S. 20 - X",
+   "category": "K-8",
+   "primary_building": "X020",
+   "cap_rows": [
+    {
+     "row": 10,
+     "bldg_id": "X020",
+     "org_enroll": 938,
+     "org_target_cap": 968
+    },
+    {
+     "row": 161,
+     "bldg_id": "X931",
+     "org_enroll": 50,
+     "org_target_cap": 39
+    }
+   ],
+   "demo_row": 82,
+   "demo": {
+    "school_name": "PS/MS 20 P.O.George J. Werdann, III",
+    "total_enrollment": 988,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 18,
+    "grade_k": 82,
+    "grade_1": 85,
+    "grade_2": 91,
+    "grade_3": 110,
+    "grade_4": 124,
+    "grade_5": 108,
+    "grade_6": 126,
+    "grade_7": 128,
+    "grade_8": 116,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 465,
+    "male": 523,
+    "asian": 82,
+    "black": 113,
+    "hispanic": 726,
+    "multi_racial": 1,
+    "native_american": 16,
+    "white": 50,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 285,
+    "english_language_learners": 251,
+    "poverty": "Above 95%",
+    "economic_need_index": "88.6%"
+   }
+  },
+  "10X023": {
+   "loc_names": [
+    "P.S. 023 The New Children's School"
+   ],
+   "loc_rows": [
+    49
+   ],
+   "demo_name": "P.S. 023 The New Children's School",
+   "cap_name": "P.S. 23 - X",
+   "category": "Elementary",
+   "primary_building": "X023",
+   "cap_rows": [
+    {
+     "row": 12,
+     "bldg_id": "X023",
+     "org_enroll": 445,
+     "org_target_cap": 465
+    }
+   ],
+   "demo_row": 45,
+   "demo": {
+    "school_name": "P.S. 023 The New Children's School",
+    "total_enrollment": 445,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 54,
+    "grade_k": 49,
+    "grade_1": 80,
+    "grade_2": 62,
+    "grade_3": 54,
+    "grade_4": 63,
+    "grade_5": 83,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 211,
+    "male": 234,
+    "asian": 3,
+    "black": 148,
+    "hispanic": 285,
+    "multi_racial": 4,
+    "native_american": 1,
+    "white": 4,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 120,
+    "english_language_learners": 90,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X024": {
+   "loc_names": [
+    "P.S. 024 Spuyten Duyvil"
+   ],
+   "loc_rows": [
+    50
+   ],
+   "demo_name": "P.S. 024 Spuyten Duyvil",
+   "cap_name": "P.S. 24 - X",
+   "category": "Elementary",
+   "primary_building": "X024",
+   "cap_rows": [
+    {
+     "row": 13,
+     "bldg_id": "X024",
+     "org_enroll": 844,
+     "org_target_cap": 765
+    }
+   ],
+   "demo_row": 46,
+   "demo": {
+    "school_name": "P.S. 024 Spuyten Duyvil",
+    "total_enrollment": 844,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 148,
+    "grade_1": 159,
+    "grade_2": 121,
+    "grade_3": 150,
+    "grade_4": 139,
+    "grade_5": 127,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 408,
+    "male": 436,
+    "asian": 77,
+    "black": 61,
+    "hispanic": 364,
+    "multi_racial": 38,
+    "native_american": 4,
+    "white": 300,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 125,
+    "english_language_learners": 36,
+    "poverty": "239",
+    "economic_need_index": "26.0%"
+   }
+  },
+  "10X032": {
+   "loc_names": [
+    "P.S. 032 Belmont"
+   ],
+   "loc_rows": [
+    51
+   ],
+   "demo_name": "P.S. 032 Belmont",
+   "cap_name": "P.S. 32 - X",
+   "category": "Elementary",
+   "primary_building": "X032",
+   "cap_rows": [
+    {
+     "row": 19,
+     "bldg_id": "X032",
+     "org_enroll": 558,
+     "org_target_cap": 531
+    },
+    {
+     "row": 146,
+     "bldg_id": "X832",
+     "org_enroll": 200,
+     "org_target_cap": 114
+    }
+   ],
+   "demo_row": 47,
+   "demo": {
+    "school_name": "P.S. 032 Belmont",
+    "total_enrollment": 758,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 36,
+    "grade_k": 104,
+    "grade_1": 104,
+    "grade_2": 120,
+    "grade_3": 131,
+    "grade_4": 134,
+    "grade_5": 129,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 408,
+    "male": 350,
+    "asian": 7,
+    "black": 136,
+    "hispanic": 589,
+    "multi_racial": 1,
+    "native_american": 6,
+    "white": 19,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 184,
+    "english_language_learners": 134,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X033": {
+   "loc_names": [
+    "P.S. 033 Timothy Dwight"
+   ],
+   "loc_rows": [
+    52
+   ],
+   "demo_name": "P.S. 033 Timothy Dwight",
+   "cap_name": "P.S. 33 - X",
+   "category": "Elementary",
+   "primary_building": "X033",
+   "cap_rows": [
+    {
+     "row": 20,
+     "bldg_id": "X033",
+     "org_enroll": 682,
+     "org_target_cap": 620
+    },
+    {
+     "row": 164,
+     "bldg_id": "X939",
+     "org_enroll": 208,
+     "org_target_cap": 156
+    }
+   ],
+   "demo_row": 48,
+   "demo": {
+    "school_name": "P.S. 033 Timothy Dwight",
+    "total_enrollment": 890,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 54,
+    "grade_k": 129,
+    "grade_1": 142,
+    "grade_2": 138,
+    "grade_3": 132,
+    "grade_4": 147,
+    "grade_5": 148,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 445,
+    "male": 445,
+    "asian": 6,
+    "black": 87,
+    "hispanic": 765,
+    "multi_racial": 1,
+    "native_american": 21,
+    "white": 10,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 196,
+    "english_language_learners": 215,
+    "poverty": "823",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X037": {
+   "loc_names": [
+    "P.S. X037 - Multiple Intelligence School"
+   ],
+   "loc_rows": [
+    82
+   ],
+   "demo_name": "P.S. X037 - Multiple Intelligence School",
+   "cap_name": "P.S. 37 - X",
+   "category": "K-8",
+   "primary_building": "X037",
+   "cap_rows": [
+    {
+     "row": 22,
+     "bldg_id": "X037",
+     "org_enroll": 630,
+     "org_target_cap": 561
+    }
+   ],
+   "demo_row": 76,
+   "demo": {
+    "school_name": "P.S. X037 - Multiple Intelligence School",
+    "total_enrollment": 630,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 72,
+    "grade_1": 69,
+    "grade_2": 57,
+    "grade_3": 73,
+    "grade_4": 88,
+    "grade_5": 96,
+    "grade_6": 74,
+    "grade_7": 56,
+    "grade_8": 45,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 303,
+    "male": 327,
+    "asian": 12,
+    "black": 133,
+    "hispanic": 465,
+    "multi_racial": 2,
+    "native_american": 5,
+    "white": 12,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 182,
+    "english_language_learners": 97,
+    "poverty": "547",
+    "economic_need_index": "86.8%"
+   }
+  },
+  "10X045": {
+   "loc_names": [
+    "Thomas C. Giordano Middle School 45"
+   ],
+   "loc_rows": [
+    101
+   ],
+   "demo_name": "Thomas C. Giordano Middle School 45",
+   "cap_name": "I.S. 45 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X045",
+   "cap_rows": [
+    {
+     "row": 26,
+     "bldg_id": "X045",
+     "org_enroll": 709,
+     "org_target_cap": 1103
+    }
+   ],
+   "demo_row": 93,
+   "demo": {
+    "school_name": "Thomas C. Giordano Middle School 45",
+    "total_enrollment": 709,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 258,
+    "grade_7": 219,
+    "grade_8": 232,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 351,
+    "male": 358,
+    "asian": 6,
+    "black": 117,
+    "hispanic": 556,
+    "multi_racial": 4,
+    "native_american": 2,
+    "white": 24,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 134,
+    "english_language_learners": 136,
+    "poverty": "Above 95%",
+    "economic_need_index": "92.9%"
+   }
+  },
+  "10X046": {
+   "loc_names": [
+    "P.S. 046 Edgar Allan Poe"
+   ],
+   "loc_rows": [
+    53
+   ],
+   "demo_name": "P.S. 046 Edgar Allan Poe",
+   "cap_name": "P.S. 46 - X",
+   "category": "Elementary",
+   "primary_building": "X046",
+   "cap_rows": [
+    {
+     "row": 28,
+     "bldg_id": "X045",
+     "org_enroll": 137,
+     "org_target_cap": 219
+    },
+    {
+     "row": 29,
+     "bldg_id": "X046",
+     "org_enroll": 716,
+     "org_target_cap": 735
+    }
+   ],
+   "demo_row": 49,
+   "demo": {
+    "school_name": "P.S. 046 Edgar Allan Poe",
+    "total_enrollment": 853,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 133,
+    "grade_1": 148,
+    "grade_2": 142,
+    "grade_3": 152,
+    "grade_4": 146,
+    "grade_5": 132,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 418,
+    "male": 435,
+    "asian": 13,
+    "black": 114,
+    "hispanic": 703,
+    "multi_racial": 3,
+    "native_american": 5,
+    "white": 15,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 213,
+    "english_language_learners": 340,
+    "poverty": "769",
+    "economic_need_index": "94.3%"
+   }
+  },
+  "10X051": {
+   "loc_names": [
+    "P.S. 051 Bronx New School"
+   ],
+   "loc_rows": [
+    54
+   ],
+   "demo_name": "The Bronx STEM and Arts Academy",
+   "cap_name": "P.S. 51 - X",
+   "category": "Elementary",
+   "primary_building": "X781",
+   "cap_rows": [
+    {
+     "row": 138,
+     "bldg_id": "X781",
+     "org_enroll": 205,
+     "org_target_cap": 229
+    }
+   ],
+   "demo_row": 89,
+   "demo": {
+    "school_name": "The Bronx STEM and Arts Academy",
+    "total_enrollment": 205,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 18,
+    "grade_k": 29,
+    "grade_1": 29,
+    "grade_2": 36,
+    "grade_3": 36,
+    "grade_4": 32,
+    "grade_5": 25,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 97,
+    "male": 108,
+    "asian": 4,
+    "black": 64,
+    "hispanic": 133,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 3,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 36,
+    "english_language_learners": 8,
+    "poverty": "177",
+    "economic_need_index": "86.3%"
+   }
+  },
+  "10X054": {
+   "loc_names": [
+    "P.S./I.S. 54"
+   ],
+   "loc_rows": [
+    85
+   ],
+   "demo_name": "P.S./I.S. 54",
+   "cap_name": "P.S. 54 - X",
+   "category": "Elementary",
+   "primary_building": "X054",
+   "cap_rows": [
+    {
+     "row": 30,
+     "bldg_id": "X054",
+     "org_enroll": 475,
+     "org_target_cap": 420
+    }
+   ],
+   "demo_row": 78,
+   "demo": {
+    "school_name": "P.S./I.S. 54",
+    "total_enrollment": 475,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 50,
+    "grade_k": 78,
+    "grade_1": 68,
+    "grade_2": 66,
+    "grade_3": 73,
+    "grade_4": 70,
+    "grade_5": 70,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 239,
+    "male": 236,
+    "asian": 12,
+    "black": 110,
+    "hispanic": 343,
+    "multi_racial": 0,
+    "native_american": 3,
+    "white": 7,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 103,
+    "english_language_learners": 73,
+    "poverty": "Above 95%",
+    "economic_need_index": "93.5%"
+   }
+  },
+  "10X056": {
+   "loc_names": [
+    "P.S. 056 Norwood Heights"
+   ],
+   "loc_rows": [
+    55
+   ],
+   "demo_name": "P.S. 056 Norwood Heights",
+   "cap_name": "P.S. 56 - X",
+   "category": "Elementary",
+   "primary_building": "X056",
+   "cap_rows": [
+    {
+     "row": 31,
+     "bldg_id": "X056",
+     "org_enroll": 669,
+     "org_target_cap": 518
+    }
+   ],
+   "demo_row": 50,
+   "demo": {
+    "school_name": "P.S. 056 Norwood Heights",
+    "total_enrollment": 669,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 86,
+    "grade_1": 121,
+    "grade_2": 126,
+    "grade_3": 115,
+    "grade_4": 115,
+    "grade_5": 106,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 315,
+    "male": 354,
+    "asian": 141,
+    "black": 57,
+    "hispanic": 418,
+    "multi_racial": 1,
+    "native_american": 15,
+    "white": 37,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 181,
+    "english_language_learners": 103,
+    "poverty": "566",
+    "economic_need_index": "90.8%"
+   }
+  },
+  "10X059": {
+   "loc_names": [
+    "P.S. 059 The Community School of Technology"
+   ],
+   "loc_rows": [
+    56
+   ],
+   "demo_name": "P.S. 059 The Community School of Technology",
+   "cap_name": "P.S. 59 - X",
+   "category": "Elementary",
+   "primary_building": "X059",
+   "cap_rows": [
+    {
+     "row": 32,
+     "bldg_id": "X059",
+     "org_enroll": 447,
+     "org_target_cap": 464
+    },
+    {
+     "row": 150,
+     "bldg_id": "X853",
+     "org_enroll": 72,
+     "org_target_cap": 56
+    }
+   ],
+   "demo_row": 51,
+   "demo": {
+    "school_name": "P.S. 059 The Community School of Technology",
+    "total_enrollment": 519,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 46,
+    "grade_k": 65,
+    "grade_1": 74,
+    "grade_2": 75,
+    "grade_3": 92,
+    "grade_4": 85,
+    "grade_5": 82,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 239,
+    "male": 280,
+    "asian": 4,
+    "black": 162,
+    "hispanic": 342,
+    "multi_racial": 0,
+    "native_american": 4,
+    "white": 7,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 161,
+    "english_language_learners": 92,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X077": {
+   "loc_names": [
+    "Bedford Park Elementary School"
+   ],
+   "loc_rows": [
+    4
+   ],
+   "demo_name": "Bedford Park Elementary School",
+   "cap_name": "BEDFORD PARK ELEMENTARY SCHOOL",
+   "category": "Elementary",
+   "primary_building": "X177",
+   "cap_rows": [
+    {
+     "row": 69,
+     "bldg_id": "X177",
+     "org_enroll": 423,
+     "org_target_cap": 540
+    }
+   ],
+   "demo_row": 4,
+   "demo": {
+    "school_name": "Bedford Park Elementary School",
+    "total_enrollment": 423,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 32,
+    "grade_k": 84,
+    "grade_1": 73,
+    "grade_2": 105,
+    "grade_3": 61,
+    "grade_4": 68,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 196,
+    "male": 227,
+    "asian": 56,
+    "black": 26,
+    "hispanic": 284,
+    "multi_racial": 3,
+    "native_american": 5,
+    "white": 49,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 73,
+    "english_language_learners": 119,
+    "poverty": "369",
+    "economic_need_index": "86.8%"
+   }
+  },
+  "10X080": {
+   "loc_names": [
+    "J.H.S. 080 The Mosholu Parkway"
+   ],
+   "loc_rows": [
+    35,
+    36
+   ],
+   "demo_name": "J.H.S. 080 The Mosholu Parkway",
+   "cap_name": "I.S. 80 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X080",
+   "cap_rows": [
+    {
+     "row": 37,
+     "bldg_id": "X080",
+     "org_enroll": 652,
+     "org_target_cap": 663
+    }
+   ],
+   "demo_row": 32,
+   "demo": {
+    "school_name": "J.H.S. 080 The Mosholu Parkway",
+    "total_enrollment": 652,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 204,
+    "grade_7": 222,
+    "grade_8": 226,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 296,
+    "male": 356,
+    "asian": 73,
+    "black": 87,
+    "hispanic": 460,
+    "multi_racial": 2,
+    "native_american": 6,
+    "white": 24,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 165,
+    "english_language_learners": 206,
+    "poverty": "586",
+    "economic_need_index": "90.7%"
+   }
+  },
+  "10X081": {
+   "loc_names": [
+    "P.S. 081 Robert J. Christen"
+   ],
+   "loc_rows": [
+    57
+   ],
+   "demo_name": "P.S. 081 Robert J. Christen",
+   "cap_name": "P.S. 81 - X",
+   "category": "Elementary",
+   "primary_building": "X081",
+   "cap_rows": [
+    {
+     "row": 39,
+     "bldg_id": "X081",
+     "org_enroll": 746,
+     "org_target_cap": 557
+    }
+   ],
+   "demo_row": 52,
+   "demo": {
+    "school_name": "P.S. 081 Robert J. Christen",
+    "total_enrollment": 746,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 138,
+    "grade_1": 133,
+    "grade_2": 118,
+    "grade_3": 113,
+    "grade_4": 122,
+    "grade_5": 122,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 355,
+    "male": 391,
+    "asian": 52,
+    "black": 69,
+    "hispanic": 394,
+    "multi_racial": 21,
+    "native_american": 6,
+    "white": 204,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 141,
+    "english_language_learners": 60,
+    "poverty": "336",
+    "economic_need_index": "40.1%"
+   }
+  },
+  "10X085": {
+   "loc_names": [
+    "P.S. 085 Great Expectations"
+   ],
+   "loc_rows": [
+    58
+   ],
+   "demo_name": "P.S. 085 Great Expectations",
+   "cap_name": "P.S. 85 - X",
+   "category": "Elementary",
+   "primary_building": "X085",
+   "cap_rows": [
+    {
+     "row": 41,
+     "bldg_id": "X085",
+     "org_enroll": 722,
+     "org_target_cap": 831
+    },
+    {
+     "row": 154,
+     "bldg_id": "X885",
+     "org_enroll": 200,
+     "org_target_cap": 157
+    }
+   ],
+   "demo_row": 53,
+   "demo": {
+    "school_name": "P.S. 085 Great Expectations",
+    "total_enrollment": 922,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 76,
+    "grade_k": 147,
+    "grade_1": 133,
+    "grade_2": 146,
+    "grade_3": 135,
+    "grade_4": 141,
+    "grade_5": 144,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 429,
+    "male": 493,
+    "asian": 9,
+    "black": 244,
+    "hispanic": 657,
+    "multi_racial": 2,
+    "native_american": 7,
+    "white": 3,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 207,
+    "english_language_learners": 242,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X086": {
+   "loc_names": [
+    "P.S. 086 Kingsbridge Heights"
+   ],
+   "loc_rows": [
+    59
+   ],
+   "demo_name": "P.S. 086 Kingsbridge Heights",
+   "cap_name": "P.S. 86 - X",
+   "category": "Elementary",
+   "primary_building": "X086",
+   "cap_rows": [
+    {
+     "row": 43,
+     "bldg_id": "X086",
+     "org_enroll": 1443,
+     "org_target_cap": 1119
+    },
+    {
+     "row": 153,
+     "bldg_id": "X868",
+     "org_enroll": 182,
+     "org_target_cap": 146
+    }
+   ],
+   "demo_row": 54,
+   "demo": {
+    "school_name": "P.S. 086 Kingsbridge Heights",
+    "total_enrollment": 1625,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 36,
+    "grade_k": 216,
+    "grade_1": 239,
+    "grade_2": 232,
+    "grade_3": 227,
+    "grade_4": 254,
+    "grade_5": 238,
+    "grade_6": 183,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 806,
+    "male": 819,
+    "asian": 60,
+    "black": 92,
+    "hispanic": 1441,
+    "multi_racial": 1,
+    "native_american": 9,
+    "white": 22,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 343,
+    "english_language_learners": 510,
+    "poverty": "1,435",
+    "economic_need_index": "92.4%"
+   }
+  },
+  "10X091": {
+   "loc_names": [
+    "P.S. 091 Bronx"
+   ],
+   "loc_rows": [
+    60,
+    61
+   ],
+   "demo_name": "P.S. 091 Bronx",
+   "cap_name": "P.S. 91 - X",
+   "category": "Elementary",
+   "primary_building": "X091",
+   "cap_rows": [
+    {
+     "row": 44,
+     "bldg_id": "X091",
+     "org_enroll": 529,
+     "org_target_cap": 626
+    },
+    {
+     "row": 156,
+     "bldg_id": "X891",
+     "org_enroll": 117,
+     "org_target_cap": 74
+    }
+   ],
+   "demo_row": 55,
+   "demo": {
+    "school_name": "P.S. 091 Bronx",
+    "total_enrollment": 646,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 87,
+    "grade_1": 111,
+    "grade_2": 107,
+    "grade_3": 112,
+    "grade_4": 112,
+    "grade_5": 117,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 329,
+    "male": 317,
+    "asian": 23,
+    "black": 95,
+    "hispanic": 504,
+    "multi_racial": 2,
+    "native_american": 9,
+    "white": 12,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 155,
+    "english_language_learners": 261,
+    "poverty": "Above 95%",
+    "economic_need_index": "94.4%"
+   }
+  },
+  "10X094": {
+   "loc_names": [
+    "P.S. 094 Kings College School"
+   ],
+   "loc_rows": [
+    62
+   ],
+   "demo_name": "P.S. 094 Kings College School",
+   "cap_name": "P.S. 94 - X",
+   "category": "Elementary",
+   "primary_building": "X094",
+   "cap_rows": [
+    {
+     "row": 45,
+     "bldg_id": "X094",
+     "org_enroll": 620,
+     "org_target_cap": 597
+    },
+    {
+     "row": 89,
+     "bldg_id": "X361",
+     "org_enroll": 600,
+     "org_target_cap": 431
+    }
+   ],
+   "demo_row": 56,
+   "demo": {
+    "school_name": "P.S. 094 Kings College School",
+    "total_enrollment": 1220,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 208,
+    "grade_1": 219,
+    "grade_2": 207,
+    "grade_3": 202,
+    "grade_4": 194,
+    "grade_5": 190,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 605,
+    "male": 615,
+    "asian": 105,
+    "black": 190,
+    "hispanic": 849,
+    "multi_racial": 4,
+    "native_american": 26,
+    "white": 46,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 296,
+    "english_language_learners": 311,
+    "poverty": "1,139",
+    "economic_need_index": "92.4%"
+   }
+  },
+  "10X095": {
+   "loc_names": [
+    "P.S. 095 Sheila Mencher"
+   ],
+   "loc_rows": [
+    63
+   ],
+   "demo_name": "P.S. 095 Sheila Mencher",
+   "cap_name": "P.S. 95 - X",
+   "category": "K-8",
+   "primary_building": "X095",
+   "cap_rows": [
+    {
+     "row": 48,
+     "bldg_id": "X095",
+     "org_enroll": 1230,
+     "org_target_cap": 1211
+    }
+   ],
+   "demo_row": 57,
+   "demo": {
+    "school_name": "P.S. 095 Sheila Mencher",
+    "total_enrollment": 1230,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 103,
+    "grade_1": 122,
+    "grade_2": 124,
+    "grade_3": 137,
+    "grade_4": 120,
+    "grade_5": 146,
+    "grade_6": 149,
+    "grade_7": 167,
+    "grade_8": 162,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 624,
+    "male": 606,
+    "asian": 70,
+    "black": 202,
+    "hispanic": 880,
+    "multi_racial": 13,
+    "native_american": 11,
+    "white": 54,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 266,
+    "english_language_learners": 199,
+    "poverty": "1,012",
+    "economic_need_index": "86.6%"
+   }
+  },
+  "10X118": {
+   "loc_names": [
+    "J.H.S. 118 William W. Niles"
+   ],
+   "loc_rows": [
+    37
+   ],
+   "demo_name": "J.H.S. 118 William W. Niles",
+   "cap_name": "I.S. 118 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X118",
+   "cap_rows": [
+    {
+     "row": 54,
+     "bldg_id": "X118",
+     "org_enroll": 895,
+     "org_target_cap": 1047
+    },
+    {
+     "row": 163,
+     "bldg_id": "X932",
+     "org_enroll": 210,
+     "org_target_cap": 190
+    }
+   ],
+   "demo_row": 33,
+   "demo": {
+    "school_name": "J.H.S. 118 William W. Niles",
+    "total_enrollment": 1105,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 369,
+    "grade_7": 378,
+    "grade_8": 358,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 560,
+    "male": 545,
+    "asian": 174,
+    "black": 221,
+    "hispanic": 671,
+    "multi_racial": 1,
+    "native_american": 12,
+    "white": 25,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 249,
+    "english_language_learners": 137,
+    "poverty": "1,000",
+    "economic_need_index": "88.3%"
+   }
+  },
+  "10X141": {
+   "loc_names": [
+    "Riverdale / Kingsbridge Academy (Middle School / H"
+   ],
+   "loc_rows": [
+    93
+   ],
+   "demo_name": "Riverdale / Kingsbridge Academy (Middle School / H",
+   "cap_name": "M.S./H.S. 141 - X",
+   "category": "Secondary School",
+   "primary_building": "X141",
+   "cap_rows": [
+    {
+     "row": 61,
+     "bldg_id": "X141",
+     "org_enroll": 1513,
+     "org_target_cap": 1434
+    }
+   ],
+   "demo_row": 83,
+   "demo": {
+    "school_name": "Riverdale / Kingsbridge Academy (Middle School / H",
+    "total_enrollment": 1513,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 273,
+    "grade_7": 272,
+    "grade_8": 240,
+    "grade_9": 218,
+    "grade_10": 209,
+    "grade_11": 151,
+    "grade_12": 150,
+    "female": 741,
+    "male": 772,
+    "asian": 112,
+    "black": 144,
+    "hispanic": 840,
+    "multi_racial": 14,
+    "native_american": 8,
+    "white": 395,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 290,
+    "english_language_learners": 106,
+    "poverty": "791",
+    "economic_need_index": "48.4%"
+   }
+  },
+  "10X159": {
+   "loc_names": [
+    "P.S. 159 Luis Munoz Marin Biling"
+   ],
+   "loc_rows": [
+    64
+   ],
+   "demo_name": "P.S. 159 Luis Munoz Marin Biling",
+   "cap_name": "P.S. 159 - X",
+   "category": "Elementary",
+   "primary_building": "X159",
+   "cap_rows": [
+    {
+     "row": 67,
+     "bldg_id": "X159",
+     "org_enroll": 194,
+     "org_target_cap": 169
+    }
+   ],
+   "demo_row": 58,
+   "demo": {
+    "school_name": "P.S. 159 Luis Munoz Marin Biling",
+    "total_enrollment": 194,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 25,
+    "grade_1": 26,
+    "grade_2": 42,
+    "grade_3": 34,
+    "grade_4": 44,
+    "grade_5": 23,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 114,
+    "male": 80,
+    "asian": 0,
+    "black": 24,
+    "hispanic": 165,
+    "multi_racial": 1,
+    "native_american": 1,
+    "white": 3,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 33,
+    "english_language_learners": 60,
+    "poverty": "170",
+    "economic_need_index": "93.5%"
+   }
+  },
+  "10X205": {
+   "loc_names": [
+    "P.S. 205 Fiorello LaGuardia"
+   ],
+   "loc_rows": [
+    66
+   ],
+   "demo_name": "P.S. 205 Fiorello LaGuardia",
+   "cap_name": "P.S. 205 - X",
+   "category": "Elementary",
+   "primary_building": "X205",
+   "cap_rows": [
+    {
+     "row": 73,
+     "bldg_id": "X205",
+     "org_enroll": 635,
+     "org_target_cap": 537
+    },
+    {
+     "row": 152,
+     "bldg_id": "X864",
+     "org_enroll": 300,
+     "org_target_cap": 234
+    }
+   ],
+   "demo_row": 60,
+   "demo": {
+    "school_name": "P.S. 205 Fiorello LaGuardia",
+    "total_enrollment": 935,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 125,
+    "grade_1": 157,
+    "grade_2": 162,
+    "grade_3": 161,
+    "grade_4": 188,
+    "grade_5": 142,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 486,
+    "male": 449,
+    "asian": 18,
+    "black": 114,
+    "hispanic": 745,
+    "multi_racial": 2,
+    "native_american": 5,
+    "white": 51,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 200,
+    "english_language_learners": 229,
+    "poverty": "845",
+    "economic_need_index": "95.0%"
+   }
+  },
+  "10X206": {
+   "loc_names": [
+    "I.S. 206 Ann Mersereau"
+   ],
+   "loc_rows": [
+    30
+   ],
+   "demo_name": "I.S. 206 Ann Mersereau",
+   "cap_name": "I.S. 206B - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X206",
+   "cap_rows": [
+    {
+     "row": 74,
+     "bldg_id": "X206",
+     "org_enroll": 229,
+     "org_target_cap": 283
+    }
+   ],
+   "demo_row": 27,
+   "demo": {
+    "school_name": "I.S. 206 Ann Mersereau",
+    "total_enrollment": 229,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 95,
+    "grade_7": 68,
+    "grade_8": 66,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 114,
+    "male": 115,
+    "asian": 6,
+    "black": 29,
+    "hispanic": 190,
+    "multi_racial": 0,
+    "native_american": 2,
+    "white": 2,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 67,
+    "english_language_learners": 81,
+    "poverty": "214",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X207": {
+   "loc_names": [
+    "P.S. 207"
+   ],
+   "loc_rows": [
+    67
+   ],
+   "demo_name": "P.S. 207",
+   "cap_name": "P.S. 207 - X",
+   "category": "Early Childhood",
+   "primary_building": "X819",
+   "cap_rows": [
+    {
+     "row": 142,
+     "bldg_id": "X819",
+     "org_enroll": 336,
+     "org_target_cap": 458
+    }
+   ],
+   "demo_row": 61,
+   "demo": {
+    "school_name": "P.S. 207",
+    "total_enrollment": 336,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 35,
+    "grade_k": 60,
+    "grade_1": 99,
+    "grade_2": 64,
+    "grade_3": 78,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 147,
+    "male": 189,
+    "asian": 20,
+    "black": 32,
+    "hispanic": 259,
+    "multi_racial": 1,
+    "native_american": 2,
+    "white": 22,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 73,
+    "english_language_learners": 89,
+    "poverty": "307",
+    "economic_need_index": "89.7%"
+   }
+  },
+  "10X209": {
+   "loc_names": [
+    "P.S. 209"
+   ],
+   "loc_rows": [
+    68
+   ],
+   "demo_name": "P.S. 209",
+   "cap_name": "P.S. 209 - X",
+   "category": "Early Childhood",
+   "primary_building": "X209",
+   "cap_rows": [
+    {
+     "row": 75,
+     "bldg_id": "X209",
+     "org_enroll": 276,
+     "org_target_cap": 154
+    }
+   ],
+   "demo_row": 62,
+   "demo": {
+    "school_name": "P.S. 209",
+    "total_enrollment": 276,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 36,
+    "grade_k": 92,
+    "grade_1": 80,
+    "grade_2": 68,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 148,
+    "male": 128,
+    "asian": 1,
+    "black": 53,
+    "hispanic": 220,
+    "multi_racial": 1,
+    "native_american": 0,
+    "white": 1,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 82,
+    "english_language_learners": 61,
+    "poverty": "262",
+    "economic_need_index": "93.0%"
+   }
+  },
+  "10X213": {
+   "loc_names": [
+    "Bronx Engineering and Technology Academy"
+   ],
+   "loc_rows": [
+    10
+   ],
+   "demo_name": "Bronx Engineering and Technology Academy",
+   "cap_name": "BX ENGINEERING & TECH ACADEMY - X",
+   "category": "High school",
+   "primary_building": "X475",
+   "cap_rows": [
+    {
+     "row": 125,
+     "bldg_id": "X475",
+     "org_enroll": 377,
+     "org_target_cap": 494
+    }
+   ],
+   "demo_row": 10,
+   "demo": {
+    "school_name": "Bronx Engineering and Technology Academy",
+    "total_enrollment": 377,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 117,
+    "grade_10": 103,
+    "grade_11": 88,
+    "grade_12": 69,
+    "female": 59,
+    "male": 318,
+    "asian": 18,
+    "black": 104,
+    "hispanic": 242,
+    "multi_racial": 0,
+    "native_american": 3,
+    "white": 9,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 92,
+    "english_language_learners": 71,
+    "poverty": "353",
+    "economic_need_index": "87.7%"
+   }
+  },
+  "10X225": {
+   "loc_names": [
+    "Theatre Arts Production Company School"
+   ],
+   "loc_rows": [
+    100
+   ],
+   "demo_name": "Theatre Arts Production Company School",
+   "cap_name": "M.S./H.S. 225 - X",
+   "category": "Secondary School",
+   "primary_building": "X137",
+   "cap_rows": [
+    {
+     "row": 59,
+     "bldg_id": "X137",
+     "org_enroll": 540,
+     "org_target_cap": 731
+    }
+   ],
+   "demo_row": 92,
+   "demo": {
+    "school_name": "Theatre Arts Production Company School",
+    "total_enrollment": 540,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 66,
+    "grade_7": 65,
+    "grade_8": 61,
+    "grade_9": 109,
+    "grade_10": 85,
+    "grade_11": 81,
+    "grade_12": 73,
+    "female": 355,
+    "male": 185,
+    "asian": 12,
+    "black": 130,
+    "hispanic": 384,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 9,
+    "missing_race_ethnicity_data": 4,
+    "students_with_disabilities": 125,
+    "english_language_learners": 41,
+    "poverty": "433",
+    "economic_need_index": "87.6%"
+   }
+  },
+  "10X226": {
+   "loc_names": [
+    "P.S. 226"
+   ],
+   "loc_rows": [
+    69
+   ],
+   "demo_name": "P.S. 226",
+   "cap_name": "P.S. 226 - X",
+   "category": "Elementary",
+   "primary_building": "X826",
+   "cap_rows": [
+    {
+     "row": 144,
+     "bldg_id": "X826",
+     "org_enroll": 220,
+     "org_target_cap": 237
+    },
+    {
+     "row": 145,
+     "bldg_id": "X827",
+     "org_enroll": 230,
+     "org_target_cap": 135
+    }
+   ],
+   "demo_row": 63,
+   "demo": {
+    "school_name": "P.S. 226",
+    "total_enrollment": 450,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 36,
+    "grade_k": 60,
+    "grade_1": 72,
+    "grade_2": 74,
+    "grade_3": 70,
+    "grade_4": 62,
+    "grade_5": 76,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 223,
+    "male": 227,
+    "asian": 2,
+    "black": 97,
+    "hispanic": 348,
+    "multi_racial": 0,
+    "native_american": 3,
+    "white": 0,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 88,
+    "english_language_learners": 118,
+    "poverty": "Above 95%",
+    "economic_need_index": "93.6%"
+   }
+  },
+  "10X228": {
+   "loc_names": [
+    "Jonas Bronck Academy"
+   ],
+   "loc_rows": [
+    38
+   ],
+   "demo_name": "Jonas Bronck Academy",
+   "cap_name": "I.S. 228 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X283",
+   "cap_rows": [
+    {
+     "row": 80,
+     "bldg_id": "X283",
+     "org_enroll": 270,
+     "org_target_cap": 231
+    }
+   ],
+   "demo_row": 34,
+   "demo": {
+    "school_name": "Jonas Bronck Academy",
+    "total_enrollment": 270,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 90,
+    "grade_7": 90,
+    "grade_8": 90,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 122,
+    "male": 148,
+    "asian": 18,
+    "black": 39,
+    "hispanic": 205,
+    "multi_racial": 2,
+    "native_american": 1,
+    "white": 5,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 50,
+    "english_language_learners": 19,
+    "poverty": "234",
+    "economic_need_index": "83.8%"
+   }
+  },
+  "10X237": {
+   "loc_names": [
+    "The Marie Curie School for Medicine, Nursing, and"
+   ],
+   "loc_rows": [
+    98
+   ],
+   "demo_name": "The Marie Curie School for Medicine, Nursing, and",
+   "cap_name": "MARIE CURIE HS FOR NURSING - X",
+   "category": "High school",
+   "primary_building": "X143",
+   "cap_rows": [
+    {
+     "row": 64,
+     "bldg_id": "X143",
+     "org_enroll": 430,
+     "org_target_cap": 546
+    }
+   ],
+   "demo_row": 90,
+   "demo": {
+    "school_name": "The Marie Curie School for Medicine, Nursing, and",
+    "total_enrollment": 430,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 127,
+    "grade_10": 128,
+    "grade_11": 90,
+    "grade_12": 85,
+    "female": 312,
+    "male": 118,
+    "asian": 14,
+    "black": 124,
+    "hispanic": 268,
+    "multi_racial": 2,
+    "native_american": 5,
+    "white": 16,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 101,
+    "english_language_learners": 55,
+    "poverty": "334",
+    "economic_need_index": "85.4%"
+   }
+  },
+  "10X243": {
+   "loc_names": [
+    "West Bronx Academy for the Future"
+   ],
+   "loc_rows": [
+    102
+   ],
+   "demo_name": "West Bronx Academy for the Future",
+   "cap_name": "I.S. 243 - X",
+   "category": "Secondary School",
+   "primary_building": "X435",
+   "cap_rows": [
+    {
+     "row": 105,
+     "bldg_id": "X435",
+     "org_enroll": 609,
+     "org_target_cap": 628
+    }
+   ],
+   "demo_row": 94,
+   "demo": {
+    "school_name": "West Bronx Academy for the Future",
+    "total_enrollment": 609,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 97,
+    "grade_7": 99,
+    "grade_8": 86,
+    "grade_9": 127,
+    "grade_10": 88,
+    "grade_11": 63,
+    "grade_12": 49,
+    "female": 288,
+    "male": 321,
+    "asian": 12,
+    "black": 109,
+    "hispanic": 477,
+    "multi_racial": 2,
+    "native_american": 1,
+    "white": 7,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 159,
+    "english_language_learners": 74,
+    "poverty": "576",
+    "economic_need_index": "92.5%"
+   }
+  },
+  "10X244": {
+   "loc_names": [
+    "The New School for Leadership and Journalism"
+   ],
+   "loc_rows": [
+    99
+   ],
+   "demo_name": "The New School for Leadership and Journalism",
+   "cap_name": "I.S. 244 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X143",
+   "cap_rows": [
+    {
+     "row": 63,
+     "bldg_id": "X143",
+     "org_enroll": 748,
+     "org_target_cap": 820
+    }
+   ],
+   "demo_row": 91,
+   "demo": {
+    "school_name": "The New School for Leadership and Journalism",
+    "total_enrollment": 748,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 192,
+    "grade_7": 270,
+    "grade_8": 286,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 353,
+    "male": 395,
+    "asian": 26,
+    "black": 79,
+    "hispanic": 624,
+    "multi_racial": 2,
+    "native_american": 4,
+    "white": 12,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 167,
+    "english_language_learners": 174,
+    "poverty": "Above 95%",
+    "economic_need_index": "88.7%"
+   }
+  },
+  "10X246": {
+   "loc_names": [
+    "P.S. 246 Poe Center"
+   ],
+   "loc_rows": [
+    70
+   ],
+   "demo_name": "P.S. 246 Poe Center",
+   "cap_name": "P.S. 246 - X",
+   "category": "Elementary",
+   "primary_building": "X843",
+   "cap_rows": [
+    {
+     "row": 148,
+     "bldg_id": "X843",
+     "org_enroll": 683,
+     "org_target_cap": 626
+    }
+   ],
+   "demo_row": 64,
+   "demo": {
+    "school_name": "P.S. 246 Poe Center",
+    "total_enrollment": 683,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 102,
+    "grade_1": 111,
+    "grade_2": 108,
+    "grade_3": 98,
+    "grade_4": 130,
+    "grade_5": 134,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 317,
+    "male": 366,
+    "asian": 16,
+    "black": 48,
+    "hispanic": 590,
+    "multi_racial": 1,
+    "native_american": 3,
+    "white": 25,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 148,
+    "english_language_learners": 260,
+    "poverty": "631",
+    "economic_need_index": "94.5%"
+   }
+  },
+  "10X254": {
+   "loc_names": [
+    "I.S. 254"
+   ],
+   "loc_rows": [
+    31
+   ],
+   "demo_name": "I.S. 254",
+   "cap_name": "I.S. 254 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X254",
+   "cap_rows": [
+    {
+     "row": 77,
+     "bldg_id": "X254",
+     "org_enroll": 493,
+     "org_target_cap": 470
+    }
+   ],
+   "demo_row": 28,
+   "demo": {
+    "school_name": "I.S. 254",
+    "total_enrollment": 493,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 149,
+    "grade_7": 182,
+    "grade_8": 162,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 243,
+    "male": 250,
+    "asian": 12,
+    "black": 78,
+    "hispanic": 398,
+    "multi_racial": 1,
+    "native_american": 1,
+    "white": 3,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 135,
+    "english_language_learners": 184,
+    "poverty": "442",
+    "economic_need_index": "93.3%"
+   }
+  },
+  "10X264": {
+   "loc_names": [
+    "Bronx Academy for Software Engineering (BASE)"
+   ],
+   "loc_rows": [
+    6
+   ],
+   "demo_name": "Bronx Academy for Software Engineering (BASE)",
+   "cap_name": "BRONX ACADEMY FOR SOFTWARE ENGINEERING (BASE)",
+   "category": "High school",
+   "primary_building": "X660",
+   "cap_rows": [
+    {
+     "row": 132,
+     "bldg_id": "X660",
+     "org_enroll": 419,
+     "org_target_cap": 523
+    }
+   ],
+   "demo_row": 6,
+   "demo": {
+    "school_name": "Bronx Academy for Software Engineering (BASE)",
+    "total_enrollment": 419,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 113,
+    "grade_10": 114,
+    "grade_11": 100,
+    "grade_12": 92,
+    "female": 95,
+    "male": 324,
+    "asian": 26,
+    "black": 114,
+    "hispanic": 256,
+    "multi_racial": 0,
+    "native_american": 4,
+    "white": 14,
+    "missing_race_ethnicity_data": 5,
+    "students_with_disabilities": 117,
+    "english_language_learners": 38,
+    "poverty": "319",
+    "economic_need_index": "80.2%"
+   }
+  },
+  "10X268": {
+   "loc_names": [
+    "Kingsbridge International High School"
+   ],
+   "loc_rows": [
+    39
+   ],
+   "demo_name": "Kingsbridge International High School",
+   "cap_name": "KINGSBRIDGE INTERNATIONAL HS - X",
+   "category": "High school",
+   "primary_building": "X430",
+   "cap_rows": [
+    {
+     "row": 97,
+     "bldg_id": "X430",
+     "org_enroll": 491,
+     "org_target_cap": 517
+    }
+   ],
+   "demo_row": 35,
+   "demo": {
+    "school_name": "Kingsbridge International High School",
+    "total_enrollment": 491,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 89,
+    "grade_10": 159,
+    "grade_11": 128,
+    "grade_12": 115,
+    "female": 250,
+    "male": 241,
+    "asian": 16,
+    "black": 16,
+    "hispanic": 443,
+    "multi_racial": 0,
+    "native_american": 3,
+    "white": 13,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 22,
+    "english_language_learners": 428,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X279": {
+   "loc_names": [
+    "P.S. 279 Captain Manuel Rivera, Jr."
+   ],
+   "loc_rows": [
+    71
+   ],
+   "demo_name": "P.S. 279 Captain Manuel Rivera, Jr.",
+   "cap_name": "P.S. 279 - X",
+   "category": "K-8",
+   "primary_building": "X279",
+   "cap_rows": [
+    {
+     "row": 79,
+     "bldg_id": "X279",
+     "org_enroll": 931,
+     "org_target_cap": 848
+    },
+    {
+     "row": 157,
+     "bldg_id": "X896",
+     "org_enroll": 100,
+     "org_target_cap": 76
+    }
+   ],
+   "demo_row": 65,
+   "demo": {
+    "school_name": "P.S. 279 Captain Manuel Rivera, Jr.",
+    "total_enrollment": 1031,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 97,
+    "grade_1": 88,
+    "grade_2": 103,
+    "grade_3": 118,
+    "grade_4": 116,
+    "grade_5": 115,
+    "grade_6": 138,
+    "grade_7": 128,
+    "grade_8": 128,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 481,
+    "male": 550,
+    "asian": 34,
+    "black": 165,
+    "hispanic": 820,
+    "multi_racial": 4,
+    "native_american": 5,
+    "white": 3,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 210,
+    "english_language_learners": 282,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X280": {
+   "loc_names": [
+    "P.S./M.S. 280 Mosholu Parkway"
+   ],
+   "loc_rows": [
+    86,
+    87
+   ],
+   "demo_name": "P.S./M.S. 280 Mosholu Parkway",
+   "cap_name": "P.S. 280 - X",
+   "category": "K-8",
+   "primary_building": "X080",
+   "cap_rows": [
+    {
+     "row": 38,
+     "bldg_id": "X080",
+     "org_enroll": 816,
+     "org_target_cap": 582
+    }
+   ],
+   "demo_row": 79,
+   "demo": {
+    "school_name": "P.S./M.S. 280 Mosholu Parkway",
+    "total_enrollment": 816,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 70,
+    "grade_1": 88,
+    "grade_2": 74,
+    "grade_3": 84,
+    "grade_4": 93,
+    "grade_5": 89,
+    "grade_6": 96,
+    "grade_7": 99,
+    "grade_8": 123,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 405,
+    "male": 411,
+    "asian": 78,
+    "black": 63,
+    "hispanic": 628,
+    "multi_racial": 1,
+    "native_american": 4,
+    "white": 42,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 248,
+    "english_language_learners": 139,
+    "poverty": "767",
+    "economic_need_index": "89.2%"
+   }
+  },
+  "10X284": {
+   "loc_names": [
+    "Bronx School of Law and Finance"
+   ],
+   "loc_rows": [
+    12
+   ],
+   "demo_name": "Bronx School of Law and Finance",
+   "cap_name": "BRONX SCHOOL OF LAW & FINANCE - X",
+   "category": "High school",
+   "primary_building": "X475",
+   "cap_rows": [
+    {
+     "row": 123,
+     "bldg_id": "X475",
+     "org_enroll": 369,
+     "org_target_cap": 566
+    }
+   ],
+   "demo_row": 12,
+   "demo": {
+    "school_name": "Bronx School of Law and Finance",
+    "total_enrollment": 369,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 104,
+    "grade_10": 113,
+    "grade_11": 79,
+    "grade_12": 73,
+    "female": 183,
+    "male": 186,
+    "asian": 4,
+    "black": 80,
+    "hispanic": 267,
+    "multi_racial": 1,
+    "native_american": 2,
+    "white": 12,
+    "missing_race_ethnicity_data": 3,
+    "students_with_disabilities": 79,
+    "english_language_learners": 80,
+    "poverty": "326",
+    "economic_need_index": "89.5%"
+   }
+  },
+  "10X291": {
+   "loc_names": [
+    "P.S. 291"
+   ],
+   "loc_rows": [
+    72
+   ],
+   "demo_name": "P.S. 291",
+   "cap_name": "P.S. 291 - X",
+   "category": "Elementary",
+   "primary_building": "X015",
+   "cap_rows": [
+    {
+     "row": 8,
+     "bldg_id": "X015",
+     "org_enroll": 601,
+     "org_target_cap": 472
+    }
+   ],
+   "demo_row": 66,
+   "demo": {
+    "school_name": "P.S. 291",
+    "total_enrollment": 601,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 91,
+    "grade_1": 107,
+    "grade_2": 93,
+    "grade_3": 94,
+    "grade_4": 103,
+    "grade_5": 113,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 294,
+    "male": 307,
+    "asian": 4,
+    "black": 45,
+    "hispanic": 550,
+    "multi_racial": 0,
+    "native_american": 0,
+    "white": 2,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 109,
+    "english_language_learners": 172,
+    "poverty": "Above 95%",
+    "economic_need_index": "93.5%"
+   }
+  },
+  "10X306": {
+   "loc_names": [
+    "P.S. 306"
+   ],
+   "loc_rows": [
+    74
+   ],
+   "demo_name": "P.S. 306",
+   "cap_name": "P.S. 306 - X",
+   "category": "Elementary",
+   "primary_building": "X306",
+   "cap_rows": [
+    {
+     "row": 84,
+     "bldg_id": "X306",
+     "org_enroll": 651,
+     "org_target_cap": 790
+    }
+   ],
+   "demo_row": 68,
+   "demo": {
+    "school_name": "P.S. 306",
+    "total_enrollment": 651,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 85,
+    "grade_1": 112,
+    "grade_2": 120,
+    "grade_3": 98,
+    "grade_4": 113,
+    "grade_5": 123,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 340,
+    "male": 311,
+    "asian": 9,
+    "black": 163,
+    "hispanic": 473,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 5,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 138,
+    "english_language_learners": 106,
+    "poverty": "580",
+    "economic_need_index": "94.7%"
+   }
+  },
+  "10X307": {
+   "loc_names": [
+    "Luisa Pineiro Fuentes School of Science and Discov"
+   ],
+   "loc_rows": [
+    42
+   ],
+   "demo_name": "Luisa Pineiro Fuentes School of Science and Discov",
+   "cap_name": "P.S. 307 - X",
+   "category": "Elementary",
+   "primary_building": "X886",
+   "cap_rows": [
+    {
+     "row": 155,
+     "bldg_id": "X886",
+     "org_enroll": 342,
+     "org_target_cap": 194
+    }
+   ],
+   "demo_row": 38,
+   "demo": {
+    "school_name": "Luisa Pineiro Fuentes School of Science and Discov",
+    "total_enrollment": 342,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 52,
+    "grade_1": 50,
+    "grade_2": 71,
+    "grade_3": 63,
+    "grade_4": 56,
+    "grade_5": 50,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 158,
+    "male": 184,
+    "asian": 19,
+    "black": 18,
+    "hispanic": 299,
+    "multi_racial": 0,
+    "native_american": 0,
+    "white": 6,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 73,
+    "english_language_learners": 144,
+    "poverty": "288",
+    "economic_need_index": "90.0%"
+   }
+  },
+  "10X308": {
+   "loc_names": [
+    "Bronx Dance Academy School"
+   ],
+   "loc_rows": [
+    9
+   ],
+   "demo_name": "Bronx Dance Academy School",
+   "cap_name": "BRONX DANCE ACADEMY - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X852",
+   "cap_rows": [
+    {
+     "row": 149,
+     "bldg_id": "X852",
+     "org_enroll": 271,
+     "org_target_cap": 285
+    }
+   ],
+   "demo_row": 9,
+   "demo": {
+    "school_name": "Bronx Dance Academy School",
+    "total_enrollment": 271,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 93,
+    "grade_7": 94,
+    "grade_8": 84,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 202,
+    "male": 69,
+    "asian": 4,
+    "black": 52,
+    "hispanic": 212,
+    "multi_racial": 0,
+    "native_american": 0,
+    "white": 3,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 61,
+    "english_language_learners": 17,
+    "poverty": "250",
+    "economic_need_index": "88.9%"
+   }
+  },
+  "10X310": {
+   "loc_names": [
+    "P.S. 310 Marble Hill"
+   ],
+   "loc_rows": [
+    75
+   ],
+   "demo_name": "P.S. 310 Marble Hill",
+   "cap_name": "P.S. 310 - X",
+   "category": "Elementary",
+   "primary_building": "X122",
+   "cap_rows": [
+    {
+     "row": 56,
+     "bldg_id": "X122",
+     "org_enroll": 546,
+     "org_target_cap": 710
+    },
+    {
+     "row": 143,
+     "bldg_id": "X822",
+     "org_enroll": 128,
+     "org_target_cap": 117
+    }
+   ],
+   "demo_row": 69,
+   "demo": {
+    "school_name": "P.S. 310 Marble Hill",
+    "total_enrollment": 674,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 68,
+    "grade_k": 91,
+    "grade_1": 96,
+    "grade_2": 113,
+    "grade_3": 97,
+    "grade_4": 107,
+    "grade_5": 102,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 341,
+    "male": 333,
+    "asian": 14,
+    "black": 68,
+    "hispanic": 575,
+    "multi_racial": 1,
+    "native_american": 1,
+    "white": 15,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 117,
+    "english_language_learners": 96,
+    "poverty": "633",
+    "economic_need_index": "87.9%"
+   }
+  },
+  "10X315": {
+   "loc_names": [
+    "P.S. 315 Lab School"
+   ],
+   "loc_rows": [
+    76
+   ],
+   "demo_name": "P.S. 315 Lab School",
+   "cap_name": "P.S. 315 - X",
+   "category": "K-8",
+   "primary_building": "X779",
+   "cap_rows": [
+    {
+     "row": 136,
+     "bldg_id": "X779",
+     "org_enroll": 230,
+     "org_target_cap": 203
+    }
+   ],
+   "demo_row": 70,
+   "demo": {
+    "school_name": "P.S. 315 Lab School",
+    "total_enrollment": 230,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 16,
+    "grade_1": 22,
+    "grade_2": 25,
+    "grade_3": 19,
+    "grade_4": 24,
+    "grade_5": 28,
+    "grade_6": 27,
+    "grade_7": 29,
+    "grade_8": 40,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 117,
+    "male": 113,
+    "asian": 4,
+    "black": 33,
+    "hispanic": 191,
+    "multi_racial": 1,
+    "native_american": 0,
+    "white": 1,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 49,
+    "english_language_learners": 31,
+    "poverty": "216",
+    "economic_need_index": "91.9%"
+   }
+  },
+  "10X319": {
+   "loc_names": [
+    "Providing Urban Learners Success In Education High"
+   ],
+   "loc_rows": [
+    89
+   ],
+   "demo_name": "Providing Urban Learners Success In Education High",
+   "cap_name": "P.U.L.S.E. HS - X",
+   "category": "High school",
+   "primary_building": "X211",
+   "cap_rows": [
+    {
+     "row": 76,
+     "bldg_id": "X211",
+     "org_enroll": 231,
+     "org_target_cap": 341
+    }
+   ],
+   "demo_row": 81,
+   "demo": {
+    "school_name": "Providing Urban Learners Success In Education High",
+    "total_enrollment": 231,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 25,
+    "grade_10": 65,
+    "grade_11": 89,
+    "grade_12": 52,
+    "female": 130,
+    "male": 101,
+    "asian": 0,
+    "black": 21,
+    "hispanic": 137,
+    "multi_racial": 0,
+    "native_american": 73,
+    "white": 0,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 39,
+    "english_language_learners": 17,
+    "poverty": "214",
+    "economic_need_index": "92.8%"
+   }
+  },
+  "10X331": {
+   "loc_names": [
+    "The Bronx School of Young Leaders"
+   ],
+   "loc_rows": [
+    97
+   ],
+   "demo_name": "The Bronx School of Young Leaders",
+   "cap_name": "I.S. 331 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X306",
+   "cap_rows": [
+    {
+     "row": 82,
+     "bldg_id": "X306",
+     "org_enroll": 434,
+     "org_target_cap": 575
+    }
+   ],
+   "demo_row": 88,
+   "demo": {
+    "school_name": "The Bronx School of Young Leaders",
+    "total_enrollment": 434,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 156,
+    "grade_7": 139,
+    "grade_8": 139,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 196,
+    "male": 238,
+    "asian": 5,
+    "black": 115,
+    "hispanic": 311,
+    "multi_racial": 2,
+    "native_american": 0,
+    "white": 1,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 111,
+    "english_language_learners": 89,
+    "poverty": "375",
+    "economic_need_index": "92.4%"
+   }
+  },
+  "10X340": {
+   "loc_names": [
+    "P.S. 340"
+   ],
+   "loc_rows": [
+    77
+   ],
+   "demo_name": "P.S. 340",
+   "cap_name": "P.S. 340 - X",
+   "category": "Elementary",
+   "primary_building": "X340",
+   "cap_rows": [
+    {
+     "row": 87,
+     "bldg_id": "X340",
+     "org_enroll": 593,
+     "org_target_cap": 448
+    }
+   ],
+   "demo_row": 71,
+   "demo": {
+    "school_name": "P.S. 340",
+    "total_enrollment": 593,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 18,
+    "grade_k": 94,
+    "grade_1": 102,
+    "grade_2": 92,
+    "grade_3": 100,
+    "grade_4": 92,
+    "grade_5": 95,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 277,
+    "male": 316,
+    "asian": 11,
+    "black": 47,
+    "hispanic": 519,
+    "multi_racial": 2,
+    "native_american": 1,
+    "white": 13,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 163,
+    "english_language_learners": 180,
+    "poverty": "503",
+    "economic_need_index": "89.1%"
+   }
+  },
+  "10X342": {
+   "loc_names": [
+    "International School for Liberal Arts"
+   ],
+   "loc_rows": [
+    34
+   ],
+   "demo_name": "International School for Liberal Arts",
+   "cap_name": "M.S./H.S. 342 - X",
+   "category": "Secondary School",
+   "primary_building": "X430",
+   "cap_rows": [
+    {
+     "row": 98,
+     "bldg_id": "X430",
+     "org_enroll": 518,
+     "org_target_cap": 673
+    }
+   ],
+   "demo_row": 31,
+   "demo": {
+    "school_name": "International School for Liberal Arts",
+    "total_enrollment": 518,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 47,
+    "grade_7": 53,
+    "grade_8": 47,
+    "grade_9": 94,
+    "grade_10": 79,
+    "grade_11": 103,
+    "grade_12": 95,
+    "female": 251,
+    "male": 267,
+    "asian": 1,
+    "black": 1,
+    "hispanic": 516,
+    "multi_racial": 0,
+    "native_american": 0,
+    "white": 0,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 45,
+    "english_language_learners": 369,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X344": {
+   "loc_names": [
+    "Ampark Neighborhood"
+   ],
+   "loc_rows": [
+    2
+   ],
+   "demo_name": "Ampark Neighborhood",
+   "cap_name": "P.S. 344 - X",
+   "category": "Elementary",
+   "primary_building": "X095",
+   "cap_rows": [
+    {
+     "row": 47,
+     "bldg_id": "X095",
+     "org_enroll": 378,
+     "org_target_cap": 273
+    }
+   ],
+   "demo_row": 2,
+   "demo": {
+    "school_name": "Ampark Neighborhood",
+    "total_enrollment": 378,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 35,
+    "grade_k": 52,
+    "grade_1": 58,
+    "grade_2": 51,
+    "grade_3": 65,
+    "grade_4": 62,
+    "grade_5": 55,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 177,
+    "male": 201,
+    "asian": 14,
+    "black": 49,
+    "hispanic": 237,
+    "multi_racial": 12,
+    "native_american": 3,
+    "white": 63,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 87,
+    "english_language_learners": 14,
+    "poverty": "201",
+    "economic_need_index": "47.8%"
+   }
+  },
+  "10X351": {
+   "loc_names": [
+    "Bronx Collaborative High School"
+   ],
+   "loc_rows": [
+    7
+   ],
+   "demo_name": "Bronx Collaborative High School",
+   "cap_name": "BRONX COLLABORATIVE HIGH SCHOOL",
+   "category": "High school",
+   "primary_building": "X440",
+   "cap_rows": [
+    {
+     "row": 111,
+     "bldg_id": "X440",
+     "org_enroll": 587,
+     "org_target_cap": 428
+    }
+   ],
+   "demo_row": 7,
+   "demo": {
+    "school_name": "Bronx Collaborative High School",
+    "total_enrollment": 587,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 171,
+    "grade_10": 164,
+    "grade_11": 127,
+    "grade_12": 125,
+    "female": 291,
+    "male": 296,
+    "asian": 20,
+    "black": 168,
+    "hispanic": 371,
+    "multi_racial": 4,
+    "native_american": 2,
+    "white": 20,
+    "missing_race_ethnicity_data": 2,
+    "students_with_disabilities": 135,
+    "english_language_learners": 112,
+    "poverty": "481",
+    "economic_need_index": "85.8%"
+   }
+  },
+  "10X353": {
+   "loc_names": [
+    "World View High School"
+   ],
+   "loc_rows": [
+    103
+   ],
+   "demo_name": "World View High School",
+   "cap_name": "WORLD VIEW HIGH SCHOOL",
+   "category": "High school",
+   "primary_building": "X440",
+   "cap_rows": [
+    {
+     "row": 120,
+     "bldg_id": "X440",
+     "org_enroll": 551,
+     "org_target_cap": 776
+    }
+   ],
+   "demo_row": 95,
+   "demo": {
+    "school_name": "World View High School",
+    "total_enrollment": 551,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 161,
+    "grade_10": 140,
+    "grade_11": 151,
+    "grade_12": 99,
+    "female": 305,
+    "male": 246,
+    "asian": 7,
+    "black": 127,
+    "hispanic": 394,
+    "multi_racial": 1,
+    "native_american": 6,
+    "white": 5,
+    "missing_race_ethnicity_data": 11,
+    "students_with_disabilities": 99,
+    "english_language_learners": 138,
+    "poverty": "428",
+    "economic_need_index": "81.4%"
+   }
+  },
+  "10X360": {
+   "loc_names": [
+    "P.S. 360"
+   ],
+   "loc_rows": [
+    78
+   ],
+   "demo_name": "P.S. 360",
+   "cap_name": "P.S. 360 - X",
+   "category": "Elementary",
+   "primary_building": "X360",
+   "cap_rows": [
+    {
+     "row": 88,
+     "bldg_id": "X360",
+     "org_enroll": 433,
+     "org_target_cap": 486
+    }
+   ],
+   "demo_row": 72,
+   "demo": {
+    "school_name": "P.S. 360",
+    "total_enrollment": 433,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 49,
+    "grade_k": 47,
+    "grade_1": 66,
+    "grade_2": 70,
+    "grade_3": 71,
+    "grade_4": 64,
+    "grade_5": 66,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 198,
+    "male": 235,
+    "asian": 9,
+    "black": 48,
+    "hispanic": 361,
+    "multi_racial": 0,
+    "native_american": 2,
+    "white": 13,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 102,
+    "english_language_learners": 78,
+    "poverty": "405",
+    "economic_need_index": "88.2%"
+   }
+  },
+  "10X363": {
+   "loc_names": [
+    "Academy For Personal Leadership And Excellence"
+   ],
+   "loc_rows": [
+    0
+   ],
+   "demo_name": "Academy For Personal Leadership And Excellence",
+   "cap_name": "M.S. 363 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X115",
+   "cap_rows": [
+    {
+     "row": 50,
+     "bldg_id": "X115",
+     "org_enroll": 582,
+     "org_target_cap": 528
+    }
+   ],
+   "demo_row": 0,
+   "demo": {
+    "school_name": "Academy For Personal Leadership And Excellence",
+    "total_enrollment": 582,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 165,
+    "grade_7": 219,
+    "grade_8": 198,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 266,
+    "male": 316,
+    "asian": 11,
+    "black": 63,
+    "hispanic": 495,
+    "multi_racial": 1,
+    "native_american": 5,
+    "white": 7,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 162,
+    "english_language_learners": 183,
+    "poverty": "538",
+    "economic_need_index": "93.3%"
+   }
+  },
+  "10X368": {
+   "loc_names": [
+    "In-Tech Academy (M.S. / High School 368)"
+   ],
+   "loc_rows": [
+    32
+   ],
+   "demo_name": "In-Tech Academy (M.S. / High School 368)",
+   "cap_name": "M.S./H.S. 368 - X",
+   "category": "Secondary School",
+   "primary_building": "X368",
+   "cap_rows": [
+    {
+     "row": 91,
+     "bldg_id": "X368",
+     "org_enroll": 1022,
+     "org_target_cap": 1017
+    }
+   ],
+   "demo_row": 29,
+   "demo": {
+    "school_name": "In-Tech Academy (M.S. / High School 368)",
+    "total_enrollment": 1022,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 149,
+    "grade_7": 155,
+    "grade_8": 176,
+    "grade_9": 175,
+    "grade_10": 167,
+    "grade_11": 97,
+    "grade_12": 103,
+    "female": 463,
+    "male": 559,
+    "asian": 43,
+    "black": 86,
+    "hispanic": 841,
+    "multi_racial": 4,
+    "native_american": 10,
+    "white": 37,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 222,
+    "english_language_learners": 171,
+    "poverty": "882",
+    "economic_need_index": "80.9%"
+   }
+  },
+  "10X374": {
+   "loc_names": [
+    "Knowledge and Power Preparatory Academy Internatio"
+   ],
+   "loc_rows": [
+    41
+   ],
+   "demo_name": "Knowledge and Power Preparatory Academy Internatio",
+   "cap_name": "KAPPA - X",
+   "category": "High school",
+   "primary_building": "X435",
+   "cap_rows": [
+    {
+     "row": 106,
+     "bldg_id": "X435",
+     "org_enroll": 464,
+     "org_target_cap": 477
+    }
+   ],
+   "demo_row": 37,
+   "demo": {
+    "school_name": "Knowledge and Power Preparatory Academy Internatio",
+    "total_enrollment": 464,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 122,
+    "grade_10": 130,
+    "grade_11": 107,
+    "grade_12": 105,
+    "female": 280,
+    "male": 184,
+    "asian": 10,
+    "black": 125,
+    "hispanic": 308,
+    "multi_racial": 1,
+    "native_american": 3,
+    "white": 13,
+    "missing_race_ethnicity_data": 4,
+    "students_with_disabilities": 116,
+    "english_language_learners": 51,
+    "poverty": "409",
+    "economic_need_index": "85.4%"
+   }
+  },
+  "10X382": {
+   "loc_names": [
+    "Elementary School for Math, Science, and Technolog"
+   ],
+   "loc_rows": [
+    22
+   ],
+   "demo_name": "Elementary School for Math, Science, and Technolog",
+   "cap_name": "P.S. 382 - X",
+   "category": "Elementary",
+   "primary_building": "X079",
+   "cap_rows": [
+    {
+     "row": 35,
+     "bldg_id": "X079",
+     "org_enroll": 278,
+     "org_target_cap": 364
+    }
+   ],
+   "demo_row": 20,
+   "demo": {
+    "school_name": "Elementary School for Math, Science, and Technolog",
+    "total_enrollment": 278,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 44,
+    "grade_1": 38,
+    "grade_2": 42,
+    "grade_3": 54,
+    "grade_4": 46,
+    "grade_5": 54,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 145,
+    "male": 133,
+    "asian": 2,
+    "black": 62,
+    "hispanic": 212,
+    "multi_racial": 0,
+    "native_american": 2,
+    "white": 0,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 52,
+    "english_language_learners": 81,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X386": {
+   "loc_names": [
+    "School for Environmental Citizenship"
+   ],
+   "loc_rows": [
+    94
+   ],
+   "demo_name": "School for Environmental Citizenship",
+   "cap_name": "SCHOOL FOR ENVIR CITIZEN - X",
+   "category": "Elementary",
+   "primary_building": "X079",
+   "cap_rows": [
+    {
+     "row": 36,
+     "bldg_id": "X079",
+     "org_enroll": 604,
+     "org_target_cap": 650
+    }
+   ],
+   "demo_row": 85,
+   "demo": {
+    "school_name": "School for Environmental Citizenship",
+    "total_enrollment": 604,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 71,
+    "grade_k": 89,
+    "grade_1": 87,
+    "grade_2": 78,
+    "grade_3": 95,
+    "grade_4": 86,
+    "grade_5": 98,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 280,
+    "male": 324,
+    "asian": 4,
+    "black": 70,
+    "hispanic": 521,
+    "multi_racial": 0,
+    "native_american": 0,
+    "white": 9,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 110,
+    "english_language_learners": 197,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X390": {
+   "loc_names": [
+    "M.S. 390"
+   ],
+   "loc_rows": [
+    43
+   ],
+   "demo_name": "M.S. 390",
+   "cap_name": "I.S. 390 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X026",
+   "cap_rows": [
+    {
+     "row": 14,
+     "bldg_id": "X026",
+     "org_enroll": 539,
+     "org_target_cap": 466
+    }
+   ],
+   "demo_row": 39,
+   "demo": {
+    "school_name": "M.S. 390",
+    "total_enrollment": 539,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 168,
+    "grade_7": 190,
+    "grade_8": 181,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 248,
+    "male": 291,
+    "asian": 6,
+    "black": 70,
+    "hispanic": 460,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 2,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 142,
+    "english_language_learners": 150,
+    "poverty": "Above 95%",
+    "economic_need_index": "93.4%"
+   }
+  },
+  "10X391": {
+   "loc_names": [
+    "The Angelo Patri Middle School"
+   ],
+   "loc_rows": [
+    95
+   ],
+   "demo_name": "The Angelo Patri Middle School",
+   "cap_name": "I.S. 391 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X137",
+   "cap_rows": [
+    {
+     "row": 58,
+     "bldg_id": "X137",
+     "org_enroll": 475,
+     "org_target_cap": 725
+    }
+   ],
+   "demo_row": 86,
+   "demo": {
+    "school_name": "The Angelo Patri Middle School",
+    "total_enrollment": 475,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 150,
+    "grade_7": 173,
+    "grade_8": 152,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 222,
+    "male": 253,
+    "asian": 9,
+    "black": 110,
+    "hispanic": 348,
+    "multi_racial": 0,
+    "native_american": 3,
+    "white": 5,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 127,
+    "english_language_learners": 169,
+    "poverty": "439",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X396": {
+   "loc_names": [
+    "P.S. 396"
+   ],
+   "loc_rows": [
+    79
+   ],
+   "demo_name": "P.S. 396",
+   "cap_name": "P.S. 396 - X",
+   "category": "Elementary",
+   "primary_building": "X026",
+   "cap_rows": [
+    {
+     "row": 16,
+     "bldg_id": "X026",
+     "org_enroll": 291,
+     "org_target_cap": 346
+    }
+   ],
+   "demo_row": 73,
+   "demo": {
+    "school_name": "P.S. 396",
+    "total_enrollment": 291,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 36,
+    "grade_k": 39,
+    "grade_1": 44,
+    "grade_2": 37,
+    "grade_3": 38,
+    "grade_4": 47,
+    "grade_5": 50,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 131,
+    "male": 160,
+    "asian": 3,
+    "black": 52,
+    "hispanic": 234,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 1,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 103,
+    "english_language_learners": 58,
+    "poverty": "271",
+    "economic_need_index": "92.6%"
+   }
+  },
+  "10X397": {
+   "loc_names": [
+    "English Language Learners and International Suppor"
+   ],
+   "loc_rows": [
+    23
+   ],
+   "demo_name": "English Language Learners and International Suppor",
+   "cap_name": "ELLIS PREPARATORY ACADEMY-X",
+   "category": "High school",
+   "primary_building": "X475",
+   "cap_rows": [
+    {
+     "row": 126,
+     "bldg_id": "X475",
+     "org_enroll": 309,
+     "org_target_cap": 501
+    }
+   ],
+   "demo_row": 21,
+   "demo": {
+    "school_name": "English Language Learners and International Suppor",
+    "total_enrollment": 309,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 83,
+    "grade_10": 71,
+    "grade_11": 91,
+    "grade_12": 64,
+    "female": 136,
+    "male": 173,
+    "asian": 7,
+    "black": 66,
+    "hispanic": 214,
+    "multi_racial": 1,
+    "native_american": 8,
+    "white": 13,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 2,
+    "english_language_learners": 295,
+    "poverty": "274",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X433": {
+   "loc_names": [
+    "High School for Teaching and the Professions"
+   ],
+   "loc_rows": [
+    27
+   ],
+   "demo_name": "High School for Teaching and the Professions",
+   "cap_name": "HS OF TEACHING & PROFESSIONS - X",
+   "category": "High school",
+   "primary_building": "X430",
+   "cap_rows": [
+    {
+     "row": 96,
+     "bldg_id": "X430",
+     "org_enroll": 414,
+     "org_target_cap": 564
+    }
+   ],
+   "demo_row": 25,
+   "demo": {
+    "school_name": "High School for Teaching and the Professions",
+    "total_enrollment": 414,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 119,
+    "grade_10": 105,
+    "grade_11": 110,
+    "grade_12": 80,
+    "female": 220,
+    "male": 194,
+    "asian": 12,
+    "black": 60,
+    "hispanic": 319,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 18,
+    "missing_race_ethnicity_data": 4,
+    "students_with_disabilities": 98,
+    "english_language_learners": 109,
+    "poverty": "369",
+    "economic_need_index": "93.6%"
+   }
+  },
+  "10X434": {
+   "loc_names": [
+    "Belmont Preparatory High School"
+   ],
+   "loc_rows": [
+    5
+   ],
+   "demo_name": "Belmont Preparatory High School",
+   "cap_name": "BELMONT PREPARATORY HS - X",
+   "category": "High school",
+   "primary_building": "X435",
+   "cap_rows": [
+    {
+     "row": 101,
+     "bldg_id": "X435",
+     "org_enroll": 390,
+     "org_target_cap": 393
+    }
+   ],
+   "demo_row": 5,
+   "demo": {
+    "school_name": "Belmont Preparatory High School",
+    "total_enrollment": 390,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 132,
+    "grade_10": 103,
+    "grade_11": 77,
+    "grade_12": 78,
+    "female": 214,
+    "male": 176,
+    "asian": 18,
+    "black": 85,
+    "hispanic": 277,
+    "multi_racial": 0,
+    "native_american": 2,
+    "white": 5,
+    "missing_race_ethnicity_data": 3,
+    "students_with_disabilities": 91,
+    "english_language_learners": 47,
+    "poverty": "335",
+    "economic_need_index": "85.3%"
+   }
+  },
+  "10X437": {
+   "loc_names": [
+    "Fordham High School for the Arts"
+   ],
+   "loc_rows": [
+    24
+   ],
+   "demo_name": "Fordham High School for the Arts",
+   "cap_name": "FORDHAM HS FOR THE ARTS - X",
+   "category": "High school",
+   "primary_building": "X435",
+   "cap_rows": [
+    {
+     "row": 102,
+     "bldg_id": "X435",
+     "org_enroll": 319,
+     "org_target_cap": 522
+    }
+   ],
+   "demo_row": 22,
+   "demo": {
+    "school_name": "Fordham High School for the Arts",
+    "total_enrollment": 319,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 90,
+    "grade_10": 96,
+    "grade_11": 71,
+    "grade_12": 62,
+    "female": 243,
+    "male": 76,
+    "asian": 5,
+    "black": 123,
+    "hispanic": 176,
+    "multi_racial": 1,
+    "native_american": 2,
+    "white": 7,
+    "missing_race_ethnicity_data": 5,
+    "students_with_disabilities": 71,
+    "english_language_learners": 12,
+    "poverty": "288",
+    "economic_need_index": "80.9%"
+   }
+  },
+  "10X438": {
+   "loc_names": [
+    "Fordham Leadership Academy"
+   ],
+   "loc_rows": [
+    25
+   ],
+   "demo_name": "Fordham Leadership Academy",
+   "cap_name": "FORDHAM LEADERSHIP ACADEMY - X",
+   "category": "High school",
+   "primary_building": "X435",
+   "cap_rows": [
+    {
+     "row": 103,
+     "bldg_id": "X435",
+     "org_enroll": 352,
+     "org_target_cap": 536
+    }
+   ],
+   "demo_row": 23,
+   "demo": {
+    "school_name": "Fordham Leadership Academy",
+    "total_enrollment": 352,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 123,
+    "grade_10": 101,
+    "grade_11": 70,
+    "grade_12": 58,
+    "female": 161,
+    "male": 191,
+    "asian": 10,
+    "black": 90,
+    "hispanic": 243,
+    "multi_racial": 1,
+    "native_american": 1,
+    "white": 5,
+    "missing_race_ethnicity_data": 2,
+    "students_with_disabilities": 85,
+    "english_language_learners": 70,
+    "poverty": "297",
+    "economic_need_index": "90.2%"
+   }
+  },
+  "10X439": {
+   "loc_names": [
+    "Bronx High School for Law and Community Service"
+   ],
+   "loc_rows": [
+    11
+   ],
+   "demo_name": "Bronx High School for Law and Community Service",
+   "cap_name": "HS OF LAW & COMMUNITY SERV - X",
+   "category": "High school",
+   "primary_building": "X435",
+   "cap_rows": [
+    {
+     "row": 104,
+     "bldg_id": "X435",
+     "org_enroll": 402,
+     "org_target_cap": 457
+    }
+   ],
+   "demo_row": 11,
+   "demo": {
+    "school_name": "Bronx High School for Law and Community Service",
+    "total_enrollment": 402,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 121,
+    "grade_10": 108,
+    "grade_11": 89,
+    "grade_12": 84,
+    "female": 231,
+    "male": 171,
+    "asian": 6,
+    "black": 111,
+    "hispanic": 268,
+    "multi_racial": 1,
+    "native_american": 5,
+    "white": 10,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 103,
+    "english_language_learners": 52,
+    "poverty": "364",
+    "economic_need_index": "88.7%"
+   }
+  },
+  "10X440": {
+   "loc_names": [
+    "DeWitt Clinton High School"
+   ],
+   "loc_rows": [
+    18
+   ],
+   "demo_name": "DeWitt Clinton High School",
+   "cap_name": "DEWITT CLINTON HS - X",
+   "category": "High school",
+   "primary_building": "X440",
+   "cap_rows": [
+    {
+     "row": 113,
+     "bldg_id": "X440",
+     "org_enroll": 1119,
+     "org_target_cap": 1754
+    }
+   ],
+   "demo_row": 18,
+   "demo": {
+    "school_name": "DeWitt Clinton High School",
+    "total_enrollment": 1119,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 380,
+    "grade_10": 260,
+    "grade_11": 264,
+    "grade_12": 215,
+    "female": 483,
+    "male": 636,
+    "asian": 120,
+    "black": 355,
+    "hispanic": 583,
+    "multi_racial": 1,
+    "native_american": 12,
+    "white": 35,
+    "missing_race_ethnicity_data": 13,
+    "students_with_disabilities": 212,
+    "english_language_learners": 166,
+    "poverty": "932",
+    "economic_need_index": "84.3%"
+   }
+  },
+  "10X442": {
+   "loc_names": [
+    "Celia Cruz Bronx High School of Music, The"
+   ],
+   "loc_rows": [
+    14
+   ],
+   "demo_name": "Celia Cruz Bronx High School of Music, The",
+   "cap_name": "CELIA CRUZ HS OF MUSIC - X",
+   "category": "High school",
+   "primary_building": "X430",
+   "cap_rows": [
+    {
+     "row": 94,
+     "bldg_id": "X430",
+     "org_enroll": 421,
+     "org_target_cap": 395
+    }
+   ],
+   "demo_row": 14,
+   "demo": {
+    "school_name": "Celia Cruz Bronx High School of Music, The",
+    "total_enrollment": 421,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 130,
+    "grade_10": 107,
+    "grade_11": 92,
+    "grade_12": 92,
+    "female": 268,
+    "male": 153,
+    "asian": 6,
+    "black": 112,
+    "hispanic": 278,
+    "multi_racial": 1,
+    "native_american": 3,
+    "white": 5,
+    "missing_race_ethnicity_data": 16,
+    "students_with_disabilities": 100,
+    "english_language_learners": 24,
+    "poverty": "367",
+    "economic_need_index": "78.7%"
+   }
+  },
+  "10X445": {
+   "loc_names": [
+    "The Bronx High School of Science"
+   ],
+   "loc_rows": [
+    96
+   ],
+   "demo_name": "The Bronx High School of Science",
+   "cap_name": "BRONX HS OF SCIENCE - X",
+   "category": "High school",
+   "primary_building": "X445",
+   "cap_rows": [
+    {
+     "row": 122,
+     "bldg_id": "X445",
+     "org_enroll": 3016,
+     "org_target_cap": 2333
+    }
+   ],
+   "demo_row": 87,
+   "demo": {
+    "school_name": "The Bronx High School of Science",
+    "total_enrollment": 3016,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 759,
+    "grade_10": 757,
+    "grade_11": 756,
+    "grade_12": 744,
+    "female": 1231,
+    "male": 1785,
+    "asian": 1957,
+    "black": 79,
+    "hispanic": 213,
+    "multi_racial": 74,
+    "native_american": 21,
+    "white": 672,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 46,
+    "english_language_learners": 1,
+    "poverty": "1,314",
+    "economic_need_index": "38.7%"
+   }
+  },
+  "10X447": {
+   "loc_names": [
+    "Creston Academy"
+   ],
+   "loc_rows": [
+    16
+   ],
+   "demo_name": "Creston Academy",
+   "cap_name": "I.S. 447 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X079",
+   "cap_rows": [
+    {
+     "row": 33,
+     "bldg_id": "X079",
+     "org_enroll": 459,
+     "org_target_cap": 416
+    }
+   ],
+   "demo_row": 16,
+   "demo": {
+    "school_name": "Creston Academy",
+    "total_enrollment": 459,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 137,
+    "grade_7": 158,
+    "grade_8": 164,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 229,
+    "male": 230,
+    "asian": 8,
+    "black": 51,
+    "hispanic": 391,
+    "multi_racial": 0,
+    "native_american": 4,
+    "white": 5,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 88,
+    "english_language_learners": 137,
+    "poverty": "Above 95%",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X459": {
+   "loc_names": [
+    "East Fordham Academy for the Arts"
+   ],
+   "loc_rows": [
+    21
+   ],
+   "demo_name": null,
+   "cap_name": "I.S. 459 - X",
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "X115",
+   "cap_rows": [
+    {
+     "row": 49,
+     "bldg_id": "X115",
+     "org_enroll": 296,
+     "org_target_cap": 268
+    }
+   ]
+  },
+  "10X477": {
+   "loc_names": [
+    "Marble Hill High School for International Studies"
+   ],
+   "loc_rows": [
+    44
+   ],
+   "demo_name": "Marble Hill High School for International Studies",
+   "cap_name": "MARBLE HILL INTERNATIONAL HS - X",
+   "category": "High school",
+   "primary_building": "X475",
+   "cap_rows": [
+    {
+     "row": 128,
+     "bldg_id": "X475",
+     "org_enroll": 448,
+     "org_target_cap": 513
+    }
+   ],
+   "demo_row": 40,
+   "demo": {
+    "school_name": "Marble Hill High School for International Studies",
+    "total_enrollment": 448,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 112,
+    "grade_10": 105,
+    "grade_11": 122,
+    "grade_12": 109,
+    "female": 233,
+    "male": 215,
+    "asian": 62,
+    "black": 67,
+    "hispanic": 291,
+    "multi_racial": 0,
+    "native_american": 7,
+    "white": 21,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 60,
+    "english_language_learners": 133,
+    "poverty": "402",
+    "economic_need_index": "86.2%"
+   }
+  },
+  "10X524": {
+   "loc_names": [
+    "Crotona International High School"
+   ],
+   "loc_rows": [
+    17
+   ],
+   "demo_name": "Crotona International High School",
+   "cap_name": "CROTONA INTERNATIONAL HIGH SCHOOL - X",
+   "category": "High school",
+   "primary_building": "X660",
+   "cap_rows": [
+    {
+     "row": 133,
+     "bldg_id": "X660",
+     "org_enroll": 333,
+     "org_target_cap": 439
+    }
+   ],
+   "demo_row": 17,
+   "demo": {
+    "school_name": "Crotona International High School",
+    "total_enrollment": 333,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 75,
+    "grade_10": 87,
+    "grade_11": 96,
+    "grade_12": 75,
+    "female": 168,
+    "male": 165,
+    "asian": 5,
+    "black": 21,
+    "hispanic": 292,
+    "multi_racial": 0,
+    "native_american": 2,
+    "white": 13,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 18,
+    "english_language_learners": 319,
+    "poverty": "288",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "10X535": {
+   "loc_names": [],
+   "loc_rows": [],
+   "demo_name": "Rose Hill Pre-K Center",
+   "cap_name": null,
+   "category": null,
+   "primary_building": null,
+   "cap_rows": [],
+   "demo_row": 84,
+   "demo": {
+    "school_name": "Rose Hill Pre-K Center",
+    "total_enrollment": 338,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 338,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 169,
+    "male": 169,
+    "asian": 5,
+    "black": 87,
+    "hispanic": 234,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 11,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 46,
+    "english_language_learners": 1,
+    "poverty": "280",
+    "economic_need_index": "87.2%"
+   }
+  },
+  "10X546": {
+   "loc_names": [
+    "Bronx Theatre High School"
+   ],
+   "loc_rows": [
+    13
+   ],
+   "demo_name": "Bronx Theatre High School",
+   "cap_name": "BRONX THEATRE HS - X",
+   "category": "High school",
+   "primary_building": "X475",
+   "cap_rows": [
+    {
+     "row": 124,
+     "bldg_id": "X475",
+     "org_enroll": 347,
+     "org_target_cap": 604
+    }
+   ],
+   "demo_row": 13,
+   "demo": {
+    "school_name": "Bronx Theatre High School",
+    "total_enrollment": 347,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 106,
+    "grade_10": 112,
+    "grade_11": 75,
+    "grade_12": 54,
+    "female": 240,
+    "male": 107,
+    "asian": 4,
+    "black": 112,
+    "hispanic": 210,
+    "multi_racial": 0,
+    "native_american": 4,
+    "white": 9,
+    "missing_race_ethnicity_data": 8,
+    "students_with_disabilities": 81,
+    "english_language_learners": 20,
+    "poverty": "295",
+    "economic_need_index": "91.2%"
+   }
+  },
+  "10X549": {
+   "loc_names": [
+    "Discovery High School"
+   ],
+   "loc_rows": [
+    19
+   ],
+   "demo_name": "Discovery High School",
+   "cap_name": "DISCOVERY HS - X",
+   "category": "High school",
+   "primary_building": "X430",
+   "cap_rows": [
+    {
+     "row": 95,
+     "bldg_id": "X430",
+     "org_enroll": 490,
+     "org_target_cap": 559
+    }
+   ],
+   "demo_row": 19,
+   "demo": {
+    "school_name": "Discovery High School",
+    "total_enrollment": 490,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 1,
+    "grade_9": 106,
+    "grade_10": 128,
+    "grade_11": 130,
+    "grade_12": 125,
+    "female": 236,
+    "male": 254,
+    "asian": 20,
+    "black": 81,
+    "hispanic": 372,
+    "multi_racial": 1,
+    "native_american": 1,
+    "white": 11,
+    "missing_race_ethnicity_data": 4,
+    "students_with_disabilities": 124,
+    "english_language_learners": 124,
+    "poverty": "427",
+    "economic_need_index": "91.0%"
+   }
+  },
+  "10X565": {
+   "loc_names": [
+    "High School for Energy and Technology"
+   ],
+   "loc_rows": [
+    26
+   ],
+   "demo_name": "High School for Energy and Technology",
+   "cap_name": "HIGH SCHOOL FOR ENERGY AND TECHNOLOGY - X",
+   "category": "High school",
+   "primary_building": "X660",
+   "cap_rows": [
+    {
+     "row": 134,
+     "bldg_id": "X660",
+     "org_enroll": 406,
+     "org_target_cap": 549
+    }
+   ],
+   "demo_row": 24,
+   "demo": {
+    "school_name": "High School for Energy and Technology",
+    "total_enrollment": 406,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 120,
+    "grade_10": 93,
+    "grade_11": 96,
+    "grade_12": 97,
+    "female": 94,
+    "male": 312,
+    "asian": 15,
+    "black": 98,
+    "hispanic": 284,
+    "multi_racial": 2,
+    "native_american": 2,
+    "white": 5,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 110,
+    "english_language_learners": 58,
+    "poverty": "336",
+    "economic_need_index": "89.3%"
+   }
+  },
+  "10X696": {
+   "loc_names": [
+    "High School of American Studies at Lehman College"
+   ],
+   "loc_rows": [
+    28,
+    29
+   ],
+   "demo_name": "High School of American Studies at Lehman College",
+   "cap_name": "HS OF AMERICAN STUDIES - X",
+   "category": "High school",
+   "primary_building": "X905",
+   "cap_rows": [
+    {
+     "row": 158,
+     "bldg_id": "X905",
+     "org_enroll": 411,
+     "org_target_cap": 333
+    }
+   ],
+   "demo_row": 26,
+   "demo": {
+    "school_name": "High School of American Studies at Lehman College",
+    "total_enrollment": 411,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 105,
+    "grade_10": 96,
+    "grade_11": 110,
+    "grade_12": 100,
+    "female": 214,
+    "male": 197,
+    "asian": 89,
+    "black": 16,
+    "hispanic": 40,
+    "multi_racial": 17,
+    "native_american": 3,
+    "white": 233,
+    "missing_race_ethnicity_data": 13,
+    "students_with_disabilities": 11,
+    "english_language_learners": 0,
+    "poverty": "105",
+    "economic_need_index": "25.9%"
+   }
+  },
+  "75X010": {
+   "loc_names": [],
+   "loc_rows": [],
+   "demo_name": null,
+   "cap_name": "X010 SPED - X",
+   "category": null,
+   "primary_building": null,
+   "cap_rows": [
+    {
+     "row": 9,
+     "bldg_id": "X015",
+     "org_enroll": 119,
+     "org_target_cap": 122
+    },
+    {
+     "row": 17,
+     "bldg_id": "X026",
+     "org_enroll": 28,
+     "org_target_cap": 16
+    }
+   ]
+  },
+  "75X168": {
+   "loc_names": [
+    "P.S. 168"
+   ],
+   "loc_rows": [
+    65
+   ],
+   "demo_name": "P.S. 168",
+   "cap_name": "X168 SPED - X",
+   "category": "K-12 all grades",
+   "primary_building": "X020",
+   "cap_rows": [
+    {
+     "row": 11,
+     "bldg_id": "X020",
+     "org_enroll": 173,
+     "org_target_cap": 208
+    },
+    {
+     "row": 68,
+     "bldg_id": "X160",
+     "org_enroll": 79,
+     "org_target_cap": 65
+    },
+    {
+     "row": 71,
+     "bldg_id": "X183",
+     "org_enroll": 167,
+     "org_target_cap": 165
+    },
+    {
+     "row": 72,
+     "bldg_id": "X194",
+     "org_enroll": 43,
+     "org_target_cap": 53
+    },
+    {
+     "row": 121,
+     "bldg_id": "X440",
+     "org_enroll": 16,
+     "org_target_cap": null
+    },
+    {
+     "row": 147,
+     "bldg_id": "X842",
+     "org_enroll": 48,
+     "org_target_cap": 32
+    },
+    {
+     "row": 162,
+     "bldg_id": "X931",
+     "org_enroll": null,
+     "org_target_cap": null
+    },
+    {
+     "row": 165,
+     "bldg_id": "X973",
+     "org_enroll": null,
+     "org_target_cap": null
+    }
+   ],
+   "demo_row": 59,
+   "demo": {
+    "school_name": "P.S. 168",
+    "total_enrollment": 530,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 15,
+    "grade_k": 20,
+    "grade_1": 50,
+    "grade_2": 54,
+    "grade_3": 73,
+    "grade_4": 59,
+    "grade_5": 88,
+    "grade_6": 49,
+    "grade_7": 46,
+    "grade_8": 60,
+    "grade_9": 4,
+    "grade_10": 9,
+    "grade_11": 1,
+    "grade_12": 2,
+    "female": 123,
+    "male": 407,
+    "asian": 21,
+    "black": 179,
+    "hispanic": 311,
+    "multi_racial": 4,
+    "native_american": 3,
+    "white": 12,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 529,
+    "english_language_learners": 121,
+    "poverty": "486",
+    "economic_need_index": "94.0%"
+   }
+  },
+  "75X186": {
+   "loc_names": [],
+   "loc_rows": [],
+   "demo_name": null,
+   "cap_name": "X186 SPED - X",
+   "category": null,
+   "primary_building": null,
+   "cap_rows": [
+    {
+     "row": 86,
+     "bldg_id": "X306",
+     "org_enroll": 153,
+     "org_target_cap": 157
+    }
+   ]
+  },
+  "75X188": {
+   "loc_names": [
+    "P.S. X188"
+   ],
+   "loc_rows": [
+    83,
+    84
+   ],
+   "demo_name": "P.S. X188",
+   "cap_name": "X188 SPED - X",
+   "category": "K-12 all grades",
+   "primary_building": "X034",
+   "cap_rows": [
+    {
+     "row": 21,
+     "bldg_id": "X034",
+     "org_enroll": 240,
+     "org_target_cap": 259
+    },
+    {
+     "row": 55,
+     "bldg_id": "X120",
+     "org_enroll": 136,
+     "org_target_cap": 208
+    },
+    {
+     "row": 140,
+     "bldg_id": "X790",
+     "org_enroll": 130,
+     "org_target_cap": 127
+    }
+   ],
+   "demo_row": 77,
+   "demo": {
+    "school_name": "P.S. X188",
+    "total_enrollment": 506,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 31,
+    "grade_k": 27,
+    "grade_1": 19,
+    "grade_2": 28,
+    "grade_3": 20,
+    "grade_4": 17,
+    "grade_5": 22,
+    "grade_6": 71,
+    "grade_7": 63,
+    "grade_8": 77,
+    "grade_9": 47,
+    "grade_10": 28,
+    "grade_11": 22,
+    "grade_12": 34,
+    "female": 136,
+    "male": 370,
+    "asian": 13,
+    "black": 189,
+    "hispanic": 277,
+    "multi_racial": 1,
+    "native_american": 8,
+    "white": 17,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 505,
+    "english_language_learners": 113,
+    "poverty": "458",
+    "economic_need_index": "93.4%"
+   }
+  },
+  "75X469": {
+   "loc_names": [
+    "P469X - The Bronx School for Continuous Learners"
+   ],
+   "loc_rows": [
+    88
+   ],
+   "demo_name": "P469X - The Bronx School for Continuous Learners",
+   "cap_name": "P469 - THE BRONX SCHOOL FOR CONTINUOUS LEARNERS - X",
+   "category": "K-8",
+   "primary_building": "X177",
+   "cap_rows": [
+    {
+     "row": 18,
+     "bldg_id": "X027",
+     "org_enroll": 81,
+     "org_target_cap": 62
+    },
+    {
+     "row": 23,
+     "bldg_id": "X042",
+     "org_enroll": 76,
+     "org_target_cap": 63
+    },
+    {
+     "row": 66,
+     "bldg_id": "X147",
+     "org_enroll": 56,
+     "org_target_cap": 38
+    },
+    {
+     "row": 70,
+     "bldg_id": "X177",
+     "org_enroll": 70,
+     "org_target_cap": 37
+    },
+    {
+     "row": 151,
+     "bldg_id": "X855",
+     "org_enroll": 39,
+     "org_target_cap": 30
+    }
+   ],
+   "demo_row": 80,
+   "demo": {
+    "school_name": "P469X - The Bronx School for Continuous Learners",
+    "total_enrollment": 324,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 12,
+    "grade_1": 45,
+    "grade_2": 68,
+    "grade_3": 68,
+    "grade_4": 64,
+    "grade_5": 11,
+    "grade_6": 11,
+    "grade_7": 41,
+    "grade_8": 4,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 66,
+    "male": 258,
+    "asian": 12,
+    "black": 111,
+    "hispanic": 189,
+    "multi_racial": 1,
+    "native_american": 0,
+    "white": 11,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 323,
+    "english_language_learners": 82,
+    "poverty": "306",
+    "economic_need_index": "Above 95%"
+   }
+  },
+  "75X721": {
+   "loc_names": [],
+   "loc_rows": [],
+   "demo_name": null,
+   "cap_name": "X721 SPED - X",
+   "category": null,
+   "primary_building": null,
+   "cap_rows": [
+    {
+     "row": 93,
+     "bldg_id": "X368",
+     "org_enroll": 56,
+     "org_target_cap": 56
+    }
+   ]
+  },
+  "75X811": {
+   "loc_names": [],
+   "loc_rows": [],
+   "demo_name": null,
+   "cap_name": "X811 SPED - X",
+   "category": null,
+   "primary_building": null,
+   "cap_rows": [
+    {
+     "row": 159,
+     "bldg_id": "X905",
+     "org_enroll": 6,
+     "org_target_cap": null
+    }
+   ]
+  },
+  "84X347": {
+   "loc_names": [
+    "International Leadership Charter High School"
+   ],
+   "loc_rows": [
+    33
+   ],
+   "demo_name": "International Leadership Charter High School",
+   "cap_name": null,
+   "category": "High school",
+   "primary_building": "XBAA",
+   "cap_rows": [],
+   "demo_row": 30,
+   "demo": {
+    "school_name": "International Leadership Charter High School",
+    "total_enrollment": 354,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 118,
+    "grade_10": 80,
+    "grade_11": 76,
+    "grade_12": 80,
+    "female": 198,
+    "male": 156,
+    "asian": 6,
+    "black": 42,
+    "hispanic": 282,
+    "multi_racial": 0,
+    "native_american": 0,
+    "white": 9,
+    "missing_race_ethnicity_data": 15,
+    "students_with_disabilities": 61,
+    "english_language_learners": 31,
+    "poverty": "315",
+    "economic_need_index": "80.1%"
+   }
+  },
+  "84X398": {
+   "loc_names": [
+    "Bronx Community Charter School"
+   ],
+   "loc_rows": [
+    8
+   ],
+   "demo_name": "Bronx Community Charter School",
+   "cap_name": null,
+   "category": "K-8",
+   "primary_building": "XAUT",
+   "cap_rows": [],
+   "demo_row": 8,
+   "demo": {
+    "school_name": "Bronx Community Charter School",
+    "total_enrollment": 508,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 52,
+    "grade_1": 52,
+    "grade_2": 53,
+    "grade_3": 50,
+    "grade_4": 76,
+    "grade_5": 74,
+    "grade_6": 52,
+    "grade_7": 51,
+    "grade_8": 48,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 249,
+    "male": 259,
+    "asian": 19,
+    "black": 120,
+    "hispanic": 345,
+    "multi_racial": 4,
+    "native_american": 0,
+    "white": 19,
+    "missing_race_ethnicity_data": 1,
+    "students_with_disabilities": 113,
+    "english_language_learners": 88,
+    "poverty": "445",
+    "economic_need_index": "80.5%"
+   }
+  },
+  "84X429": {
+   "loc_names": [
+    "Charter High School for Law and Social Justice"
+   ],
+   "loc_rows": [
+    15
+   ],
+   "demo_name": "Charter High School for Law and Social Justice",
+   "cap_name": null,
+   "category": "High school",
+   "primary_building": "XABN",
+   "cap_rows": [],
+   "demo_row": 15,
+   "demo": {
+    "school_name": "Charter High School for Law and Social Justice",
+    "total_enrollment": 425,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 100,
+    "grade_10": 130,
+    "grade_11": 96,
+    "grade_12": 99,
+    "female": 254,
+    "male": 171,
+    "asian": 1,
+    "black": 85,
+    "hispanic": 313,
+    "multi_racial": 0,
+    "native_american": 26,
+    "white": 0,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 51,
+    "english_language_learners": 44,
+    "poverty": "332",
+    "economic_need_index": "82.6%"
+   }
+  },
+  "84X460": {
+   "loc_names": [
+    "Atmosphere Charter School"
+   ],
+   "loc_rows": [
+    3
+   ],
+   "demo_name": "Atmosphere Charter School",
+   "cap_name": null,
+   "category": "Junior High-Intermediate-Middle",
+   "primary_building": "XAZI",
+   "cap_rows": [],
+   "demo_row": 3,
+   "demo": {
+    "school_name": "Atmosphere Charter School",
+    "total_enrollment": 408,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 130,
+    "grade_7": 152,
+    "grade_8": 126,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 192,
+    "male": 216,
+    "asian": 4,
+    "black": 72,
+    "hispanic": 322,
+    "multi_racial": 1,
+    "native_american": 1,
+    "white": 8,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 77,
+    "english_language_learners": 45,
+    "poverty": "378",
+    "economic_need_index": "83.9%"
+   }
+  },
+  "84X539": {
+   "loc_names": [
+    "New Visions Charter High School for Advanced Math"
+   ],
+   "loc_rows": [
+    46
+   ],
+   "demo_name": "New Visions Charter High School for Advanced Math",
+   "cap_name": "THE NEW VISIONS CHARTER SCHOOL FOR ADVANCED MATH AND SCIENCE - X",
+   "category": "High school",
+   "primary_building": "X475",
+   "cap_rows": [
+    {
+     "row": 130,
+     "bldg_id": "X475",
+     "org_enroll": 495,
+     "org_target_cap": 645
+    }
+   ],
+   "demo_row": 42,
+   "demo": {
+    "school_name": "New Visions Charter High School for Advanced Math",
+    "total_enrollment": 495,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 131,
+    "grade_10": 136,
+    "grade_11": 112,
+    "grade_12": 116,
+    "female": 215,
+    "male": 280,
+    "asian": 14,
+    "black": 204,
+    "hispanic": 253,
+    "multi_racial": 1,
+    "native_american": 4,
+    "white": 5,
+    "missing_race_ethnicity_data": 14,
+    "students_with_disabilities": 65,
+    "english_language_learners": 31,
+    "poverty": "390",
+    "economic_need_index": "79.9%"
+   }
+  },
+  "84X553": {
+   "loc_names": [
+    "New Visions Charter High School for the Humanities"
+   ],
+   "loc_rows": [
+    47
+   ],
+   "demo_name": "New Visions Charter High School for the Humanities",
+   "cap_name": "THE NEW VISIONS CHARTER SCHOOL FOR THE HUMANITIES - X",
+   "category": "High school",
+   "primary_building": "X475",
+   "cap_rows": [
+    {
+     "row": 131,
+     "bldg_id": "X475",
+     "org_enroll": 539,
+     "org_target_cap": 634
+    }
+   ],
+   "demo_row": 43,
+   "demo": {
+    "school_name": "New Visions Charter High School for the Humanities",
+    "total_enrollment": 539,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 0,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 150,
+    "grade_10": 154,
+    "grade_11": 98,
+    "grade_12": 137,
+    "female": 242,
+    "male": 297,
+    "asian": 9,
+    "black": 177,
+    "hispanic": 336,
+    "multi_racial": 2,
+    "native_american": 5,
+    "white": 5,
+    "missing_race_ethnicity_data": 5,
+    "students_with_disabilities": 110,
+    "english_language_learners": 35,
+    "poverty": "449",
+    "economic_need_index": "81.4%"
+   }
+  },
+  "84X592": {
+   "loc_names": [
+    "Amber Charter School II"
+   ],
+   "loc_rows": [
+    1
+   ],
+   "demo_name": "Amber Charter School Kingsbridge",
+   "cap_name": null,
+   "category": "Elementary",
+   "primary_building": "XAFJ",
+   "cap_rows": [],
+   "demo_row": 1,
+   "demo": {
+    "school_name": "Amber Charter School Kingsbridge",
+    "total_enrollment": 353,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 109,
+    "grade_1": 103,
+    "grade_2": 98,
+    "grade_3": 43,
+    "grade_4": 0,
+    "grade_5": 0,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 175,
+    "male": 178,
+    "asian": 5,
+    "black": 56,
+    "hispanic": 284,
+    "multi_racial": 1,
+    "native_american": 1,
+    "white": 4,
+    "missing_race_ethnicity_data": 2,
+    "students_with_disabilities": 35,
+    "english_language_learners": 38,
+    "poverty": "273",
+    "economic_need_index": "77.6%"
+   }
+  },
+  "84X598": {
+   "loc_names": [
+    "KIPP Freedom Charter School"
+   ],
+   "loc_rows": [
+    40
+   ],
+   "demo_name": "KIPP Freedom Charter School",
+   "cap_name": "KIPP FREEDOM CHARTER SCHOOL - X",
+   "category": "Elementary",
+   "primary_building": "X859",
+   "cap_rows": [
+    {
+     "row": 24,
+     "bldg_id": "X044",
+     "org_enroll": 93,
+     "org_target_cap": 264
+    }
+   ],
+   "demo_row": 36,
+   "demo": {
+    "school_name": "KIPP Freedom Charter School",
+    "total_enrollment": 188,
+    "grade_3k": 0,
+    "grade_pk_half_day_full_day": 0,
+    "grade_k": 93,
+    "grade_1": 0,
+    "grade_2": 0,
+    "grade_3": 0,
+    "grade_4": 0,
+    "grade_5": 95,
+    "grade_6": 0,
+    "grade_7": 0,
+    "grade_8": 0,
+    "grade_9": 0,
+    "grade_10": 0,
+    "grade_11": 0,
+    "grade_12": 0,
+    "female": 100,
+    "male": 88,
+    "asian": 3,
+    "black": 62,
+    "hispanic": 121,
+    "multi_racial": 0,
+    "native_american": 1,
+    "white": 1,
+    "missing_race_ethnicity_data": 0,
+    "students_with_disabilities": 28,
+    "english_language_learners": 25,
+    "poverty": "178",
+    "economic_need_index": "91.2%"
+   }
+  }
+ },
+ "buildings": {
+  "X003": {
+   "name": "P.S. 3 - X",
+   "enroll": 321,
+   "target_cap": 474
+  },
+  "X007": {
+   "name": "P.S. 7 - X",
+   "enroll": 688,
+   "target_cap": 569
+  },
+  "X008": {
+   "name": "P.S. 8 - X",
+   "enroll": 809,
+   "target_cap": 687
+  },
+  "X009": {
+   "name": "P.S. 9 (OLD 115) - X",
+   "enroll": 675,
+   "target_cap": 768
+  },
+  "X015": {
+   "name": "P.S. 15 - X",
+   "enroll": 1195,
+   "target_cap": 923
+  },
+  "X020": {
+   "name": "P.S. 20 - X",
+   "enroll": 1111,
+   "target_cap": 1176
+  },
+  "X023": {
+   "name": "P.S. 23 - X",
+   "enroll": 445,
+   "target_cap": 465
+  },
+  "X024": {
+   "name": "P.S. 24 - X",
+   "enroll": 844,
+   "target_cap": 765
+  },
+  "X026": {
+   "name": "P.S. 396 - X",
+   "enroll": 858,
+   "target_cap": 828
+  },
+  "X027": {
+   "name": "P.S. 277 - X",
+   "enroll": 561,
+   "target_cap": 665
+  },
+  "X032": {
+   "name": "P.S. 32 - X",
+   "enroll": 558,
+   "target_cap": 531
+  },
+  "X033": {
+   "name": "P.S. 33 - X",
+   "enroll": 682,
+   "target_cap": 620
+  },
+  "X034": {
+   "name": "P.S. 34 - X",
+   "enroll": 240,
+   "target_cap": 259
+  },
+  "X037": {
+   "name": "P.S. 37 - X",
+   "enroll": 630,
+   "target_cap": 561
+  },
+  "X042": {
+   "name": "P.S. 42 - X",
+   "enroll": 475,
+   "target_cap": 543
+  },
+  "X044": {
+   "name": "P.S. 44 - X",
+   "enroll": 378,
+   "target_cap": 677
+  },
+  "X045": {
+   "name": "I.S. 45 - X",
+   "enroll": 846,
+   "target_cap": 1322
+  },
+  "X046": {
+   "name": "P.S. 46 - X",
+   "enroll": 716,
+   "target_cap": 735
+  },
+  "X054": {
+   "name": "P.S. 54 - X",
+   "enroll": 475,
+   "target_cap": 420
+  },
+  "X056": {
+   "name": "P.S. 56 - X",
+   "enroll": 669,
+   "target_cap": 518
+  },
+  "X059": {
+   "name": "P.S. 59 - X",
+   "enroll": 447,
+   "target_cap": 464
+  },
+  "X079": {
+   "name": "P.S. 79 - X",
+   "enroll": 1341,
+   "target_cap": 1430
+  },
+  "X080": {
+   "name": "I.S. 80/P.S. 280 - X",
+   "enroll": 1468,
+   "target_cap": 1245
+  },
+  "X081": {
+   "name": "P.S. 81 - X",
+   "enroll": 746,
+   "target_cap": 557
+  },
+  "X085": {
+   "name": "P.S. 85 - X",
+   "enroll": 722,
+   "target_cap": 831
+  },
+  "X086": {
+   "name": "P.S. 86 - X",
+   "enroll": 1443,
+   "target_cap": 1119
+  },
+  "X091": {
+   "name": "P.S. 91 - X",
+   "enroll": 529,
+   "target_cap": 626
+  },
+  "X094": {
+   "name": "P.S. 94 - X",
+   "enroll": 620,
+   "target_cap": 597
+  },
+  "X095": {
+   "name": "P.S. 95 - X",
+   "enroll": 1608,
+   "target_cap": 1484
+  },
+  "X115": {
+   "name": "I.S. 399 (OLD X HS/115) - X",
+   "enroll": 878,
+   "target_cap": 796
+  },
+  "X118": {
+   "name": "I.S. 118 - X",
+   "enroll": 895,
+   "target_cap": 1047
+  },
+  "X120": {
+   "name": "I.S. 301 - X",
+   "enroll": 600,
+   "target_cap": 673
+  },
+  "X122": {
+   "name": "P.S. 310 - X",
+   "enroll": 546,
+   "target_cap": 710
+  },
+  "X137": {
+   "name": "I.S. 391 (UDC) - X",
+   "enroll": 1015,
+   "target_cap": 1456
+  },
+  "X141": {
+   "name": "M.S./H.S. 141 - X",
+   "enroll": 1513,
+   "target_cap": 1434
+  },
+  "X143": {
+   "name": "I.S. 143 - X",
+   "enroll": 1178,
+   "target_cap": 1366
+  },
+  "X147": {
+   "name": "I.S. 339 (OLD 147) - X",
+   "enroll": 835,
+   "target_cap": 1251
+  },
+  "X159": {
+   "name": "P.S. 159 - X",
+   "enroll": 194,
+   "target_cap": 169
+  },
+  "X160": {
+   "name": "P.S. 160 - X",
+   "enroll": 727,
+   "target_cap": 571
+  },
+  "X177": {
+   "name": "THE NORWOOD EAST CAMPUS - X",
+   "enroll": 493,
+   "target_cap": 577
+  },
+  "X183": {
+   "name": "J.H.S. 203 - X",
+   "enroll": 1340,
+   "target_cap": 1646
+  },
+  "X194": {
+   "name": "P.S./I.S. 194 - X",
+   "enroll": 1335,
+   "target_cap": 1051
+  },
+  "X205": {
+   "name": "P.S. 205A (ECF) - X",
+   "enroll": 635,
+   "target_cap": 537
+  },
+  "X206": {
+   "name": "I.S. 206B - X",
+   "enroll": 229,
+   "target_cap": 283
+  },
+  "X209": {
+   "name": "P.S. 209 - X",
+   "enroll": 276,
+   "target_cap": 154
+  },
+  "X211": {
+   "name": "P.U.L.S.E. HS - X",
+   "enroll": 231,
+   "target_cap": 341
+  },
+  "X254": {
+   "name": "I.S. 254 - X",
+   "enroll": 493,
+   "target_cap": 470
+  },
+  "X279": {
+   "name": "P.S. 279 - X",
+   "enroll": 931,
+   "target_cap": 848
+  },
+  "X283": {
+   "name": "JONAS BRONCK ACADEMY - X",
+   "enroll": 270,
+   "target_cap": 231
+  },
+  "X306": {
+   "name": "P.S. 306 - X",
+   "enroll": 1238,
+   "target_cap": 1522
+  },
+  "X340": {
+   "name": "P.S. 340 - X",
+   "enroll": 593,
+   "target_cap": 448
+  },
+  "X360": {
+   "name": "P.S. 360 - X",
+   "enroll": 433,
+   "target_cap": 486
+  },
+  "X361": {
+   "name": "P.S. 94 ANNEX - X",
+   "enroll": 600,
+   "target_cap": 431
+  },
+  "X368": {
+   "name": "M.S./H.S. 368 - X",
+   "enroll": 1078,
+   "target_cap": 1073
+  },
+  "X430": {
+   "name": "WALTON HS - X",
+   "enroll": 2334,
+   "target_cap": 2708
+  },
+  "X435": {
+   "name": "THEODORE ROOSEVELT EDUCATIONAL CAMPUS - X",
+   "enroll": 2536,
+   "target_cap": 3013
+  },
+  "X440": {
+   "name": "DEWITT CLINTON HS - X",
+   "enroll": 2397,
+   "target_cap": 3039
+  },
+  "X445": {
+   "name": "BRONX HS OF SCIENCE - X",
+   "enroll": 3016,
+   "target_cap": 2333
+  },
+  "X475": {
+   "name": "JOHN F. KENNEDY HS - X",
+   "enroll": 2884,
+   "target_cap": 3957
+  },
+  "X660": {
+   "name": "GRACE H. DODGE VOC HS - X",
+   "enroll": 1158,
+   "target_cap": 1511
+  },
+  "X779": {
+   "name": "JEROME PARK EDUCATIONAL BUILDING",
+   "enroll": 230,
+   "target_cap": 203
+  },
+  "X781": {
+   "name": "P.S. 51 - X",
+   "enroll": 205,
+   "target_cap": 229
+  },
+  "X790": {
+   "name": "MOTT HAVEN EDUCATIONAL CAMPUS - X",
+   "enroll": 1924,
+   "target_cap": 1923
+  },
+  "X808": {
+   "name": "P.S. 8 MINISCHOOL - X",
+   "enroll": 130,
+   "target_cap": 102
+  },
+  "X819": {
+   "name": "P.S. 207 - X",
+   "enroll": 336,
+   "target_cap": 458
+  },
+  "X822": {
+   "name": "P.S. 310 MINISCHOOL - X",
+   "enroll": 128,
+   "target_cap": 117
+  },
+  "X826": {
+   "name": "P.S. 226 MINISCHOOL - X",
+   "enroll": 220,
+   "target_cap": 237
+  },
+  "X827": {
+   "name": "P.S. 226 (VAN CARPENTER) - X",
+   "enroll": 230,
+   "target_cap": 135
+  },
+  "X832": {
+   "name": "P.S. 32 MINISCHOOL - X",
+   "enroll": 200,
+   "target_cap": 114
+  },
+  "X842": {
+   "name": "P.S. 95 ANNEX - X",
+   "enroll": 48,
+   "target_cap": 32
+  },
+  "X843": {
+   "name": "P.S. 246 (POE CENTER) - X",
+   "enroll": 683,
+   "target_cap": 626
+  },
+  "X852": {
+   "name": "BRONX DANCE ACADEMY - X",
+   "enroll": 271,
+   "target_cap": 285
+  },
+  "X853": {
+   "name": "P.S. 59 ANNEX - X",
+   "enroll": 72,
+   "target_cap": 56
+  },
+  "X855": {
+   "name": "P.S. 30 ANNEX - X",
+   "enroll": 39,
+   "target_cap": 30
+  },
+  "X864": {
+   "name": "P.S. 205B (ECF) - X",
+   "enroll": 300,
+   "target_cap": 234
+  },
+  "X868": {
+   "name": "P.S. 86 MINISCHOOL - X",
+   "enroll": 182,
+   "target_cap": 146
+  },
+  "X885": {
+   "name": "P.S. 85 MINISCHOOL - X",
+   "enroll": 200,
+   "target_cap": 157
+  },
+  "X886": {
+   "name": "P.S. 86 ANNEX - X",
+   "enroll": 342,
+   "target_cap": 194
+  },
+  "X891": {
+   "name": "P.S. 91 MINISCHOOL - X",
+   "enroll": 117,
+   "target_cap": 74
+  },
+  "X896": {
+   "name": "P.S. 279 ANNEX - X",
+   "enroll": 100,
+   "target_cap": 76
+  },
+  "X905": {
+   "name": "HS OF AMERICAN STUDIES - X",
+   "enroll": 417,
+   "target_cap": 333
+  },
+  "X930": {
+   "name": "P.S. 9 TEMP. C.R. BLDG. - X",
+   "enroll": 155,
+   "target_cap": 122
+  },
+  "X931": {
+   "name": "P.S. 20 TEMP. C.R. BLDG. - X",
+   "enroll": 50,
+   "target_cap": 39
+  },
+  "X932": {
+   "name": "I.S. 118 TEMP. C.R. BLDG. - X",
+   "enroll": 210,
+   "target_cap": 190
+  },
+  "X939": {
+   "name": "P.S. 33 ANNEX - X",
+   "enroll": 208,
+   "target_cap": 156
+  },
+  "X973": {
+   "name": "M.S./H.S. 270 - X",
+   "enroll": 673,
+   "target_cap": 501
+  }
+ },
+ "unmatched_rows": {
+  "locations": [
+   20,
+   91,
+   92
+  ],
+  "demographics": [],
+  "capacity": [
+   2,
+   4,
+   6,
+   15,
+   25,
+   27,
+   34,
+   40,
+   42,
+   46,
+   51,
+   52,
+   53,
+   57,
+   60,
+   62,
+   65,
+   78,
+   81,
+   83,
+   85,
+   90,
+   92,
+   99,
+   100,
+   107,
+   108,
+   109,
+   110,
+   112,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   127,
+   129,
+   135,
+   137,
+   139
+  ]
+ }
+}

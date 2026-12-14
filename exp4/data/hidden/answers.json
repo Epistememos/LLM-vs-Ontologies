@@ -1,0 +1,1326 @@
+{
+ "e4-D1-00": {
+  "answer": 543,
+  "params": {
+   "building": "M142",
+   "band": "elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-01": {
+  "answer": 197,
+  "params": {
+   "building": "M056",
+   "band": "high"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-02": {
+  "answer": 362,
+  "params": {
+   "building": "M064",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-03": {
+  "answer": 381,
+  "params": {
+   "building": "M510",
+   "band": "high"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-04": {
+  "answer": 477,
+  "params": {
+   "building": "M063",
+   "band": "elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-05": {
+  "answer": 34,
+  "params": {
+   "building": "M064"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-06": {
+  "answer": 15,
+  "params": {
+   "building": "M510"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-07": {
+  "answer": 61,
+  "params": {
+   "building": "M142"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-08": {
+  "answer": 8,
+  "params": {
+   "building": "M063"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-09": {
+  "answer": 9,
+  "params": {
+   "building": "M060"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-10": {
+  "answer": [
+   "84M080"
+  ],
+  "params": {
+   "building": "M056",
+   "category": "Elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-11": {
+  "answer": [
+   "01M064",
+   "01M364"
+  ],
+  "params": {
+   "building": "M064",
+   "category": "Elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-12": {
+  "answer": [
+   "01M450"
+  ],
+  "params": {
+   "building": "M060",
+   "category": "Secondary School"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-13": {
+  "answer": [
+   "01M142",
+   "84M320"
+  ],
+  "params": {
+   "building": "M142",
+   "category": "Elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-14": {
+  "answer": [
+   "01M458",
+   "01M650"
+  ],
+  "params": {
+   "building": "M510",
+   "category": "High school"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-15": {
+  "answer": false,
+  "params": {
+   "school": "01M458"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-16": {
+  "answer": false,
+  "params": {
+   "school": "01M292"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-17": {
+  "answer": false,
+  "params": {
+   "school": "01M142"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-18": {
+  "answer": false,
+  "params": {
+   "school": "84M080"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-19": {
+  "answer": false,
+  "params": {
+   "school": "01M450"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-20": {
+  "answer": [
+   "01M063"
+  ],
+  "params": {
+   "school": "01M363"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-21": {
+  "answer": [
+   "01M364",
+   "01M839"
+  ],
+  "params": {
+   "school": "01M064"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-22": {
+  "answer": [
+   "01M142"
+  ],
+  "params": {
+   "school": "84M320"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-23": {
+  "answer": [
+   "01M292",
+   "01M332"
+  ],
+  "params": {
+   "school": "84M080"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-24": {
+  "answer": [
+   "01M363"
+  ],
+  "params": {
+   "school": "01M063"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-25": {
+  "answer": 536,
+  "params": {
+   "building": "M063"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-26": {
+  "answer": 935,
+  "params": {
+   "building": "M064"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-27": {
+  "answer": 3,
+  "params": {
+   "building": "M056"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-28": {
+  "answer": 3,
+  "params": {
+   "building": "M064"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-29": {
+  "answer": 2,
+  "params": {
+   "building": "M142"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-00": {
+  "answer": 478,
+  "params": {
+   "building": "X095",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-01": {
+  "answer": 348,
+  "params": {
+   "building": "X137",
+   "band": "high"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-02": {
+  "answer": 391,
+  "params": {
+   "building": "X177",
+   "band": "elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-03": {
+  "answer": 282,
+  "params": {
+   "building": "X435",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-04": {
+  "answer": 709,
+  "params": {
+   "building": "X045",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-05": {
+  "answer": 306,
+  "params": {
+   "building": "X435"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-06": {
+  "answer": 136,
+  "params": {
+   "building": "X045"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-07": {
+  "answer": 665,
+  "params": {
+   "building": "X475"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-08": {
+  "answer": 213,
+  "params": {
+   "building": "X095"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-09": {
+  "answer": 1054,
+  "params": {
+   "building": "X430"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-10": {
+  "answer": [
+   "10X264",
+   "10X524",
+   "10X565"
+  ],
+  "params": {
+   "building": "X660",
+   "category": "High school"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-11": {
+  "answer": [
+   "10X342"
+  ],
+  "params": {
+   "building": "X430",
+   "category": "Secondary School"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-12": {
+  "answer": [
+   "10X351",
+   "10X353",
+   "10X440"
+  ],
+  "params": {
+   "building": "X440",
+   "category": "High school"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-13": {
+  "answer": [
+   "10X213",
+   "10X284",
+   "10X397",
+   "10X477",
+   "10X546",
+   "84X539",
+   "84X553"
+  ],
+  "params": {
+   "building": "X475",
+   "category": "High school"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-14": {
+  "answer": [
+   "10X095"
+  ],
+  "params": {
+   "building": "X095",
+   "category": "K-8"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-15": {
+  "answer": true,
+  "params": {
+   "school": "75X469"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-16": {
+  "answer": false,
+  "params": {
+   "school": "10X565"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-17": {
+  "answer": true,
+  "params": {
+   "school": "10X020"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-18": {
+  "answer": false,
+  "params": {
+   "school": "10X524"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-19": {
+  "answer": true,
+  "params": {
+   "school": "75X168"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-20": {
+  "answer": [
+   "10X382",
+   "10X386"
+  ],
+  "params": {
+   "school": "10X447"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-21": {
+  "answer": [
+   "10X095"
+  ],
+  "params": {
+   "school": "10X344"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-22": {
+  "answer": [
+   "10X268",
+   "10X342",
+   "10X442",
+   "10X549"
+  ],
+  "params": {
+   "school": "10X433"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-23": {
+  "answer": [
+   "10X264",
+   "10X524"
+  ],
+  "params": {
+   "school": "10X565"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-24": {
+  "answer": [
+   "10X268",
+   "10X342",
+   "10X433",
+   "10X549"
+  ],
+  "params": {
+   "school": "10X442"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-25": {
+  "answer": 1015,
+  "params": {
+   "building": "X137"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-26": {
+  "answer": 1158,
+  "params": {
+   "building": "X660"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-27": {
+  "answer": 1,
+  "params": {
+   "building": "X045"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-28": {
+  "answer": 7,
+  "params": {
+   "building": "X475"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-29": {
+  "answer": 5,
+  "params": {
+   "building": "X430"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-00": {
+  "answer": 243,
+  "params": {
+   "building": "X229",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-01": {
+  "answer": 282,
+  "params": {
+   "building": "X435",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-02": {
+  "answer": 242,
+  "params": {
+   "building": "X120",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-03": {
+  "answer": 302,
+  "params": {
+   "building": "X240",
+   "band": "middle"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-04": {
+  "answer": 605,
+  "params": {
+   "building": "X193",
+   "band": "middle"
+  },
+  "involves_missed": [
+   "84X124"
+  ]
+ },
+ "e4-BX-05": {
+  "answer": 76,
+  "params": {
+   "building": "X470"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-06": {
+  "answer": 198,
+  "params": {
+   "building": "X193"
+  },
+  "involves_missed": [
+   "84X124"
+  ]
+ },
+ "e4-BX-07": {
+  "answer": 268,
+  "params": {
+   "building": "X116"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-08": {
+  "answer": 112,
+  "params": {
+   "building": "X973"
+  },
+  "involves_missed": [
+   "75X186"
+  ]
+ },
+ "e4-BX-09": {
+  "answer": 136,
+  "params": {
+   "building": "X045"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-10": {
+  "answer": [
+   "09X365"
+  ],
+  "params": {
+   "building": "X082",
+   "category": "High school"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-11": {
+  "answer": [
+   "08X302"
+  ],
+  "params": {
+   "building": "X052",
+   "category": "Junior High-Intermediate-Middle"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-12": {
+  "answer": [
+   "07X049"
+  ],
+  "params": {
+   "building": "X049",
+   "category": "Elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-13": {
+  "answer": [
+   "07X154",
+   "84X364"
+  ],
+  "params": {
+   "building": "X154",
+   "category": "Elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-14": {
+  "answer": [
+   "84X464"
+  ],
+  "params": {
+   "building": "X131",
+   "category": "Elementary"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-15": {
+  "answer": true,
+  "params": {
+   "school": "84X494"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-16": {
+  "answer": false,
+  "params": {
+   "school": "09X215"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-17": {
+  "answer": true,
+  "params": {
+   "school": "75X010"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-18": {
+  "answer": false,
+  "params": {
+   "school": "12X286"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-19": {
+  "answer": true,
+  "params": {
+   "school": "75X469"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-20": {
+  "answer": [
+   "11X455",
+   "75X176"
+  ],
+  "params": {
+   "school": "11X249"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-21": {
+  "answer": [
+   "09X241",
+   "09X263"
+  ],
+  "params": {
+   "school": "09X252"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-22": {
+  "answer": [
+   "75X723"
+  ],
+  "params": {
+   "school": "09X218"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-23": {
+  "answer": [
+   "12X458"
+  ],
+  "params": {
+   "school": "12X314"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-24": {
+  "answer": [
+   "12X098",
+   "12X511"
+  ],
+  "params": {
+   "school": "12X251"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-25": {
+  "answer": 526,
+  "params": {
+   "building": "X839"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-26": {
+  "answer": 365,
+  "params": {
+   "building": "X099"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-27": {
+  "answer": 3,
+  "params": {
+   "building": "X660"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-28": {
+  "answer": 5,
+  "params": {
+   "building": "X430"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-29": {
+  "answer": 1,
+  "params": {
+   "building": "X039"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-x00": {
+  "answer": [
+   "10X331",
+   "75X186"
+  ],
+  "params": {
+   "school": "10X306"
+  },
+  "involves_missed": [
+   "75X186"
+  ]
+ },
+ "e4-D10-x01": {
+  "answer": 173,
+  "params": {
+   "building": "X015",
+   "band": "middle"
+  },
+  "involves_missed": [
+   "75X010"
+  ]
+ },
+ "e4-D10-x02": {
+  "answer": [
+   "10X015"
+  ],
+  "params": {
+   "building": "X015",
+   "category": "K-8"
+  },
+  "involves_missed": [
+   "75X010"
+  ]
+ },
+ "e4-D10-x03": {
+  "answer": 208,
+  "params": {
+   "building": "X026"
+  },
+  "involves_missed": [
+   "75X010"
+  ]
+ },
+ "e4-D10-x04": {
+  "answer": false,
+  "params": {
+   "school": "10X306"
+  },
+  "involves_missed": [
+   "75X186"
+  ]
+ },
+ "e4-BX-x00": {
+  "answer": [
+   "12X521",
+   "12X550",
+   "84X597"
+  ],
+  "params": {
+   "school": "12X388"
+  },
+  "involves_missed": [
+   "84X597"
+  ]
+ },
+ "e4-BX-x01": {
+  "answer": [
+   "08X424",
+   "75X352"
+  ],
+  "params": {
+   "school": "84X345"
+  },
+  "involves_missed": [
+   "08X424"
+  ]
+ },
+ "e4-BX-x02": {
+  "answer": [
+   "75X186"
+  ],
+  "params": {
+   "school": "08X269"
+  },
+  "involves_missed": [
+   "75X186"
+  ]
+ },
+ "e4-BX-x03": {
+  "answer": [
+   "75X186"
+  ],
+  "params": {
+   "school": "08X146"
+  },
+  "involves_missed": [
+   "75X186"
+  ]
+ },
+ "e4-BX-x04": {
+  "answer": 478,
+  "params": {
+   "building": "X063",
+   "band": "elementary"
+  },
+  "involves_missed": [
+   "84X177"
+  ]
+ },
+ "e4-BX-x05": {
+  "answer": 497,
+  "params": {
+   "building": "X184",
+   "band": "middle"
+  },
+  "involves_missed": [
+   "75X754"
+  ]
+ },
+ "e4-BX-x06": {
+  "answer": 310,
+  "params": {
+   "building": "X972",
+   "band": "elementary"
+  },
+  "involves_missed": [
+   "84X730"
+  ]
+ },
+ "e4-BX-x07": {
+  "answer": 453,
+  "params": {
+   "building": "X044",
+   "band": "elementary"
+  },
+  "involves_missed": [
+   "84X598"
+  ]
+ },
+ "e4-BX-x08": {
+  "answer": [
+   "09X063"
+  ],
+  "params": {
+   "building": "X063",
+   "category": "Elementary"
+  },
+  "involves_missed": [
+   "84X177"
+  ]
+ },
+ "e4-BX-x09": {
+  "answer": [
+   "07X259",
+   "07X557",
+   "84X208"
+  ],
+  "params": {
+   "building": "X655",
+   "category": "High school"
+  },
+  "involves_missed": [
+   "84X208"
+  ]
+ },
+ "e4-BX-x10": {
+  "answer": [
+   "08X537"
+  ],
+  "params": {
+   "building": "X972",
+   "category": "High school"
+  },
+  "involves_missed": [
+   "84X730"
+  ]
+ },
+ "e4-BX-x11": {
+  "answer": [
+   "07X527",
+   "07X548",
+   "84X581"
+  ],
+  "params": {
+   "building": "X790",
+   "category": "High school"
+  },
+  "involves_missed": [
+   "84X704"
+  ]
+ },
+ "e4-BX-x12": {
+  "answer": 42,
+  "params": {
+   "building": "X146"
+  },
+  "involves_missed": [
+   "75X186"
+  ]
+ },
+ "e4-BX-x13": {
+  "answer": 195,
+  "params": {
+   "building": "X306"
+  },
+  "involves_missed": [
+   "75X186"
+  ]
+ },
+ "e4-BX-x14": {
+  "answer": 83,
+  "params": {
+   "building": "X972"
+  },
+  "involves_missed": [
+   "84X730"
+  ]
+ },
+ "e4-BX-x15": {
+  "answer": 832,
+  "params": {
+   "building": "X420"
+  },
+  "involves_missed": [
+   "84X597"
+  ]
+ },
+ "e4-BX-x16": {
+  "answer": true,
+  "params": {
+   "school": "75X754"
+  },
+  "involves_missed": [
+   "75X754"
+  ]
+ },
+ "e4-BX-x17": {
+  "answer": false,
+  "params": {
+   "school": "09X593"
+  },
+  "involves_missed": [
+   "09X328",
+   "09X594"
+  ]
+ },
+ "e4-BX-x18": {
+  "answer": true,
+  "params": {
+   "school": "84X704"
+  },
+  "involves_missed": [
+   "84X704"
+  ]
+ },
+ "e4-BX-x19": {
+  "answer": false,
+  "params": {
+   "school": "12X318"
+  },
+  "involves_missed": [
+   "84X124"
+  ]
+ },
+ "e4-D1-h00": {
+  "answer": 1,
+  "params": {
+   "building": "M060"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h01": {
+  "answer": 1,
+  "params": {
+   "building": "M056"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h02": {
+  "answer": 1,
+  "params": {
+   "building": "M142"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h03": {
+  "answer": [
+   "01M458"
+  ],
+  "params": {
+   "building": "M510"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h04": {
+  "answer": [
+   "01M839"
+  ],
+  "params": {
+   "building": "M064"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h05": {
+  "answer": [
+   "01M332"
+  ],
+  "params": {
+   "building": "M056"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h06": {
+  "answer": [
+   "01M458",
+   "01M650"
+  ],
+  "params": {
+   "building": "M510"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h07": {
+  "answer": [
+   "01M292"
+  ],
+  "params": {
+   "building": "M056"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h08": {
+  "answer": [
+   "01M450"
+  ],
+  "params": {
+   "building": "M060"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h09": {
+  "answer": 1,
+  "params": {
+   "building": "M060"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h10": {
+  "answer": 0,
+  "params": {
+   "building": "M064"
+  },
+  "involves_missed": []
+ },
+ "e4-D1-h11": {
+  "answer": 0,
+  "params": {
+   "building": "M510"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h00": {
+  "answer": 2,
+  "params": {
+   "building": "X475"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h01": {
+  "answer": 0,
+  "params": {
+   "building": "X080"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h02": {
+  "answer": 0,
+  "params": {
+   "building": "X660"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h03": {
+  "answer": [
+   "10X440"
+  ],
+  "params": {
+   "building": "X440"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h04": {
+  "answer": [
+   "10X264"
+  ],
+  "params": {
+   "building": "X660"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h05": {
+  "answer": [
+   "84X553"
+  ],
+  "params": {
+   "building": "X475"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h06": {
+  "answer": [
+   "10X351",
+   "10X353",
+   "10X440",
+   "75X168"
+  ],
+  "params": {
+   "building": "X440"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h07": {
+  "answer": [
+   "10X264",
+   "10X524",
+   "10X565"
+  ],
+  "params": {
+   "building": "X660"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h08": {
+  "answer": [
+   "10X213",
+   "10X284",
+   "10X397",
+   "10X477",
+   "10X546",
+   "84X539",
+   "84X553"
+  ],
+  "params": {
+   "building": "X475"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h09": {
+  "answer": 1,
+  "params": {
+   "building": "X440"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h10": {
+  "answer": 1,
+  "params": {
+   "building": "X045"
+  },
+  "involves_missed": []
+ },
+ "e4-D10-h11": {
+  "answer": 0,
+  "params": {
+   "building": "X020"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h00": {
+  "answer": 1,
+  "params": {
+   "building": "X131"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h01": {
+  "answer": 1,
+  "params": {
+   "building": "X065"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h02": {
+  "answer": 1,
+  "params": {
+   "building": "X183"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h03": {
+  "answer": [
+   "09X110"
+  ],
+  "params": {
+   "building": "X110"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h04": {
+  "answer": [
+   "10X244"
+  ],
+  "params": {
+   "building": "X143"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h05": {
+  "answer": [
+   "09X517"
+  ],
+  "params": {
+   "building": "X148"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h06": {
+  "answer": [
+   "08X293",
+   "08X320",
+   "08X348",
+   "08X349",
+   "08X405",
+   "08X558",
+   "75X721"
+  ],
+  "params": {
+   "building": "X405"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h07": {
+  "answer": [
+   "07X500",
+   "84X393"
+  ],
+  "params": {
+   "building": "X162"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h08": {
+  "answer": [
+   "75X168"
+  ],
+  "params": {
+   "building": "X020"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h09": {
+  "answer": 1,
+  "params": {
+   "building": "X075"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h10": {
+  "answer": 1,
+  "params": {
+   "building": "X107"
+  },
+  "involves_missed": []
+ },
+ "e4-BX-h11": {
+  "answer": 1,
+  "params": {
+   "building": "X147"
+  },
+  "involves_missed": []
+ }
+}

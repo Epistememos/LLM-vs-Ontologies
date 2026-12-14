@@ -1,0 +1,3809 @@
+@prefix ex: <http://example.org/br#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix src: <http://example.org/src#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex: a owl:Ontology ;
+    rdfs:comment """NYC public schools ontology, Experiment 4. The three exports are loaded as raw records (src:), linked
+to schools by the shared matching rules (src:ofSchool), and the rules in rules4.py derive the canonical graph (ex:)
+before any query: the authority rules and the definitions below. Everything marked 'Derived' is materialized and can be
+queried like an asserted fact.""" .
+
+ex:affectedIfCloses a owl:ObjectProperty ;
+    rdfs:comment "Derived. 'S affectedIfCloses B': S has students in B, so S is affected if B closes." ;
+    rdfs:domain ex:School ;
+    rdfs:range ex:Building .
+
+ex:bldg-M323 a ex:Building ;
+    ex:code "M323" ;
+    ex:enrolment 615 ;
+    ex:targetCapacity 1029 .
+
+ex:bldg-M440 a ex:Building ;
+    ex:code "M440" ;
+    ex:enrolment 2269 ;
+    ex:targetCapacity 2733 .
+
+ex:bldg-M600 a ex:Building ;
+    ex:code "M600" ;
+    ex:enrolment 1585 ;
+    ex:targetCapacity 1990 .
+
+ex:bldg-M807 a ex:Building ;
+    ex:code "M807" ;
+    ex:enrolment 75 ;
+    ex:targetCapacity 114 .
+
+ex:category a owl:DatatypeProperty ;
+    rdfs:comment "Derived (locations list). e.g. Elementary, High school, K-8." ;
+    rdfs:domain ex:School .
+
+ex:code a owl:DatatypeProperty ;
+    rdfs:comment "The building code, e.g. X410." ;
+    rdfs:domain ex:Building .
+
+ex:displacedIfCloses a owl:ObjectProperty ;
+    rdfs:comment "Derived. 'S displacedIfCloses B': S has students in B and in no other building, so S has no building left if B closes." ;
+    rdfs:domain ex:School ;
+    rdfs:range ex:Building .
+
+ex:elementaryStudents a owl:DatatypeProperty ;
+    rdfs:comment "Derived (demographic snapshot). Students in kindergarten to grade 5." ;
+    rdfs:domain ex:School .
+
+ex:enrolment a owl:DatatypeProperty ;
+    rdfs:comment "Derived. For a Building: total enrolment (capacity report). For a School: total enrolment (demographic snapshot; with no demographic record, the sum of its capacity-report enrolment)." .
+
+ex:grade_k a owl:DatatypeProperty ;
+    rdfs:comment "Derived (demographic snapshot). Every demographic count is copied to the school under the same name: ex:grade_3k, ex:grade_pk_half_day_full_day, ex:grade_k, ex:grade_1 ... ex:grade_12, ex:female, ex:male, ex:asian, ex:black, ex:hispanic, ex:multi_racial, ex:native_american, ex:white, ex:missing_race_ethnicity_data, ex:students_with_disabilities, ex:english_language_learners; and the text fields ex:poverty, ex:economic_need_index." .
+
+ex:hasDemographics a owl:DatatypeProperty ;
+    rdfs:comment "Derived. true if the school has a demographic record." ;
+    rdfs:domain ex:School .
+
+ex:hasStudentsIn a owl:ObjectProperty ;
+    rdfs:comment "Derived. The school has students in the building: a capacity record of the school at that building with enrolment above 0; a school with no such record has students only in its primary building." ;
+    rdfs:domain ex:School ;
+    rdfs:range ex:Building .
+
+ex:highStudents a owl:DatatypeProperty ;
+    rdfs:comment "Derived (demographic snapshot). Students in grades 9 to 12." ;
+    rdfs:domain ex:School .
+
+ex:locationName a owl:DatatypeProperty ;
+    rdfs:comment "Derived (locations list). The school's name in the locations list." ;
+    rdfs:domain ex:School .
+
+ex:middleStudents a owl:DatatypeProperty ;
+    rdfs:comment "Derived (demographic snapshot). Students in grades 6 to 8." ;
+    rdfs:domain ex:School .
+
+ex:name a owl:DatatypeProperty ;
+    rdfs:comment "Derived. Every name any source gives the school (locations list, demographic snapshot, capacity report)." ;
+    rdfs:domain ex:School .
+
+ex:primaryBuilding a owl:ObjectProperty ;
+    rdfs:comment "Derived (locations list)." ;
+    rdfs:domain ex:School ;
+    rdfs:range ex:Building .
+
+ex:targetCapacity a owl:DatatypeProperty ;
+    rdfs:comment "Derived (capacity report)." ;
+    rdfs:domain ex:Building .
+
+src:cap-0001 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 227 ;
+    src:bldg_id "M015" ;
+    src:bldg_name "P.S. 15 - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 383 ;
+    src:target_bldg_util 59 .
+
+src:cap-0002 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 227 ;
+    src:bldg_id "M015" ;
+    src:bldg_name "P.S. 15 - M" ;
+    src:organization_name "DOE ADMINISTRATIVE OFFICE" ;
+    src:target_bldg_cap 383 ;
+    src:target_bldg_util 59 .
+
+src:cap-0003 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 227 ;
+    src:bldg_id "M015" ;
+    src:bldg_name "P.S. 15 - M" ;
+    src:org_enroll 53 ;
+    src:org_target_cap 90 ;
+    src:org_target_util 59 ;
+    src:organization_name "M094 SPED - M" ;
+    src:target_bldg_cap 383 ;
+    src:target_bldg_util 59 .
+
+src:cap-0004 a src:CapacityRecord ;
+    src:bldg_enroll 227 ;
+    src:bldg_id "M015" ;
+    src:bldg_name "P.S. 15 - M" ;
+    src:ofSchool ex:sch-S017 ;
+    src:org_enroll 174 ;
+    src:org_target_cap 293 ;
+    src:org_target_util 59 ;
+    src:organization_name "P.S. 15 - M" ;
+    src:target_bldg_cap 383 ;
+    src:target_bldg_util 59 .
+
+src:cap-0005 a src:CapacityRecord ;
+    src:bldg_enroll 249 ;
+    src:bldg_id "M019" ;
+    src:bldg_name "P.S. 19 - M" ;
+    src:ofSchool ex:sch-S018 ;
+    src:org_enroll 249 ;
+    src:org_target_cap 673 ;
+    src:org_target_util 37 ;
+    src:organization_name "P.S. 19 - M" ;
+    src:target_bldg_cap 673 ;
+    src:target_bldg_util 37 .
+
+src:cap-0006 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 481 ;
+    src:bldg_id "M020" ;
+    src:bldg_name "P.S. 20 - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 720 ;
+    src:target_bldg_util 67 .
+
+src:cap-0007 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 481 ;
+    src:bldg_id "M020" ;
+    src:bldg_name "P.S. 20 - M" ;
+    src:organization_name "FOOD SERVICES - M" ;
+    src:target_bldg_cap 720 ;
+    src:target_bldg_util 67 .
+
+src:cap-0008 a src:CapacityRecord ;
+    src:bldg_enroll 481 ;
+    src:bldg_id "M020" ;
+    src:bldg_name "P.S. 20 - M" ;
+    src:ofSchool ex:sch-S019 ;
+    src:org_enroll 481 ;
+    src:org_target_cap 720 ;
+    src:org_target_util 67 ;
+    src:organization_name "P.S. 20 - M" ;
+    src:target_bldg_cap 720 ;
+    src:target_bldg_util 67 .
+
+src:cap-0009 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 481 ;
+    src:bldg_id "M020" ;
+    src:bldg_name "P.S. 20 - M" ;
+    src:organization_name "SCHOOL BASED HEALTH CENTER - M" ;
+    src:target_bldg_cap 720 ;
+    src:target_bldg_util 67 .
+
+src:cap-0010 a src:CapacityRecord ;
+    src:bldg_enroll 1754 ;
+    src:bldg_id "M022" ;
+    src:bldg_name "N.E.S.T (OLD J22) - M" ;
+    src:ofSchool ex:sch-S015 ;
+    src:org_enroll 1754 ;
+    src:org_target_cap 1603 ;
+    src:org_target_util 109 ;
+    src:organization_name "NEW EXPLORATIONS - M" ;
+    src:target_bldg_cap 1603 ;
+    src:target_bldg_util 109 .
+
+src:cap-0011 a src:CapacityRecord ;
+    src:bldg_enroll 920 ;
+    src:bldg_id "M025" ;
+    src:bldg_name "J.H.S. 25 - M" ;
+    src:ofSchool ex:sch-S028 ;
+    src:org_enroll 250 ;
+    src:org_target_cap 283 ;
+    src:org_target_util 88 ;
+    src:organization_name "I.S. 378 - M" ;
+    src:target_bldg_cap 1487 ;
+    src:target_bldg_util 62 .
+
+src:cap-0012 a src:CapacityRecord ;
+    src:bldg_enroll 920 ;
+    src:bldg_id "M025" ;
+    src:bldg_name "J.H.S. 25 - M" ;
+    src:ofSchool ex:sch-S009 ;
+    src:org_enroll 543 ;
+    src:org_target_cap 729 ;
+    src:org_target_util 74 ;
+    src:organization_name "LOWER EAST SIDE PREP HS - M" ;
+    src:target_bldg_cap 1487 ;
+    src:target_bldg_util 62 .
+
+src:cap-0013 a src:CapacityRecord ;
+    src:bldg_enroll 920 ;
+    src:bldg_id "M025" ;
+    src:bldg_name "J.H.S. 25 - M" ;
+    src:ofSchool ex:sch-S013 ;
+    src:org_enroll 127 ;
+    src:org_target_cap 475 ;
+    src:org_target_util 27 ;
+    src:organization_name "MARTE VALLE HS - M" ;
+    src:target_bldg_cap 1487 ;
+    src:target_bldg_util 62 .
+
+src:cap-0014 a src:CapacityRecord ;
+    src:bldg_enroll 305 ;
+    src:bldg_id "M034" ;
+    src:bldg_name "P.S. 34 - M" ;
+    src:ofSchool ex:sch-S020 ;
+    src:org_enroll 305 ;
+    src:org_target_cap 409 ;
+    src:org_target_util 75 ;
+    src:organization_name "P.S. 34 - M" ;
+    src:target_bldg_cap 409 ;
+    src:target_bldg_util 75 .
+
+src:cap-0015 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 604 ;
+    src:bldg_id "M056" ;
+    src:bldg_name "J.H.S. 56 - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 1295 ;
+    src:target_bldg_util 47 .
+
+src:cap-0016 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 604 ;
+    src:bldg_id "M056" ;
+    src:bldg_name "J.H.S. 56 - M" ;
+    src:organization_name "DOE ADMINISTRATIVE OFFICE - M" ;
+    src:target_bldg_cap 1295 ;
+    src:target_bldg_util 47 .
+
+src:cap-0017 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 604 ;
+    src:bldg_id "M056" ;
+    src:bldg_name "J.H.S. 56 - M" ;
+    src:organization_name "HHC GOTHAM" ;
+    src:target_bldg_cap 1295 ;
+    src:target_bldg_util 47 .
+
+src:cap-0018 a src:CapacityRecord ;
+    src:bldg_enroll 604 ;
+    src:bldg_id "M056" ;
+    src:bldg_name "J.H.S. 56 - M" ;
+    src:ofSchool ex:sch-S034 ;
+    src:org_enroll 209 ;
+    src:org_target_cap 425 ;
+    src:org_target_util 49 ;
+    src:organization_name "I.S. 332 - M" ;
+    src:target_bldg_cap 1295 ;
+    src:target_bldg_util 47 .
+
+src:cap-0019 a src:CapacityRecord ;
+    src:bldg_enroll 604 ;
+    src:bldg_id "M056" ;
+    src:bldg_name "J.H.S. 56 - M" ;
+    src:ofSchool ex:sch-S016 ;
+    src:org_enroll 197 ;
+    src:org_target_cap 343 ;
+    src:org_target_util 57 ;
+    src:organization_name "J.H.S. 292 - M" ;
+    src:target_bldg_cap 1295 ;
+    src:target_bldg_util 47 .
+
+src:cap-0020 a src:CapacityRecord ;
+    src:bldg_enroll 604 ;
+    src:bldg_id "M056" ;
+    src:bldg_name "J.H.S. 56 - M" ;
+    src:ofSchool ex:sch-S011 ;
+    src:org_enroll 183 ;
+    src:org_target_cap 476 ;
+    src:org_target_util 38 ;
+    src:organization_name "MANHATTAN CHARTER SCHOOL II" ;
+    src:target_bldg_cap 1295 ;
+    src:target_bldg_util 47 .
+
+src:cap-0021 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 604 ;
+    src:bldg_id "M056" ;
+    src:bldg_name "J.H.S. 56 - M" ;
+    src:org_enroll 15 ;
+    src:org_target_cap 51 ;
+    src:org_target_util 29 ;
+    src:organization_name "RESTART - CITYWIDE" ;
+    src:target_bldg_cap 1295 ;
+    src:target_bldg_util 47 .
+
+src:cap-0022 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 989 ;
+    src:bldg_id "M060" ;
+    src:bldg_name "J.H.S. 60 - M" ;
+    src:organization_name "BEACON PROGRAM - M" ;
+    src:target_bldg_cap 1189 ;
+    src:target_bldg_util 83 .
+
+src:cap-0023 a src:CapacityRecord ;
+    src:bldg_enroll 989 ;
+    src:bldg_id "M060" ;
+    src:bldg_name "J.H.S. 60 - M" ;
+    src:ofSchool ex:sch-S005 ;
+    src:org_enroll 680 ;
+    src:org_target_cap 867 ;
+    src:org_target_util 78 ;
+    src:organization_name "EAST SIDE COMMUNITY SCHOOL" ;
+    src:target_bldg_cap 1189 ;
+    src:target_bldg_util 83 .
+
+src:cap-0024 a src:CapacityRecord ;
+    src:bldg_enroll 989 ;
+    src:bldg_id "M060" ;
+    src:bldg_name "J.H.S. 60 - M" ;
+    src:ofSchool ex:sch-S007 ;
+    src:org_enroll 309 ;
+    src:org_target_cap 322 ;
+    src:org_target_util 96 ;
+    src:organization_name "GIRLS PREP CHARTER SCHOOL - M" ;
+    src:target_bldg_cap 1189 ;
+    src:target_bldg_util 83 .
+
+src:cap-0025 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 719 ;
+    src:bldg_id "M061" ;
+    src:bldg_name "P.S. 61 - M" ;
+    src:org_enroll 66 ;
+    src:org_target_cap 82 ;
+    src:org_target_util 80 ;
+    src:organization_name "M094 SPED - M" ;
+    src:target_bldg_cap 537 ;
+    src:target_bldg_util 134 .
+
+src:cap-0026 a src:CapacityRecord ;
+    src:bldg_enroll 719 ;
+    src:bldg_id "M061" ;
+    src:bldg_name "P.S. 61 - M" ;
+    src:ofSchool ex:sch-S030 ;
+    src:org_enroll 333 ;
+    src:org_target_cap 239 ;
+    src:org_target_util 139 ;
+    src:organization_name "P.S. 315 - M" ;
+    src:target_bldg_cap 537 ;
+    src:target_bldg_util 134 .
+
+src:cap-0027 a src:CapacityRecord ;
+    src:bldg_enroll 719 ;
+    src:bldg_id "M061" ;
+    src:bldg_name "P.S. 61 - M" ;
+    src:ofSchool ex:sch-S029 ;
+    src:org_enroll 320 ;
+    src:org_target_cap 216 ;
+    src:org_target_util 148 ;
+    src:organization_name "P.S. 361 - M" ;
+    src:target_bldg_cap 537 ;
+    src:target_bldg_util 134 .
+
+src:cap-0028 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 536 ;
+    src:bldg_id "M063" ;
+    src:bldg_name "P.S. 63 - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 569 ;
+    src:target_bldg_util 94 .
+
+src:cap-0029 a src:CapacityRecord ;
+    src:bldg_enroll 536 ;
+    src:bldg_id "M063" ;
+    src:bldg_name "P.S. 63 - M" ;
+    src:ofSchool ex:sch-S014 ;
+    src:org_enroll 306 ;
+    src:org_target_cap 286 ;
+    src:org_target_util 107 ;
+    src:organization_name "P.S. 363 - M" ;
+    src:target_bldg_cap 569 ;
+    src:target_bldg_util 94 .
+
+src:cap-0030 a src:CapacityRecord ;
+    src:bldg_enroll 536 ;
+    src:bldg_id "M063" ;
+    src:bldg_name "P.S. 63 - M" ;
+    src:ofSchool ex:sch-S031 ;
+    src:org_enroll 230 ;
+    src:org_target_cap 283 ;
+    src:org_target_util 81 ;
+    src:organization_name "P.S. 63 - M" ;
+    src:target_bldg_cap 569 ;
+    src:target_bldg_util 94 .
+
+src:cap-0031 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 935 ;
+    src:bldg_id "M064" ;
+    src:bldg_name "P.S. 64 (OLD 71) - M" ;
+    src:organization_name "ADULT EDUCATION - M" ;
+    src:target_bldg_cap 1000 ;
+    src:target_bldg_util 94 .
+
+src:cap-0032 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 935 ;
+    src:bldg_id "M064" ;
+    src:bldg_name "P.S. 64 (OLD 71) - M" ;
+    src:organization_name "EDUCATIONAL ALLIANCE - M" ;
+    src:target_bldg_cap 1000 ;
+    src:target_bldg_util 94 .
+
+src:cap-0033 a src:CapacityRecord ;
+    src:bldg_enroll 935 ;
+    src:bldg_id "M064" ;
+    src:bldg_name "P.S. 64 (OLD 71) - M" ;
+    src:ofSchool ex:sch-S032 ;
+    src:org_enroll 362 ;
+    src:org_target_cap 404 ;
+    src:org_target_util 90 ;
+    src:organization_name "I.S. 839 - M" ;
+    src:target_bldg_cap 1000 ;
+    src:target_bldg_util 94 .
+
+src:cap-0034 a src:CapacityRecord ;
+    src:bldg_enroll 935 ;
+    src:bldg_id "M064" ;
+    src:bldg_name "P.S. 64 (OLD 71) - M" ;
+    src:ofSchool ex:sch-S004 ;
+    src:org_enroll 350 ;
+    src:org_target_cap 234 ;
+    src:org_target_util 150 ;
+    src:organization_name "P.S. 364 - M" ;
+    src:target_bldg_cap 1000 ;
+    src:target_bldg_util 94 .
+
+src:cap-0035 a src:CapacityRecord ;
+    src:bldg_enroll 935 ;
+    src:bldg_id "M064" ;
+    src:bldg_name "P.S. 64 (OLD 71) - M" ;
+    src:ofSchool ex:sch-S021 ;
+    src:org_enroll 223 ;
+    src:org_target_cap 362 ;
+    src:org_target_util 62 ;
+    src:organization_name "P.S. 64 - M" ;
+    src:target_bldg_cap 1000 ;
+    src:target_bldg_util 94 .
+
+src:cap-0036 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 935 ;
+    src:bldg_id "M064" ;
+    src:bldg_name "P.S. 64 (OLD 71) - M" ;
+    src:organization_name "UFT - M" ;
+    src:target_bldg_cap 1000 ;
+    src:target_bldg_util 94 .
+
+src:cap-0037 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 935 ;
+    src:bldg_id "M064" ;
+    src:bldg_name "P.S. 64 (OLD 71) - M" ;
+    src:organization_name "WILLIAM F RYAN - NENA" ;
+    src:target_bldg_cap 1000 ;
+    src:target_bldg_util 94 .
+
+src:cap-0038 a src:CapacityRecord ;
+    src:bldg_enroll 615 ;
+    src:bldg_id "M097" ;
+    src:bldg_name "BARD COLLEGE HS (OLD M097) - M" ;
+    src:ofSchool ex:sch-S001 ;
+    src:org_enroll 615 ;
+    src:org_target_cap 762 ;
+    src:org_target_util 81 ;
+    src:organization_name "BARD COLLEGE HS - M" ;
+    src:target_bldg_cap 762 ;
+    src:target_bldg_util 81 .
+
+src:cap-0039 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 372 ;
+    src:bldg_id "M110" ;
+    src:bldg_name "P.S. 110 - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 381 ;
+    src:target_bldg_util 98 .
+
+src:cap-0040 a src:CapacityRecord ;
+    src:bldg_enroll 372 ;
+    src:bldg_id "M110" ;
+    src:bldg_name "P.S. 110 - M" ;
+    src:ofSchool ex:sch-S022 ;
+    src:org_enroll 372 ;
+    src:org_target_cap 381 ;
+    src:org_target_util 98 ;
+    src:organization_name "P.S. 110 - M" ;
+    src:target_bldg_cap 381 ;
+    src:target_bldg_util 98 .
+
+src:cap-0041 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 281 ;
+    src:bldg_id "M134" ;
+    src:bldg_name "P.S. 134 - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 651 ;
+    src:target_bldg_util 43 .
+
+src:cap-0042 a src:CapacityRecord ;
+    src:bldg_enroll 281 ;
+    src:bldg_id "M134" ;
+    src:bldg_name "P.S. 134 - M" ;
+    src:ofSchool ex:sch-S023 ;
+    src:org_enroll 281 ;
+    src:org_target_cap 651 ;
+    src:org_target_util 43 ;
+    src:organization_name "P.S. 134 - M" ;
+    src:target_bldg_cap 651 ;
+    src:target_bldg_util 43 .
+
+src:cap-0043 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 281 ;
+    src:bldg_id "M134" ;
+    src:bldg_name "P.S. 134 - M" ;
+    src:organization_name "SCHOOL BASED HEALTH CENTER - M" ;
+    src:target_bldg_cap 651 ;
+    src:target_bldg_util 43 .
+
+src:cap-0044 a src:CapacityRecord ;
+    src:bldg_enroll 678 ;
+    src:bldg_id "M137" ;
+    src:bldg_name "P.S. 137 - M" ;
+    src:ofSchool ex:sch-S026 ;
+    src:org_enroll 678 ;
+    src:org_target_cap 827 ;
+    src:org_target_util 82 ;
+    src:organization_name "P.S. 184 - M" ;
+    src:target_bldg_cap 827 ;
+    src:target_bldg_util 82 .
+
+src:cap-0045 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 385 ;
+    src:bldg_id "M140" ;
+    src:bldg_name "P.S. 140 - M" ;
+    src:organization_name "EDUCATION ALLIANCE - M" ;
+    src:target_bldg_cap 477 ;
+    src:target_bldg_util 81 .
+
+src:cap-0046 a src:CapacityRecord ;
+    src:bldg_enroll 385 ;
+    src:bldg_id "M140" ;
+    src:bldg_name "P.S. 140 - M" ;
+    src:ofSchool ex:sch-S024 ;
+    src:org_enroll 385 ;
+    src:org_target_cap 477 ;
+    src:org_target_util 81 ;
+    src:organization_name "P.S. 140 - M" ;
+    src:target_bldg_cap 477 ;
+    src:target_bldg_util 81 .
+
+src:cap-0047 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 385 ;
+    src:bldg_id "M140" ;
+    src:bldg_name "P.S. 140 - M" ;
+    src:organization_name "SCHOOL BASED HEALTH CENTER - M" ;
+    src:target_bldg_cap 477 ;
+    src:target_bldg_util 81 .
+
+src:cap-0048 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 385 ;
+    src:bldg_id "M140" ;
+    src:bldg_name "P.S. 140 - M" ;
+    src:organization_name "SCHOOL SAFETY - M" ;
+    src:target_bldg_cap 477 ;
+    src:target_bldg_util 81 .
+
+src:cap-0049 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 594 ;
+    src:bldg_id "M142" ;
+    src:bldg_name "P.S. 142 - M" ;
+    src:organization_name "EDUCATIONAL ALLIANCE - M" ;
+    src:target_bldg_cap 723 ;
+    src:target_bldg_util 82 .
+
+src:cap-0050 a src:CapacityRecord ;
+    src:bldg_enroll 594 ;
+    src:bldg_id "M142" ;
+    src:bldg_name "P.S. 142 - M" ;
+    src:ofSchool ex:sch-S010 ;
+    src:org_enroll 241 ;
+    src:org_target_cap 231 ;
+    src:org_target_util 104 ;
+    src:organization_name "MANHATTAN CHARTER - M" ;
+    src:target_bldg_cap 723 ;
+    src:target_bldg_util 82 .
+
+src:cap-0051 a src:CapacityRecord ;
+    src:bldg_enroll 594 ;
+    src:bldg_id "M142" ;
+    src:bldg_name "P.S. 142 - M" ;
+    src:ofSchool ex:sch-S025 ;
+    src:org_enroll 353 ;
+    src:org_target_cap 492 ;
+    src:org_target_util 72 ;
+    src:organization_name "P.S. 142 - M" ;
+    src:target_bldg_cap 723 ;
+    src:target_bldg_util 82 .
+
+src:cap-0052 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 594 ;
+    src:bldg_id "M142" ;
+    src:bldg_name "P.S. 142 - M" ;
+    src:organization_name "SCHOOL BASED HEALTH CENTER - M" ;
+    src:target_bldg_cap 723 ;
+    src:target_bldg_util 82 .
+
+src:cap-0053 a src:CapacityRecord ;
+    src:bldg_enroll 838 ;
+    src:bldg_id "M188" ;
+    src:bldg_name "P.S. 188 - M" ;
+    src:ofSchool ex:sch-S007 ;
+    src:org_enroll 338 ;
+    src:org_target_cap 290 ;
+    src:org_target_util 117 ;
+    src:organization_name "GIRLS PREP CHARTER SCHOOL - M" ;
+    src:target_bldg_cap 1050 ;
+    src:target_bldg_util 80 .
+
+src:cap-0054 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 838 ;
+    src:bldg_id "M188" ;
+    src:bldg_name "P.S. 188 - M" ;
+    src:org_enroll 93 ;
+    src:org_target_cap 119 ;
+    src:org_target_util 78 ;
+    src:organization_name "M094 SPED - M" ;
+    src:target_bldg_cap 1050 ;
+    src:target_bldg_util 80 .
+
+src:cap-0055 a src:CapacityRecord ;
+    src:bldg_enroll 838 ;
+    src:bldg_id "M188" ;
+    src:bldg_name "P.S. 188 - M" ;
+    src:ofSchool ex:sch-S027 ;
+    src:org_enroll 407 ;
+    src:org_target_cap 641 ;
+    src:org_target_util 63 ;
+    src:organization_name "P.S. 188 - M" ;
+    src:target_bldg_cap 1050 ;
+    src:target_bldg_util 80 .
+
+src:cap-0056 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 838 ;
+    src:bldg_id "M188" ;
+    src:bldg_name "P.S. 188 - M" ;
+    src:organization_name "WILLIAM F RYAN - NENA" ;
+    src:target_bldg_cap 1050 ;
+    src:target_bldg_util 80 .
+
+src:cap-0057 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 615 ;
+    src:bldg_id "M323" ;
+    src:bldg_name "I.S. 323 - M" ;
+    src:org_enroll 54 ;
+    src:org_target_cap 96 ;
+    src:org_target_util 56 ;
+    src:organization_name "M751 SPED - M" ;
+    src:target_bldg_cap 1029 ;
+    src:target_bldg_util 60 .
+
+src:cap-0058 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 2269 ;
+    src:bldg_id "M440" ;
+    src:bldg_name "BAYARD RUSTIN EDUCATIONAL COMP-M" ;
+    src:org_enroll 14 ;
+    src:org_target_util 0 ;
+    src:organization_name "M751 SPED - M" ;
+    src:target_bldg_cap 2733 ;
+    src:target_bldg_util 83 .
+
+src:cap-0059 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 483 ;
+    src:bldg_id "M446" ;
+    src:bldg_name "UNIVERSITY NEIGHBORHOOD - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 654 ;
+    src:target_bldg_util 74 .
+
+src:cap-0060 a src:CapacityRecord ;
+    src:bldg_enroll 483 ;
+    src:bldg_id "M446" ;
+    src:bldg_name "UNIVERSITY NEIGHBORHOOD - M" ;
+    src:ofSchool ex:sch-S033 ;
+    src:org_enroll 483 ;
+    src:org_target_cap 654 ;
+    src:org_target_util 74 ;
+    src:organization_name "UNIVERSITY NEIGHBORHOOD HS - M" ;
+    src:target_bldg_cap 654 ;
+    src:target_bldg_util 74 .
+
+src:cap-0061 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 589 ;
+    src:bldg_id "M510" ;
+    src:bldg_name "FORSYTH HS (AUXSVC-OLD 91) - M" ;
+    src:organization_name "ADULT BASIC EDUCATION - M" ;
+    src:target_bldg_cap 890 ;
+    src:target_bldg_util 66 .
+
+src:cap-0062 a src:CapacityRecord ;
+    src:bldg_enroll 589 ;
+    src:bldg_id "M510" ;
+    src:bldg_name "FORSYTH HS (AUXSVC-OLD 91) - M" ;
+    src:ofSchool ex:sch-S002 ;
+    src:org_enroll 187 ;
+    src:org_target_cap 327 ;
+    src:org_target_util 57 ;
+    src:organization_name "CASCADES CTR FOR TCHING & LNG - M" ;
+    src:target_bldg_cap 890 ;
+    src:target_bldg_util 66 .
+
+src:cap-0063 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 589 ;
+    src:bldg_id "M510" ;
+    src:bldg_name "FORSYTH HS (AUXSVC-OLD 91) - M" ;
+    src:organization_name "COMMUNITY BASED ORGANIZATION - M" ;
+    src:target_bldg_cap 890 ;
+    src:target_bldg_util 66 .
+
+src:cap-0064 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 589 ;
+    src:bldg_id "M510" ;
+    src:bldg_name "FORSYTH HS (AUXSVC-OLD 91) - M" ;
+    src:organization_name "DOE ADMINISTRATIVE OFFICE - M" ;
+    src:target_bldg_cap 890 ;
+    src:target_bldg_util 66 .
+
+src:cap-0065 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 589 ;
+    src:bldg_id "M510" ;
+    src:bldg_name "FORSYTH HS (AUXSVC-OLD 91) - M" ;
+    src:org_enroll 0 ;
+    src:organization_name "LYFE PROGRAM" ;
+    src:target_bldg_cap 890 ;
+    src:target_bldg_util 66 .
+
+src:cap-0066 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 589 ;
+    src:bldg_id "M510" ;
+    src:bldg_name "FORSYTH HS (AUXSVC-OLD 91) - M" ;
+    src:org_enroll 208 ;
+    src:org_target_cap 281 ;
+    src:org_target_util 74 ;
+    src:organization_name "PATHWAYS TO GRADUATION - CITYWIDE" ;
+    src:target_bldg_cap 890 ;
+    src:target_bldg_util 66 .
+
+src:cap-0067 a src:CapacityRecord ;
+    src:bldg_enroll 589 ;
+    src:bldg_id "M510" ;
+    src:bldg_name "FORSYTH HS (AUXSVC-OLD 91) - M" ;
+    src:ofSchool ex:sch-S006 ;
+    src:org_enroll 194 ;
+    src:org_target_cap 282 ;
+    src:org_target_util 69 ;
+    src:organization_name "SATELLITE AT FORSYTHE" ;
+    src:target_bldg_cap 890 ;
+    src:target_bldg_util 66 .
+
+src:cap-0068 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 1585 ;
+    src:bldg_id "M600" ;
+    src:bldg_name "FASHION INDUSTRIES VOC HS - M" ;
+    src:org_enroll 8 ;
+    src:org_target_util 0 ;
+    src:organization_name "M751 SPED - M" ;
+    src:target_bldg_cap 1990 ;
+    src:target_bldg_util 80 .
+
+src:cap-0069 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 157 ;
+    src:bldg_id "M751" ;
+    src:bldg_name "P.S. 751 (CAR.DEV/OLD 25) - M" ;
+    src:org_enroll 157 ;
+    src:org_target_cap 197 ;
+    src:org_target_util 80 ;
+    src:organization_name "M751 SPED - M" ;
+    src:target_bldg_cap 197 ;
+    src:target_bldg_util 80 .
+
+src:cap-0070 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 157 ;
+    src:bldg_id "M751" ;
+    src:bldg_name "P.S. 751 (CAR.DEV/OLD 25) - M" ;
+    src:organization_name "SCHOOL SAFETY - M" ;
+    src:target_bldg_cap 197 ;
+    src:target_bldg_util 80 .
+
+src:cap-0071 a src:CapacityRecord,
+        src:Unmatched ;
+    src:bldg_enroll 75 ;
+    src:bldg_id "M807" ;
+    src:bldg_name "HARVEY MILK SCHOOL - M" ;
+    src:org_enroll 12 ;
+    src:org_target_util 0 ;
+    src:organization_name "M751 SPED - M" ;
+    src:target_bldg_cap 114 ;
+    src:target_bldg_util 66 .
+
+src:demo-0001 a src:DemographicRecord ;
+    src:asian 178 ;
+    src:black 66 ;
+    src:economic_need_index "40.6%" ;
+    src:english_language_learners 1 ;
+    src:female 379 ;
+    src:grade_1 0 ;
+    src:grade_10 169 ;
+    src:grade_11 128 ;
+    src:grade_12 145 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 173 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 108 ;
+    src:male 236 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 15 ;
+    src:native_american 0 ;
+    src:ofSchool ex:sch-S001 ;
+    src:poverty "258" ;
+    src:school_name "Bard High School Early College" ;
+    src:students_with_disabilities 47 ;
+    src:total_enrollment 615 ;
+    src:white 248 .
+
+src:demo-0002 a src:DemographicRecord ;
+    src:asian 5 ;
+    src:black 90 ;
+    src:economic_need_index "85.3%" ;
+    src:english_language_learners 4 ;
+    src:female 89 ;
+    src:grade_1 0 ;
+    src:grade_10 74 ;
+    src:grade_11 55 ;
+    src:grade_12 40 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 18 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 90 ;
+    src:male 98 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 0 ;
+    src:native_american 0 ;
+    src:ofSchool ex:sch-S002 ;
+    src:poverty "162" ;
+    src:school_name "Cascades High School" ;
+    src:students_with_disabilities 37 ;
+    src:total_enrollment 187 ;
+    src:white 2 .
+
+src:demo-0003 a src:DemographicRecord ;
+    src:asian 25 ;
+    src:black 38 ;
+    src:economic_need_index "57.9%" ;
+    src:english_language_learners 21 ;
+    src:female 157 ;
+    src:grade_1 54 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 48 ;
+    src:grade_3 48 ;
+    src:grade_3k 0 ;
+    src:grade_4 57 ;
+    src:grade_5 46 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 61 ;
+    src:grade_pk_half_day_full_day 36 ;
+    src:hispanic 141 ;
+    src:male 193 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 28 ;
+    src:native_american 0 ;
+    src:ofSchool ex:sch-S004 ;
+    src:poverty "198" ;
+    src:school_name "Earth School" ;
+    src:students_with_disabilities 102 ;
+    src:total_enrollment 350 ;
+    src:white 118 .
+
+src:demo-0004 a src:DemographicRecord ;
+    src:asian 80 ;
+    src:black 113 ;
+    src:economic_need_index "65.4%" ;
+    src:english_language_learners 9 ;
+    src:female 323 ;
+    src:grade_1 0 ;
+    src:grade_10 93 ;
+    src:grade_11 91 ;
+    src:grade_12 90 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 101 ;
+    src:grade_7 101 ;
+    src:grade_8 108 ;
+    src:grade_9 96 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 366 ;
+    src:male 357 ;
+    src:missing_race_ethnicity_data 6 ;
+    src:multi_racial 7 ;
+    src:native_american 4 ;
+    src:ofSchool ex:sch-S005 ;
+    src:poverty "456" ;
+    src:school_name "East Side Community School" ;
+    src:students_with_disabilities 187 ;
+    src:total_enrollment 680 ;
+    src:white 104 .
+
+src:demo-0005 a src:DemographicRecord ;
+    src:asian 0 ;
+    src:black 84 ;
+    src:economic_need_index "85.4%" ;
+    src:english_language_learners 11 ;
+    src:female 103 ;
+    src:grade_1 0 ;
+    src:grade_10 46 ;
+    src:grade_11 77 ;
+    src:grade_12 52 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 19 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 98 ;
+    src:male 91 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 1 ;
+    src:native_american 3 ;
+    src:ofSchool ex:sch-S006 ;
+    src:poverty "163" ;
+    src:school_name "Forsyth Satellite Academy" ;
+    src:students_with_disabilities 64 ;
+    src:total_enrollment 194 ;
+    src:white 8 .
+
+src:demo-0006 a src:DemographicRecord ;
+    src:asian 14 ;
+    src:black 310 ;
+    src:economic_need_index "79.3%" ;
+    src:english_language_learners 9 ;
+    src:female 643 ;
+    src:grade_1 52 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 74 ;
+    src:grade_3 86 ;
+    src:grade_3k 0 ;
+    src:grade_4 78 ;
+    src:grade_5 84 ;
+    src:grade_6 90 ;
+    src:grade_7 68 ;
+    src:grade_8 67 ;
+    src:grade_9 0 ;
+    src:grade_k 48 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 301 ;
+    src:male 4 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 7 ;
+    src:native_american 8 ;
+    src:ofSchool ex:sch-S007 ;
+    src:poverty "492" ;
+    src:school_name "Girls Preparatory Charter School of New York" ;
+    src:students_with_disabilities 121 ;
+    src:total_enrollment 647 ;
+    src:white 7 .
+
+src:demo-0007 a src:DemographicRecord ;
+    src:asian 14 ;
+    src:black 80 ;
+    src:economic_need_index "80.0%" ;
+    src:english_language_learners 8 ;
+    src:female 112 ;
+    src:grade_1 0 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 92 ;
+    src:grade_7 88 ;
+    src:grade_8 81 ;
+    src:grade_9 0 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 157 ;
+    src:male 149 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 1 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S008 ;
+    src:poverty "194" ;
+    src:school_name "Great Oaks Charter School" ;
+    src:students_with_disabilities 70 ;
+    src:total_enrollment 261 ;
+    src:white 7 .
+
+src:demo-0008 a src:DemographicRecord ;
+    src:asian 274 ;
+    src:black 51 ;
+    src:economic_need_index "94.1%" ;
+    src:english_language_learners 390 ;
+    src:female 231 ;
+    src:grade_1 0 ;
+    src:grade_10 151 ;
+    src:grade_11 124 ;
+    src:grade_12 224 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 44 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 206 ;
+    src:male 312 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 0 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S009 ;
+    src:poverty "404" ;
+    src:school_name "Lower East Side Preparatory High School" ;
+    src:students_with_disabilities 46 ;
+    src:total_enrollment 543 ;
+    src:white 10 .
+
+src:demo-0009 a src:DemographicRecord ;
+    src:asian 33 ;
+    src:black 36 ;
+    src:economic_need_index "82.7%" ;
+    src:english_language_learners 35 ;
+    src:female 109 ;
+    src:grade_1 45 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 40 ;
+    src:grade_3 45 ;
+    src:grade_3k 0 ;
+    src:grade_4 42 ;
+    src:grade_5 33 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 36 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 165 ;
+    src:male 132 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 2 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S010 ;
+    src:poverty "206" ;
+    src:school_name "Manhattan Charter School" ;
+    src:students_with_disabilities 62 ;
+    src:total_enrollment 241 ;
+    src:white 3 .
+
+src:demo-0010 a src:DemographicRecord ;
+    src:asian 4 ;
+    src:black 59 ;
+    src:economic_need_index "86.9%" ;
+    src:english_language_learners 11 ;
+    src:female 79 ;
+    src:grade_1 29 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 30 ;
+    src:grade_3 41 ;
+    src:grade_3k 0 ;
+    src:grade_4 26 ;
+    src:grade_5 32 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 25 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 110 ;
+    src:male 104 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 3 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S011 ;
+    src:poverty "161" ;
+    src:school_name "Manhattan Charter School II" ;
+    src:students_with_disabilities 48 ;
+    src:total_enrollment 183 ;
+    src:white 5 .
+
+src:demo-0011 a src:DemographicRecord ;
+    src:asian 10 ;
+    src:black 79 ;
+    src:economic_need_index "91.7%" ;
+    src:english_language_learners 48 ;
+    src:female 61 ;
+    src:grade_1 0 ;
+    src:grade_10 39 ;
+    src:grade_11 37 ;
+    src:grade_12 76 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 1 ;
+    src:grade_6 24 ;
+    src:grade_7 18 ;
+    src:grade_8 9 ;
+    src:grade_9 30 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 123 ;
+    src:male 173 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 2 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S012 ;
+    src:poverty "208" ;
+    src:school_name "Manhattan School for Career Development" ;
+    src:students_with_disabilities 231 ;
+    src:total_enrollment 234 ;
+    src:white 18 .
+
+src:demo-0012 a src:DemographicRecord ;
+    src:asian 21 ;
+    src:black 27 ;
+    src:economic_need_index "46.0%" ;
+    src:english_language_learners 4 ;
+    src:female 145 ;
+    src:grade_1 59 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 40 ;
+    src:grade_3 48 ;
+    src:grade_3k 0 ;
+    src:grade_4 44 ;
+    src:grade_5 40 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 39 ;
+    src:grade_pk_half_day_full_day 36 ;
+    src:hispanic 115 ;
+    src:male 161 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 11 ;
+    src:native_american 3 ;
+    src:ofSchool ex:sch-S014 ;
+    src:poverty "126" ;
+    src:school_name "Neighborhood School" ;
+    src:students_with_disabilities 72 ;
+    src:total_enrollment 306 ;
+    src:white 129 .
+
+src:demo-0013 a src:DemographicRecord ;
+    src:asian 584 ;
+    src:black 118 ;
+    src:economic_need_index "26.9%" ;
+    src:english_language_learners 28 ;
+    src:female 833 ;
+    src:grade_1 116 ;
+    src:grade_10 154 ;
+    src:grade_11 158 ;
+    src:grade_12 141 ;
+    src:grade_2 119 ;
+    src:grade_3 148 ;
+    src:grade_3k 0 ;
+    src:grade_4 116 ;
+    src:grade_5 109 ;
+    src:grade_6 145 ;
+    src:grade_7 141 ;
+    src:grade_8 145 ;
+    src:grade_9 162 ;
+    src:grade_k 100 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 199 ;
+    src:male 921 ;
+    src:missing_race_ethnicity_data 24 ;
+    src:multi_racial 119 ;
+    src:native_american 13 ;
+    src:ofSchool ex:sch-S015 ;
+    src:poverty "430" ;
+    src:school_name "New Explorations into Science, Technology and Math" ;
+    src:students_with_disabilities 150 ;
+    src:total_enrollment 1754 ;
+    src:white 697 .
+
+src:demo-0014 a src:DemographicRecord ;
+    src:asian 19 ;
+    src:black 53 ;
+    src:economic_need_index "87.5%" ;
+    src:english_language_learners 23 ;
+    src:female 91 ;
+    src:grade_1 0 ;
+    src:grade_10 70 ;
+    src:grade_11 35 ;
+    src:grade_12 25 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 67 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 112 ;
+    src:male 106 ;
+    src:missing_race_ethnicity_data 2 ;
+    src:multi_racial 0 ;
+    src:native_american 5 ;
+    src:ofSchool ex:sch-S016 ;
+    src:poverty "163" ;
+    src:school_name "Orchard Collegiate Academy" ;
+    src:students_with_disabilities 57 ;
+    src:total_enrollment 197 ;
+    src:white 6 .
+
+src:demo-0015 a src:DemographicRecord ;
+    src:asian 24 ;
+    src:black 48 ;
+    src:economic_need_index "88.8%" ;
+    src:english_language_learners 8 ;
+    src:female 85 ;
+    src:grade_1 33 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 30 ;
+    src:grade_3 30 ;
+    src:grade_3k 0 ;
+    src:grade_4 20 ;
+    src:grade_5 28 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 20 ;
+    src:grade_pk_half_day_full_day 13 ;
+    src:hispanic 95 ;
+    src:male 89 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 0 ;
+    src:native_american 1 ;
+    src:ofSchool ex:sch-S017 ;
+    src:poverty "147" ;
+    src:school_name "P.S. 015 Roberto Clemente" ;
+    src:students_with_disabilities 39 ;
+    src:total_enrollment 174 ;
+    src:white 6 .
+
+src:demo-0016 a src:DemographicRecord ;
+    src:asian 14 ;
+    src:black 52 ;
+    src:economic_need_index "68.7%" ;
+    src:english_language_learners 8 ;
+    src:female 114 ;
+    src:grade_1 39 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 43 ;
+    src:grade_3 41 ;
+    src:grade_3k 0 ;
+    src:grade_4 44 ;
+    src:grade_5 42 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 30 ;
+    src:grade_pk_half_day_full_day 10 ;
+    src:hispanic 156 ;
+    src:male 135 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 8 ;
+    src:native_american 1 ;
+    src:ofSchool ex:sch-S018 ;
+    src:poverty "183" ;
+    src:school_name "P.S. 019 Asher Levy" ;
+    src:students_with_disabilities 102 ;
+    src:total_enrollment 249 ;
+    src:white 18 .
+
+src:demo-0017 a src:DemographicRecord ;
+    src:asian 138 ;
+    src:black 66 ;
+    src:economic_need_index "75.4%" ;
+    src:english_language_learners 63 ;
+    src:female 239 ;
+    src:grade_1 69 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 76 ;
+    src:grade_3 67 ;
+    src:grade_3k 0 ;
+    src:grade_4 90 ;
+    src:grade_5 76 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 61 ;
+    src:grade_pk_half_day_full_day 42 ;
+    src:hispanic 239 ;
+    src:male 242 ;
+    src:missing_race_ethnicity_data 1 ;
+    src:multi_racial 12 ;
+    src:native_american 3 ;
+    src:ofSchool ex:sch-S019 ;
+    src:poverty "326" ;
+    src:school_name "P.S. 020 Anna Silver" ;
+    src:students_with_disabilities 117 ;
+    src:total_enrollment 481 ;
+    src:white 22 .
+
+src:demo-0018 a src:DemographicRecord ;
+    src:asian 8 ;
+    src:black 102 ;
+    src:economic_need_index "94.8%" ;
+    src:english_language_learners 22 ;
+    src:female 145 ;
+    src:grade_1 20 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 16 ;
+    src:grade_3 21 ;
+    src:grade_3k 0 ;
+    src:grade_4 43 ;
+    src:grade_5 40 ;
+    src:grade_6 39 ;
+    src:grade_7 44 ;
+    src:grade_8 39 ;
+    src:grade_9 0 ;
+    src:grade_k 26 ;
+    src:grade_pk_half_day_full_day 17 ;
+    src:hispanic 182 ;
+    src:male 160 ;
+    src:missing_race_ethnicity_data 1 ;
+    src:multi_racial 0 ;
+    src:native_american 3 ;
+    src:ofSchool ex:sch-S020 ;
+    src:poverty "Above 95%" ;
+    src:school_name "P.S. 034 Franklin D. Roosevelt" ;
+    src:students_with_disabilities 117 ;
+    src:total_enrollment 305 ;
+    src:white 9 .
+
+src:demo-0019 a src:DemographicRecord ;
+    src:asian 7 ;
+    src:black 41 ;
+    src:economic_need_index "89.5%" ;
+    src:english_language_learners 6 ;
+    src:female 93 ;
+    src:grade_1 32 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 40 ;
+    src:grade_3 29 ;
+    src:grade_3k 0 ;
+    src:grade_4 28 ;
+    src:grade_5 33 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 42 ;
+    src:grade_pk_half_day_full_day 19 ;
+    src:hispanic 159 ;
+    src:male 130 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 4 ;
+    src:native_american 0 ;
+    src:ofSchool ex:sch-S021 ;
+    src:poverty "193" ;
+    src:school_name "P.S. 064 Robert Simon" ;
+    src:students_with_disabilities 64 ;
+    src:total_enrollment 223 ;
+    src:white 12 .
+
+src:demo-0020 a src:DemographicRecord ;
+    src:asian 59 ;
+    src:black 37 ;
+    src:economic_need_index "59.4%" ;
+    src:english_language_learners 8 ;
+    src:female 168 ;
+    src:grade_1 66 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 59 ;
+    src:grade_3 52 ;
+    src:grade_3k 0 ;
+    src:grade_4 45 ;
+    src:grade_5 57 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 59 ;
+    src:grade_pk_half_day_full_day 34 ;
+    src:hispanic 168 ;
+    src:male 204 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 11 ;
+    src:native_american 1 ;
+    src:ofSchool ex:sch-S022 ;
+    src:poverty "211" ;
+    src:school_name "P.S. 110 Florence Nightingale" ;
+    src:students_with_disabilities 45 ;
+    src:total_enrollment 372 ;
+    src:white 96 .
+
+src:demo-0021 a src:DemographicRecord ;
+    src:asian 27 ;
+    src:black 73 ;
+    src:economic_need_index "91.6%" ;
+    src:english_language_learners 24 ;
+    src:female 126 ;
+    src:grade_1 37 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 35 ;
+    src:grade_3 45 ;
+    src:grade_3k 0 ;
+    src:grade_4 53 ;
+    src:grade_5 54 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 43 ;
+    src:grade_pk_half_day_full_day 14 ;
+    src:hispanic 169 ;
+    src:male 155 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 1 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S023 ;
+    src:poverty "263" ;
+    src:school_name "P.S. 134 Henrietta Szold" ;
+    src:students_with_disabilities 121 ;
+    src:total_enrollment 281 ;
+    src:white 9 .
+
+src:demo-0022 a src:DemographicRecord ;
+    src:asian 17 ;
+    src:black 54 ;
+    src:economic_need_index "90.0%" ;
+    src:english_language_learners 43 ;
+    src:female 188 ;
+    src:grade_1 32 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 32 ;
+    src:grade_3 26 ;
+    src:grade_3k 0 ;
+    src:grade_4 25 ;
+    src:grade_5 29 ;
+    src:grade_6 64 ;
+    src:grade_7 67 ;
+    src:grade_8 68 ;
+    src:grade_9 0 ;
+    src:grade_k 30 ;
+    src:grade_pk_half_day_full_day 12 ;
+    src:hispanic 305 ;
+    src:male 197 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 0 ;
+    src:native_american 0 ;
+    src:ofSchool ex:sch-S024 ;
+    src:poverty "333" ;
+    src:school_name "P.S. 140 Nathan Straus" ;
+    src:students_with_disabilities 145 ;
+    src:total_enrollment 385 ;
+    src:white 9 .
+
+src:demo-0023 a src:DemographicRecord ;
+    src:asian 13 ;
+    src:black 55 ;
+    src:economic_need_index "91.2%" ;
+    src:english_language_learners 26 ;
+    src:female 153 ;
+    src:grade_1 55 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 49 ;
+    src:grade_3 51 ;
+    src:grade_3k 0 ;
+    src:grade_4 44 ;
+    src:grade_5 55 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 48 ;
+    src:grade_pk_half_day_full_day 51 ;
+    src:hispanic 273 ;
+    src:male 200 ;
+    src:missing_race_ethnicity_data 2 ;
+    src:multi_racial 1 ;
+    src:native_american 4 ;
+    src:ofSchool ex:sch-S025 ;
+    src:poverty "Above 95%" ;
+    src:school_name "P.S. 142 Amalia Castro" ;
+    src:students_with_disabilities 130 ;
+    src:total_enrollment 353 ;
+    src:white 5 .
+
+src:demo-0024 a src:DemographicRecord ;
+    src:asian 468 ;
+    src:black 27 ;
+    src:economic_need_index "67.2%" ;
+    src:english_language_learners 99 ;
+    src:female 337 ;
+    src:grade_1 64 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 64 ;
+    src:grade_3 50 ;
+    src:grade_3k 0 ;
+    src:grade_4 65 ;
+    src:grade_5 62 ;
+    src:grade_6 101 ;
+    src:grade_7 88 ;
+    src:grade_8 85 ;
+    src:grade_9 0 ;
+    src:grade_k 63 ;
+    src:grade_pk_half_day_full_day 36 ;
+    src:hispanic 89 ;
+    src:male 341 ;
+    src:missing_race_ethnicity_data 1 ;
+    src:multi_racial 39 ;
+    src:native_american 3 ;
+    src:ofSchool ex:sch-S026 ;
+    src:poverty "461" ;
+    src:school_name "P.S. 184m Shuang Wen" ;
+    src:students_with_disabilities 109 ;
+    src:total_enrollment 678 ;
+    src:white 51 .
+
+src:demo-0025 a src:DemographicRecord ;
+    src:asian 6 ;
+    src:black 134 ;
+    src:economic_need_index "Above 95%" ;
+    src:english_language_learners 30 ;
+    src:female 181 ;
+    src:grade_1 37 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 32 ;
+    src:grade_3 49 ;
+    src:grade_3k 0 ;
+    src:grade_4 39 ;
+    src:grade_5 55 ;
+    src:grade_6 48 ;
+    src:grade_7 54 ;
+    src:grade_8 53 ;
+    src:grade_9 0 ;
+    src:grade_k 24 ;
+    src:grade_pk_half_day_full_day 16 ;
+    src:hispanic 249 ;
+    src:male 226 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 1 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S027 ;
+    src:poverty "Above 95%" ;
+    src:school_name "P.S. 188 The Island School" ;
+    src:students_with_disabilities 148 ;
+    src:total_enrollment 407 ;
+    src:white 15 .
+
+src:demo-0026 a src:DemographicRecord ;
+    src:asian 32 ;
+    src:black 59 ;
+    src:economic_need_index "84.9%" ;
+    src:english_language_learners 25 ;
+    src:female 103 ;
+    src:grade_1 0 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 63 ;
+    src:grade_7 86 ;
+    src:grade_8 101 ;
+    src:grade_9 0 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 141 ;
+    src:male 147 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 6 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S028 ;
+    src:poverty "213" ;
+    src:school_name "School for Global Leaders" ;
+    src:students_with_disabilities 97 ;
+    src:total_enrollment 250 ;
+    src:white 10 .
+
+src:demo-0027 a src:DemographicRecord ;
+    src:asian 31 ;
+    src:black 33 ;
+    src:economic_need_index "53.4%" ;
+    src:english_language_learners 11 ;
+    src:female 149 ;
+    src:grade_1 47 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 55 ;
+    src:grade_3 43 ;
+    src:grade_3k 0 ;
+    src:grade_4 48 ;
+    src:grade_5 37 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 54 ;
+    src:grade_pk_half_day_full_day 36 ;
+    src:hispanic 127 ;
+    src:male 171 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 16 ;
+    src:native_american 1 ;
+    src:ofSchool ex:sch-S029 ;
+    src:poverty "157" ;
+    src:school_name "The Children's Workshop School" ;
+    src:students_with_disabilities 81 ;
+    src:total_enrollment 320 ;
+    src:white 112 .
+
+src:demo-0028 a src:DemographicRecord ;
+    src:asian 32 ;
+    src:black 15 ;
+    src:economic_need_index "34.9%" ;
+    src:english_language_learners 5 ;
+    src:female 174 ;
+    src:grade_1 49 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 50 ;
+    src:grade_3 50 ;
+    src:grade_3k 0 ;
+    src:grade_4 53 ;
+    src:grade_5 45 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 50 ;
+    src:grade_pk_half_day_full_day 36 ;
+    src:hispanic 77 ;
+    src:male 159 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 17 ;
+    src:native_american 1 ;
+    src:ofSchool ex:sch-S030 ;
+    src:poverty "94" ;
+    src:school_name "The East Village Community School" ;
+    src:students_with_disabilities 54 ;
+    src:total_enrollment 333 ;
+    src:white 191 .
+
+src:demo-0029 a src:DemographicRecord ;
+    src:asian 4 ;
+    src:black 45 ;
+    src:economic_need_index "73.7%" ;
+    src:english_language_learners 4 ;
+    src:female 104 ;
+    src:grade_1 41 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 28 ;
+    src:grade_3 40 ;
+    src:grade_3k 0 ;
+    src:grade_4 25 ;
+    src:grade_5 24 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 0 ;
+    src:grade_k 49 ;
+    src:grade_pk_half_day_full_day 23 ;
+    src:hispanic 150 ;
+    src:male 126 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 9 ;
+    src:native_american 0 ;
+    src:ofSchool ex:sch-S031 ;
+    src:poverty "177" ;
+    src:school_name "The STAR Academy - P.S.63" ;
+    src:students_with_disabilities 77 ;
+    src:total_enrollment 230 ;
+    src:white 22 .
+
+src:demo-0030 a src:DemographicRecord ;
+    src:asian 78 ;
+    src:black 47 ;
+    src:economic_need_index "66.6%" ;
+    src:english_language_learners 7 ;
+    src:female 193 ;
+    src:grade_1 0 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 120 ;
+    src:grade_7 122 ;
+    src:grade_8 120 ;
+    src:grade_9 0 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 147 ;
+    src:male 169 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 11 ;
+    src:native_american 3 ;
+    src:ofSchool ex:sch-S032 ;
+    src:poverty "244" ;
+    src:school_name "Tompkins Square Middle School" ;
+    src:students_with_disabilities 100 ;
+    src:total_enrollment 362 ;
+    src:white 76 .
+
+src:demo-0031 a src:DemographicRecord ;
+    src:asian 178 ;
+    src:black 94 ;
+    src:economic_need_index "82.8%" ;
+    src:english_language_learners 71 ;
+    src:female 230 ;
+    src:grade_1 0 ;
+    src:grade_10 139 ;
+    src:grade_11 120 ;
+    src:grade_12 93 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 0 ;
+    src:grade_7 0 ;
+    src:grade_8 0 ;
+    src:grade_9 131 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 184 ;
+    src:male 253 ;
+    src:missing_race_ethnicity_data 1 ;
+    src:multi_racial 2 ;
+    src:native_american 2 ;
+    src:ofSchool ex:sch-S033 ;
+    src:poverty "421" ;
+    src:school_name "University Neighborhood High School" ;
+    src:students_with_disabilities 82 ;
+    src:total_enrollment 483 ;
+    src:white 22 .
+
+src:demo-0032 a src:DemographicRecord ;
+    src:asian 18 ;
+    src:black 41 ;
+    src:economic_need_index "81.6%" ;
+    src:english_language_learners 7 ;
+    src:female 90 ;
+    src:grade_1 0 ;
+    src:grade_10 0 ;
+    src:grade_11 0 ;
+    src:grade_12 0 ;
+    src:grade_2 0 ;
+    src:grade_3 0 ;
+    src:grade_3k 0 ;
+    src:grade_4 0 ;
+    src:grade_5 0 ;
+    src:grade_6 69 ;
+    src:grade_7 77 ;
+    src:grade_8 63 ;
+    src:grade_9 0 ;
+    src:grade_k 0 ;
+    src:grade_pk_half_day_full_day 0 ;
+    src:hispanic 131 ;
+    src:male 119 ;
+    src:missing_race_ethnicity_data 0 ;
+    src:multi_racial 2 ;
+    src:native_american 0 ;
+    src:ofSchool ex:sch-S034 ;
+    src:poverty "176" ;
+    src:school_name "University Neighborhood Middle School" ;
+    src:students_with_disabilities 94 ;
+    src:total_enrollment 209 ;
+    src:white 17 .
+
+src:loc-0001 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "09,10,11,12" ;
+    src:location_category_description "High school" ;
+    src:location_name "Bard High School Early College" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S001 ;
+    src:primary_address_line_1 "525 EAST HOUSTON STREET" ;
+    src:primary_building_code "M097" .
+
+src:loc-0002 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "09,10,11,12" ;
+    src:location_category_description "High school" ;
+    src:location_name "Cascades High School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S002 ;
+    src:primary_address_line_1 "198 FORSYTH STREET" ;
+    src:primary_building_code "M510" .
+
+src:loc-0003 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:location_category_description "Community School District" ;
+    src:location_name "District 1 Superintendent Office" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S003 ;
+    src:primary_address_line_1 "166 ESSEX STREET" ;
+    src:primary_building_code "M020" .
+
+src:loc-0004 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "Earth School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S004 ;
+    src:primary_address_line_1 "600 EAST  6 STREET" ;
+    src:primary_building_code "M064" .
+
+src:loc-0005 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "06,07,08,09,10,11,12" ;
+    src:location_category_description "Secondary School" ;
+    src:location_name "East Side Community School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S005 ;
+    src:primary_address_line_1 "420 EAST 12 STREET" ;
+    src:primary_building_code "M060" .
+
+src:loc-0006 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "09,10,11,12" ;
+    src:location_category_description "High school" ;
+    src:location_name "Forsyth Satellite Academy" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S006 ;
+    src:primary_address_line_1 "198 FORSYTH STREET" ;
+    src:primary_building_code "M510" .
+
+src:loc-0007 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "0K,01,02,03,04,05" ;
+    src:location_category_description "K-8" ;
+    src:location_name "Girls Preparatory Charter School of New York" ;
+    src:managed_by_name "Charter" ;
+    src:ofSchool ex:sch-S007 ;
+    src:primary_address_line_1 "442 EAST HOUSTON STREET" ;
+    src:primary_building_code "M188" .
+
+src:loc-0008 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "06,07,08,09,10,11,12" ;
+    src:location_category_description "Secondary School" ;
+    src:location_name "Great Oaks Charter School" ;
+    src:managed_by_name "Charter" ;
+    src:ofSchool ex:sch-S008 ;
+    src:primary_address_line_1 "38 DELANCEY STREET" ;
+    src:primary_building_code "MAUD" .
+
+src:loc-0009 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "09,10,11,12" ;
+    src:location_category_description "High school" ;
+    src:location_name "Lower East Side Preparatory High School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S009 ;
+    src:primary_address_line_1 "145 STANTON STREET" ;
+    src:primary_building_code "M025" .
+
+src:loc-0010 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "Manhattan Charter School" ;
+    src:managed_by_name "Charter" ;
+    src:ofSchool ex:sch-S010 ;
+    src:primary_address_line_1 "100 ATTORNEY STREET" ;
+    src:primary_building_code "M142" .
+
+src:loc-0011 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "Manhattan Charter School II" ;
+    src:managed_by_name "Charter" ;
+    src:ofSchool ex:sch-S011 ;
+    src:primary_address_line_1 "220 HENRY STREET" ;
+    src:primary_building_code "M056" .
+
+src:loc-0012 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "10,11,12,SE" ;
+    src:location_category_description "High school" ;
+    src:location_name "Manhattan School for Career Development" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S012 ;
+    src:primary_address_line_1 "113 EAST  4TH STREET" ;
+    src:primary_building_code "M751" .
+
+src:loc-0013 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "09,10,11,12" ;
+    src:location_category_description "High school" ;
+    src:location_name "Marta Valle High School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S013 ;
+    src:primary_address_line_1 "145 STANTON STREET" ;
+    src:primary_building_code "M025" .
+
+src:loc-0014 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "Neighborhood School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S014 ;
+    src:primary_address_line_1 "121 EAST  3 STREET" ;
+    src:primary_building_code "M063" .
+
+src:loc-0015 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "0K,01,02,03,04,05,06,07,08,09,10,11,12" ;
+    src:location_category_description "K-12 all grades" ;
+    src:location_name "New Explorations into Science, Technology and Math" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S015 ;
+    src:primary_address_line_1 "111 COLUMBIA STREET" ;
+    src:primary_building_code "M022" .
+
+src:loc-0016 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "09,10,11,12" ;
+    src:location_category_description "High school" ;
+    src:location_name "Orchard Collegiate Academy" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S016 ;
+    src:primary_address_line_1 "220 HENRY STREET" ;
+    src:primary_building_code "M056" .
+
+src:loc-0017 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "P.S. 015 Roberto Clemente" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S017 ;
+    src:primary_address_line_1 "333 EAST  4 STREET" ;
+    src:primary_building_code "M015" .
+
+src:loc-0018 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "P.S. 019 Asher Levy" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S018 ;
+    src:primary_address_line_1 "185 1 AVENUE" ;
+    src:primary_building_code "M019" .
+
+src:loc-0019 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "P.S. 020 Anna Silver" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S019 ;
+    src:primary_address_line_1 "166 ESSEX STREET" ;
+    src:primary_building_code "M020" .
+
+src:loc-0020 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05,06,07,08" ;
+    src:location_category_description "K-8" ;
+    src:location_name "P.S. 034 Franklin D. Roosevelt" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S020 ;
+    src:primary_address_line_1 "730 EAST  12 STREET" ;
+    src:primary_building_code "M034" .
+
+src:loc-0021 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "P.S. 064 Robert Simon" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S021 ;
+    src:primary_address_line_1 "600 EAST  6 STREET" ;
+    src:primary_building_code "M064" .
+
+src:loc-0022 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "P.S. 110 Florence Nightingale" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S022 ;
+    src:primary_address_line_1 "285 DELANCY STREET" ;
+    src:primary_building_code "M110" .
+
+src:loc-0023 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "P.S. 134 Henrietta Szold" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S023 ;
+    src:primary_address_line_1 "293 EAST BROADWAY" ;
+    src:primary_building_code "M134" .
+
+src:loc-0024 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05,06,07,08" ;
+    src:location_category_description "K-8" ;
+    src:location_name "P.S. 140 Nathan Straus" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S024 ;
+    src:primary_address_line_1 "123 RIDGE STREET" ;
+    src:primary_building_code "M140" .
+
+src:loc-0025 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "P.S. 142 Amalia Castro" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S025 ;
+    src:primary_address_line_1 "100 ATTORNEY STREET" ;
+    src:primary_building_code "M142" .
+
+src:loc-0026 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05,06,07,08" ;
+    src:location_category_description "K-8" ;
+    src:location_name "P.S. 184m Shuang Wen" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S026 ;
+    src:primary_address_line_1 "327 CHERRY STREET" ;
+    src:primary_building_code "M137" .
+
+src:loc-0027 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05,06,07,08" ;
+    src:location_category_description "K-8" ;
+    src:location_name "P.S. 188 The Island School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S027 ;
+    src:primary_address_line_1 "442 EAST HOUSTON STREET" ;
+    src:primary_building_code "M188" .
+
+src:loc-0028 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "06,07,08" ;
+    src:location_category_description "Junior High-Intermediate-Middle" ;
+    src:location_name "School for Global Leaders" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S028 ;
+    src:primary_address_line_1 "145 STANTON STREET" ;
+    src:primary_building_code "M025" .
+
+src:loc-0029 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "The Children's Workshop School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S029 ;
+    src:primary_address_line_1 "610 EAST  12 STREET" ;
+    src:primary_building_code "M061" .
+
+src:loc-0030 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "The East Village Community School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S030 ;
+    src:primary_address_line_1 "610 EAST  12 STREET" ;
+    src:primary_building_code "M061" .
+
+src:loc-0031 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "PK,0K,01,02,03,04,05" ;
+    src:location_category_description "Elementary" ;
+    src:location_name "The STAR Academy - P.S.63" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S031 ;
+    src:primary_address_line_1 "121 EAST  3 STREET" ;
+    src:primary_building_code "M063" .
+
+src:loc-0032 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "06,07,08" ;
+    src:location_category_description "Junior High-Intermediate-Middle" ;
+    src:location_name "Tompkins Square Middle School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S032 ;
+    src:primary_address_line_1 "600 EAST  6 STREET" ;
+    src:primary_building_code "M064" .
+
+src:loc-0033 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "09,10,11,12" ;
+    src:location_category_description "High school" ;
+    src:location_name "University Neighborhood High School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S033 ;
+    src:primary_address_line_1 "200 MONROE STREET" ;
+    src:primary_building_code "M446" .
+
+src:loc-0034 a src:LocationRecord ;
+    src:geographical_district_code "1" ;
+    src:grades_final_text "06,07,08" ;
+    src:location_category_description "Junior High-Intermediate-Middle" ;
+    src:location_name "University Neighborhood Middle School" ;
+    src:managed_by_name "DOE" ;
+    src:ofSchool ex:sch-S034 ;
+    src:primary_address_line_1 "220 HENRY STREET" ;
+    src:primary_building_code "M056" .
+
+src:ofSchool a owl:ObjectProperty ;
+    rdfs:comment "Asserted by the shared matching rules: the school a record describes. Records the rules could not link have none." ;
+    rdfs:range ex:School .
+
+ex:sch-S003 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M020 ;
+    ex:category "Community School District" ;
+    ex:displacedIfCloses ex:bldg-M020 ;
+    ex:hasStudentsIn ex:bldg-M020 ;
+    ex:locationName "District 1 Superintendent Office" ;
+    ex:name "District 1 Superintendent Office" ;
+    ex:primaryBuilding ex:bldg-M020 .
+
+ex:sch-S008 a ex:School ;
+    ex:affectedIfCloses ex:bldg-MAUD ;
+    ex:asian 14 ;
+    ex:black 80 ;
+    ex:category "Secondary School" ;
+    ex:displacedIfCloses ex:bldg-MAUD ;
+    ex:economic_need_index "80.0%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 8 ;
+    ex:enrolment 261 ;
+    ex:female 112 ;
+    ex:grade_1 0 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 92 ;
+    ex:grade_7 88 ;
+    ex:grade_8 81 ;
+    ex:grade_9 0 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-MAUD ;
+    ex:highStudents 0 ;
+    ex:hispanic 157 ;
+    ex:locationName "Great Oaks Charter School" ;
+    ex:male 149 ;
+    ex:middleStudents 261 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 1 ;
+    ex:name "Great Oaks Charter School" ;
+    ex:native_american 2 ;
+    ex:poverty "194" ;
+    ex:primaryBuilding ex:bldg-MAUD ;
+    ex:students_with_disabilities 70 ;
+    ex:white 7 .
+
+ex:sch-S012 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M751 ;
+    ex:asian 10 ;
+    ex:black 79 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M751 ;
+    ex:economic_need_index "91.7%" ;
+    ex:elementaryStudents 1 ;
+    ex:english_language_learners 48 ;
+    ex:enrolment 234 ;
+    ex:female 61 ;
+    ex:grade_1 0 ;
+    ex:grade_10 39 ;
+    ex:grade_11 37 ;
+    ex:grade_12 76 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 1 ;
+    ex:grade_6 24 ;
+    ex:grade_7 18 ;
+    ex:grade_8 9 ;
+    ex:grade_9 30 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M751 ;
+    ex:highStudents 182 ;
+    ex:hispanic 123 ;
+    ex:locationName "Manhattan School for Career Development" ;
+    ex:male 173 ;
+    ex:middleStudents 51 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 2 ;
+    ex:name "Manhattan School for Career Development" ;
+    ex:native_american 2 ;
+    ex:poverty "208" ;
+    ex:primaryBuilding ex:bldg-M751 ;
+    ex:students_with_disabilities 231 ;
+    ex:white 18 .
+
+ex:sch-S013 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M025 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M025 ;
+    ex:enrolment 127 ;
+    ex:hasStudentsIn ex:bldg-M025 ;
+    ex:locationName "Marta Valle High School" ;
+    ex:name "MARTE VALLE HS - M",
+        "Marta Valle High School" ;
+    ex:primaryBuilding ex:bldg-M025 ;
+    ex:studentsPerCapacityIn ex:bldg-M025 .
+
+ex:sch-S001 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M097 ;
+    ex:asian 178 ;
+    ex:black 66 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M097 ;
+    ex:economic_need_index "40.6%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 1 ;
+    ex:enrolment 615 ;
+    ex:female 379 ;
+    ex:grade_1 0 ;
+    ex:grade_10 169 ;
+    ex:grade_11 128 ;
+    ex:grade_12 145 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 173 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M097 ;
+    ex:highStudents 615 ;
+    ex:hispanic 108 ;
+    ex:locationName "Bard High School Early College" ;
+    ex:male 236 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 15 ;
+    ex:name "BARD COLLEGE HS - M",
+        "Bard High School Early College" ;
+    ex:native_american 0 ;
+    ex:poverty "258" ;
+    ex:primaryBuilding ex:bldg-M097 ;
+    ex:studentsPerCapacityIn ex:bldg-M097 ;
+    ex:students_with_disabilities 47 ;
+    ex:white 248 .
+
+ex:sch-S002 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M510 ;
+    ex:asian 5 ;
+    ex:black 90 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M510 ;
+    ex:economic_need_index "85.3%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 4 ;
+    ex:enrolment 187 ;
+    ex:female 89 ;
+    ex:grade_1 0 ;
+    ex:grade_10 74 ;
+    ex:grade_11 55 ;
+    ex:grade_12 40 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 18 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M510 ;
+    ex:highStudents 187 ;
+    ex:hispanic 90 ;
+    ex:locationName "Cascades High School" ;
+    ex:male 98 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 0 ;
+    ex:name "CASCADES CTR FOR TCHING & LNG - M",
+        "Cascades High School" ;
+    ex:native_american 0 ;
+    ex:poverty "162" ;
+    ex:primaryBuilding ex:bldg-M510 ;
+    ex:studentsPerCapacityIn ex:bldg-M510 ;
+    ex:students_with_disabilities 37 ;
+    ex:white 2 .
+
+ex:sch-S004 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M064 ;
+    ex:asian 25 ;
+    ex:black 38 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M064 ;
+    ex:economic_need_index "57.9%" ;
+    ex:elementaryStudents 314 ;
+    ex:english_language_learners 21 ;
+    ex:enrolment 350 ;
+    ex:female 157 ;
+    ex:grade_1 54 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 48 ;
+    ex:grade_3 48 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 57 ;
+    ex:grade_5 46 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 61 ;
+    ex:grade_pk_half_day_full_day 36 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M064 ;
+    ex:highStudents 0 ;
+    ex:hispanic 141 ;
+    ex:locationName "Earth School" ;
+    ex:male 193 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 28 ;
+    ex:name "Earth School",
+        "P.S. 364 - M" ;
+    ex:native_american 0 ;
+    ex:poverty "198" ;
+    ex:primaryBuilding ex:bldg-M064 ;
+    ex:studentsPerCapacityIn ex:bldg-M064 ;
+    ex:students_with_disabilities 102 ;
+    ex:white 118 .
+
+ex:sch-S005 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M060 ;
+    ex:asian 80 ;
+    ex:black 113 ;
+    ex:category "Secondary School" ;
+    ex:displacedIfCloses ex:bldg-M060 ;
+    ex:economic_need_index "65.4%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 9 ;
+    ex:enrolment 680 ;
+    ex:female 323 ;
+    ex:grade_1 0 ;
+    ex:grade_10 93 ;
+    ex:grade_11 91 ;
+    ex:grade_12 90 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 101 ;
+    ex:grade_7 101 ;
+    ex:grade_8 108 ;
+    ex:grade_9 96 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M060 ;
+    ex:highStudents 370 ;
+    ex:hispanic 366 ;
+    ex:locationName "East Side Community School" ;
+    ex:male 357 ;
+    ex:middleStudents 310 ;
+    ex:missing_race_ethnicity_data 6 ;
+    ex:multi_racial 7 ;
+    ex:name "EAST SIDE COMMUNITY SCHOOL",
+        "East Side Community School" ;
+    ex:native_american 4 ;
+    ex:poverty "456" ;
+    ex:primaryBuilding ex:bldg-M060 ;
+    ex:studentsPerCapacityIn ex:bldg-M060 ;
+    ex:students_with_disabilities 187 ;
+    ex:white 104 .
+
+ex:sch-S006 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M510 ;
+    ex:asian 0 ;
+    ex:black 84 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M510 ;
+    ex:economic_need_index "85.4%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 11 ;
+    ex:enrolment 194 ;
+    ex:female 103 ;
+    ex:grade_1 0 ;
+    ex:grade_10 46 ;
+    ex:grade_11 77 ;
+    ex:grade_12 52 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 19 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M510 ;
+    ex:highStudents 194 ;
+    ex:hispanic 98 ;
+    ex:locationName "Forsyth Satellite Academy" ;
+    ex:male 91 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 1 ;
+    ex:name "Forsyth Satellite Academy",
+        "SATELLITE AT FORSYTHE" ;
+    ex:native_american 3 ;
+    ex:poverty "163" ;
+    ex:primaryBuilding ex:bldg-M510 ;
+    ex:studentsPerCapacityIn ex:bldg-M510 ;
+    ex:students_with_disabilities 64 ;
+    ex:white 8 .
+
+ex:sch-S009 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M025 ;
+    ex:asian 274 ;
+    ex:black 51 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M025 ;
+    ex:economic_need_index "94.1%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 390 ;
+    ex:enrolment 543 ;
+    ex:female 231 ;
+    ex:grade_1 0 ;
+    ex:grade_10 151 ;
+    ex:grade_11 124 ;
+    ex:grade_12 224 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 44 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M025 ;
+    ex:highStudents 543 ;
+    ex:hispanic 206 ;
+    ex:locationName "Lower East Side Preparatory High School" ;
+    ex:male 312 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 0 ;
+    ex:name "LOWER EAST SIDE PREP HS - M",
+        "Lower East Side Preparatory High School" ;
+    ex:native_american 2 ;
+    ex:poverty "404" ;
+    ex:primaryBuilding ex:bldg-M025 ;
+    ex:studentsPerCapacityIn ex:bldg-M025 ;
+    ex:students_with_disabilities 46 ;
+    ex:white 10 .
+
+ex:sch-S010 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M142 ;
+    ex:asian 33 ;
+    ex:black 36 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M142 ;
+    ex:economic_need_index "82.7%" ;
+    ex:elementaryStudents 241 ;
+    ex:english_language_learners 35 ;
+    ex:enrolment 241 ;
+    ex:female 109 ;
+    ex:grade_1 45 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 40 ;
+    ex:grade_3 45 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 42 ;
+    ex:grade_5 33 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 36 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M142 ;
+    ex:highStudents 0 ;
+    ex:hispanic 165 ;
+    ex:locationName "Manhattan Charter School" ;
+    ex:male 132 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 2 ;
+    ex:name "MANHATTAN CHARTER - M",
+        "Manhattan Charter School" ;
+    ex:native_american 2 ;
+    ex:poverty "206" ;
+    ex:primaryBuilding ex:bldg-M142 ;
+    ex:studentsPerCapacityIn ex:bldg-M142 ;
+    ex:students_with_disabilities 62 ;
+    ex:white 3 .
+
+ex:sch-S011 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M056 ;
+    ex:asian 4 ;
+    ex:black 59 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M056 ;
+    ex:economic_need_index "86.9%" ;
+    ex:elementaryStudents 183 ;
+    ex:english_language_learners 11 ;
+    ex:enrolment 183 ;
+    ex:female 79 ;
+    ex:grade_1 29 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 30 ;
+    ex:grade_3 41 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 26 ;
+    ex:grade_5 32 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 25 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M056 ;
+    ex:highStudents 0 ;
+    ex:hispanic 110 ;
+    ex:locationName "Manhattan Charter School II" ;
+    ex:male 104 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 3 ;
+    ex:name "MANHATTAN CHARTER SCHOOL II",
+        "Manhattan Charter School II" ;
+    ex:native_american 2 ;
+    ex:poverty "161" ;
+    ex:primaryBuilding ex:bldg-M056 ;
+    ex:studentsPerCapacityIn ex:bldg-M056 ;
+    ex:students_with_disabilities 48 ;
+    ex:white 5 .
+
+ex:sch-S014 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M063 ;
+    ex:asian 21 ;
+    ex:black 27 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M063 ;
+    ex:economic_need_index "46.0%" ;
+    ex:elementaryStudents 270 ;
+    ex:english_language_learners 4 ;
+    ex:enrolment 306 ;
+    ex:female 145 ;
+    ex:grade_1 59 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 40 ;
+    ex:grade_3 48 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 44 ;
+    ex:grade_5 40 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 39 ;
+    ex:grade_pk_half_day_full_day 36 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M063 ;
+    ex:highStudents 0 ;
+    ex:hispanic 115 ;
+    ex:locationName "Neighborhood School" ;
+    ex:male 161 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 11 ;
+    ex:name "Neighborhood School",
+        "P.S. 363 - M" ;
+    ex:native_american 3 ;
+    ex:poverty "126" ;
+    ex:primaryBuilding ex:bldg-M063 ;
+    ex:studentsPerCapacityIn ex:bldg-M063 ;
+    ex:students_with_disabilities 72 ;
+    ex:white 129 .
+
+ex:sch-S015 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M022 ;
+    ex:asian 584 ;
+    ex:black 118 ;
+    ex:category "K-12 all grades" ;
+    ex:displacedIfCloses ex:bldg-M022 ;
+    ex:economic_need_index "26.9%" ;
+    ex:elementaryStudents 708 ;
+    ex:english_language_learners 28 ;
+    ex:enrolment 1754 ;
+    ex:female 833 ;
+    ex:grade_1 116 ;
+    ex:grade_10 154 ;
+    ex:grade_11 158 ;
+    ex:grade_12 141 ;
+    ex:grade_2 119 ;
+    ex:grade_3 148 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 116 ;
+    ex:grade_5 109 ;
+    ex:grade_6 145 ;
+    ex:grade_7 141 ;
+    ex:grade_8 145 ;
+    ex:grade_9 162 ;
+    ex:grade_k 100 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M022 ;
+    ex:highStudents 615 ;
+    ex:hispanic 199 ;
+    ex:locationName "New Explorations into Science, Technology and Math" ;
+    ex:male 921 ;
+    ex:middleStudents 431 ;
+    ex:missing_race_ethnicity_data 24 ;
+    ex:multi_racial 119 ;
+    ex:name "NEW EXPLORATIONS - M",
+        "New Explorations into Science, Technology and Math" ;
+    ex:native_american 13 ;
+    ex:poverty "430" ;
+    ex:primaryBuilding ex:bldg-M022 ;
+    ex:studentsPerCapacityIn ex:bldg-M022 ;
+    ex:students_with_disabilities 150 ;
+    ex:white 697 .
+
+ex:sch-S016 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M056 ;
+    ex:asian 19 ;
+    ex:black 53 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M056 ;
+    ex:economic_need_index "87.5%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 23 ;
+    ex:enrolment 197 ;
+    ex:female 91 ;
+    ex:grade_1 0 ;
+    ex:grade_10 70 ;
+    ex:grade_11 35 ;
+    ex:grade_12 25 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 67 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M056 ;
+    ex:highStudents 197 ;
+    ex:hispanic 112 ;
+    ex:locationName "Orchard Collegiate Academy" ;
+    ex:male 106 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 2 ;
+    ex:multi_racial 0 ;
+    ex:name "J.H.S. 292 - M",
+        "Orchard Collegiate Academy" ;
+    ex:native_american 5 ;
+    ex:poverty "163" ;
+    ex:primaryBuilding ex:bldg-M056 ;
+    ex:studentsPerCapacityIn ex:bldg-M056 ;
+    ex:students_with_disabilities 57 ;
+    ex:white 6 .
+
+ex:sch-S017 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M015 ;
+    ex:asian 24 ;
+    ex:black 48 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M015 ;
+    ex:economic_need_index "88.8%" ;
+    ex:elementaryStudents 161 ;
+    ex:english_language_learners 8 ;
+    ex:enrolment 174 ;
+    ex:female 85 ;
+    ex:grade_1 33 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 30 ;
+    ex:grade_3 30 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 20 ;
+    ex:grade_5 28 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 20 ;
+    ex:grade_pk_half_day_full_day 13 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M015 ;
+    ex:highStudents 0 ;
+    ex:hispanic 95 ;
+    ex:locationName "P.S. 015 Roberto Clemente" ;
+    ex:male 89 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 0 ;
+    ex:name "P.S. 015 Roberto Clemente",
+        "P.S. 15 - M" ;
+    ex:native_american 1 ;
+    ex:poverty "147" ;
+    ex:primaryBuilding ex:bldg-M015 ;
+    ex:studentsPerCapacityIn ex:bldg-M015 ;
+    ex:students_with_disabilities 39 ;
+    ex:white 6 .
+
+ex:sch-S018 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M019 ;
+    ex:asian 14 ;
+    ex:black 52 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M019 ;
+    ex:economic_need_index "68.7%" ;
+    ex:elementaryStudents 239 ;
+    ex:english_language_learners 8 ;
+    ex:enrolment 249 ;
+    ex:female 114 ;
+    ex:grade_1 39 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 43 ;
+    ex:grade_3 41 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 44 ;
+    ex:grade_5 42 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 30 ;
+    ex:grade_pk_half_day_full_day 10 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M019 ;
+    ex:highStudents 0 ;
+    ex:hispanic 156 ;
+    ex:locationName "P.S. 019 Asher Levy" ;
+    ex:male 135 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 8 ;
+    ex:name "P.S. 019 Asher Levy",
+        "P.S. 19 - M" ;
+    ex:native_american 1 ;
+    ex:poverty "183" ;
+    ex:primaryBuilding ex:bldg-M019 ;
+    ex:studentsPerCapacityIn ex:bldg-M019 ;
+    ex:students_with_disabilities 102 ;
+    ex:white 18 .
+
+ex:sch-S019 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M020 ;
+    ex:asian 138 ;
+    ex:black 66 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M020 ;
+    ex:economic_need_index "75.4%" ;
+    ex:elementaryStudents 439 ;
+    ex:english_language_learners 63 ;
+    ex:enrolment 481 ;
+    ex:female 239 ;
+    ex:grade_1 69 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 76 ;
+    ex:grade_3 67 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 90 ;
+    ex:grade_5 76 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 61 ;
+    ex:grade_pk_half_day_full_day 42 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M020 ;
+    ex:highStudents 0 ;
+    ex:hispanic 239 ;
+    ex:locationName "P.S. 020 Anna Silver" ;
+    ex:male 242 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 1 ;
+    ex:multi_racial 12 ;
+    ex:name "P.S. 020 Anna Silver",
+        "P.S. 20 - M" ;
+    ex:native_american 3 ;
+    ex:poverty "326" ;
+    ex:primaryBuilding ex:bldg-M020 ;
+    ex:studentsPerCapacityIn ex:bldg-M020 ;
+    ex:students_with_disabilities 117 ;
+    ex:white 22 .
+
+ex:sch-S020 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M034 ;
+    ex:asian 8 ;
+    ex:black 102 ;
+    ex:category "K-8" ;
+    ex:displacedIfCloses ex:bldg-M034 ;
+    ex:economic_need_index "94.8%" ;
+    ex:elementaryStudents 166 ;
+    ex:english_language_learners 22 ;
+    ex:enrolment 305 ;
+    ex:female 145 ;
+    ex:grade_1 20 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 16 ;
+    ex:grade_3 21 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 43 ;
+    ex:grade_5 40 ;
+    ex:grade_6 39 ;
+    ex:grade_7 44 ;
+    ex:grade_8 39 ;
+    ex:grade_9 0 ;
+    ex:grade_k 26 ;
+    ex:grade_pk_half_day_full_day 17 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M034 ;
+    ex:highStudents 0 ;
+    ex:hispanic 182 ;
+    ex:locationName "P.S. 034 Franklin D. Roosevelt" ;
+    ex:male 160 ;
+    ex:middleStudents 122 ;
+    ex:missing_race_ethnicity_data 1 ;
+    ex:multi_racial 0 ;
+    ex:name "P.S. 034 Franklin D. Roosevelt",
+        "P.S. 34 - M" ;
+    ex:native_american 3 ;
+    ex:poverty "Above 95%" ;
+    ex:primaryBuilding ex:bldg-M034 ;
+    ex:studentsPerCapacityIn ex:bldg-M034 ;
+    ex:students_with_disabilities 117 ;
+    ex:white 9 .
+
+ex:sch-S021 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M064 ;
+    ex:asian 7 ;
+    ex:black 41 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M064 ;
+    ex:economic_need_index "89.5%" ;
+    ex:elementaryStudents 204 ;
+    ex:english_language_learners 6 ;
+    ex:enrolment 223 ;
+    ex:female 93 ;
+    ex:grade_1 32 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 40 ;
+    ex:grade_3 29 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 28 ;
+    ex:grade_5 33 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 42 ;
+    ex:grade_pk_half_day_full_day 19 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M064 ;
+    ex:highStudents 0 ;
+    ex:hispanic 159 ;
+    ex:locationName "P.S. 064 Robert Simon" ;
+    ex:male 130 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 4 ;
+    ex:name "P.S. 064 Robert Simon",
+        "P.S. 64 - M" ;
+    ex:native_american 0 ;
+    ex:poverty "193" ;
+    ex:primaryBuilding ex:bldg-M064 ;
+    ex:studentsPerCapacityIn ex:bldg-M064 ;
+    ex:students_with_disabilities 64 ;
+    ex:white 12 .
+
+ex:sch-S022 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M110 ;
+    ex:asian 59 ;
+    ex:black 37 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M110 ;
+    ex:economic_need_index "59.4%" ;
+    ex:elementaryStudents 338 ;
+    ex:english_language_learners 8 ;
+    ex:enrolment 372 ;
+    ex:female 168 ;
+    ex:grade_1 66 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 59 ;
+    ex:grade_3 52 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 45 ;
+    ex:grade_5 57 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 59 ;
+    ex:grade_pk_half_day_full_day 34 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M110 ;
+    ex:highStudents 0 ;
+    ex:hispanic 168 ;
+    ex:locationName "P.S. 110 Florence Nightingale" ;
+    ex:male 204 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 11 ;
+    ex:name "P.S. 110 - M",
+        "P.S. 110 Florence Nightingale" ;
+    ex:native_american 1 ;
+    ex:poverty "211" ;
+    ex:primaryBuilding ex:bldg-M110 ;
+    ex:studentsPerCapacityIn ex:bldg-M110 ;
+    ex:students_with_disabilities 45 ;
+    ex:white 96 .
+
+ex:sch-S023 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M134 ;
+    ex:asian 27 ;
+    ex:black 73 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M134 ;
+    ex:economic_need_index "91.6%" ;
+    ex:elementaryStudents 267 ;
+    ex:english_language_learners 24 ;
+    ex:enrolment 281 ;
+    ex:female 126 ;
+    ex:grade_1 37 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 35 ;
+    ex:grade_3 45 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 53 ;
+    ex:grade_5 54 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 43 ;
+    ex:grade_pk_half_day_full_day 14 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M134 ;
+    ex:highStudents 0 ;
+    ex:hispanic 169 ;
+    ex:locationName "P.S. 134 Henrietta Szold" ;
+    ex:male 155 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 1 ;
+    ex:name "P.S. 134 - M",
+        "P.S. 134 Henrietta Szold" ;
+    ex:native_american 2 ;
+    ex:poverty "263" ;
+    ex:primaryBuilding ex:bldg-M134 ;
+    ex:studentsPerCapacityIn ex:bldg-M134 ;
+    ex:students_with_disabilities 121 ;
+    ex:white 9 .
+
+ex:sch-S024 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M140 ;
+    ex:asian 17 ;
+    ex:black 54 ;
+    ex:category "K-8" ;
+    ex:displacedIfCloses ex:bldg-M140 ;
+    ex:economic_need_index "90.0%" ;
+    ex:elementaryStudents 174 ;
+    ex:english_language_learners 43 ;
+    ex:enrolment 385 ;
+    ex:female 188 ;
+    ex:grade_1 32 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 32 ;
+    ex:grade_3 26 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 25 ;
+    ex:grade_5 29 ;
+    ex:grade_6 64 ;
+    ex:grade_7 67 ;
+    ex:grade_8 68 ;
+    ex:grade_9 0 ;
+    ex:grade_k 30 ;
+    ex:grade_pk_half_day_full_day 12 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M140 ;
+    ex:highStudents 0 ;
+    ex:hispanic 305 ;
+    ex:locationName "P.S. 140 Nathan Straus" ;
+    ex:male 197 ;
+    ex:middleStudents 199 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 0 ;
+    ex:name "P.S. 140 - M",
+        "P.S. 140 Nathan Straus" ;
+    ex:native_american 0 ;
+    ex:poverty "333" ;
+    ex:primaryBuilding ex:bldg-M140 ;
+    ex:studentsPerCapacityIn ex:bldg-M140 ;
+    ex:students_with_disabilities 145 ;
+    ex:white 9 .
+
+ex:sch-S025 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M142 ;
+    ex:asian 13 ;
+    ex:black 55 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M142 ;
+    ex:economic_need_index "91.2%" ;
+    ex:elementaryStudents 302 ;
+    ex:english_language_learners 26 ;
+    ex:enrolment 353 ;
+    ex:female 153 ;
+    ex:grade_1 55 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 49 ;
+    ex:grade_3 51 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 44 ;
+    ex:grade_5 55 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 48 ;
+    ex:grade_pk_half_day_full_day 51 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M142 ;
+    ex:highStudents 0 ;
+    ex:hispanic 273 ;
+    ex:locationName "P.S. 142 Amalia Castro" ;
+    ex:male 200 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 2 ;
+    ex:multi_racial 1 ;
+    ex:name "P.S. 142 - M",
+        "P.S. 142 Amalia Castro" ;
+    ex:native_american 4 ;
+    ex:poverty "Above 95%" ;
+    ex:primaryBuilding ex:bldg-M142 ;
+    ex:studentsPerCapacityIn ex:bldg-M142 ;
+    ex:students_with_disabilities 130 ;
+    ex:white 5 .
+
+ex:sch-S026 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M137 ;
+    ex:asian 468 ;
+    ex:black 27 ;
+    ex:category "K-8" ;
+    ex:displacedIfCloses ex:bldg-M137 ;
+    ex:economic_need_index "67.2%" ;
+    ex:elementaryStudents 368 ;
+    ex:english_language_learners 99 ;
+    ex:enrolment 678 ;
+    ex:female 337 ;
+    ex:grade_1 64 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 64 ;
+    ex:grade_3 50 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 65 ;
+    ex:grade_5 62 ;
+    ex:grade_6 101 ;
+    ex:grade_7 88 ;
+    ex:grade_8 85 ;
+    ex:grade_9 0 ;
+    ex:grade_k 63 ;
+    ex:grade_pk_half_day_full_day 36 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M137 ;
+    ex:highStudents 0 ;
+    ex:hispanic 89 ;
+    ex:locationName "P.S. 184m Shuang Wen" ;
+    ex:male 341 ;
+    ex:middleStudents 274 ;
+    ex:missing_race_ethnicity_data 1 ;
+    ex:multi_racial 39 ;
+    ex:name "P.S. 184 - M",
+        "P.S. 184m Shuang Wen" ;
+    ex:native_american 3 ;
+    ex:poverty "461" ;
+    ex:primaryBuilding ex:bldg-M137 ;
+    ex:studentsPerCapacityIn ex:bldg-M137 ;
+    ex:students_with_disabilities 109 ;
+    ex:white 51 .
+
+ex:sch-S027 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M188 ;
+    ex:asian 6 ;
+    ex:black 134 ;
+    ex:category "K-8" ;
+    ex:displacedIfCloses ex:bldg-M188 ;
+    ex:economic_need_index "Above 95%" ;
+    ex:elementaryStudents 236 ;
+    ex:english_language_learners 30 ;
+    ex:enrolment 407 ;
+    ex:female 181 ;
+    ex:grade_1 37 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 32 ;
+    ex:grade_3 49 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 39 ;
+    ex:grade_5 55 ;
+    ex:grade_6 48 ;
+    ex:grade_7 54 ;
+    ex:grade_8 53 ;
+    ex:grade_9 0 ;
+    ex:grade_k 24 ;
+    ex:grade_pk_half_day_full_day 16 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M188 ;
+    ex:highStudents 0 ;
+    ex:hispanic 249 ;
+    ex:locationName "P.S. 188 The Island School" ;
+    ex:male 226 ;
+    ex:middleStudents 155 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 1 ;
+    ex:name "P.S. 188 - M",
+        "P.S. 188 The Island School" ;
+    ex:native_american 2 ;
+    ex:poverty "Above 95%" ;
+    ex:primaryBuilding ex:bldg-M188 ;
+    ex:studentsPerCapacityIn ex:bldg-M188 ;
+    ex:students_with_disabilities 148 ;
+    ex:white 15 .
+
+ex:sch-S028 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M025 ;
+    ex:asian 32 ;
+    ex:black 59 ;
+    ex:category "Junior High-Intermediate-Middle" ;
+    ex:displacedIfCloses ex:bldg-M025 ;
+    ex:economic_need_index "84.9%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 25 ;
+    ex:enrolment 250 ;
+    ex:female 103 ;
+    ex:grade_1 0 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 63 ;
+    ex:grade_7 86 ;
+    ex:grade_8 101 ;
+    ex:grade_9 0 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M025 ;
+    ex:highStudents 0 ;
+    ex:hispanic 141 ;
+    ex:locationName "School for Global Leaders" ;
+    ex:male 147 ;
+    ex:middleStudents 250 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 6 ;
+    ex:name "I.S. 378 - M",
+        "School for Global Leaders" ;
+    ex:native_american 2 ;
+    ex:poverty "213" ;
+    ex:primaryBuilding ex:bldg-M025 ;
+    ex:studentsPerCapacityIn ex:bldg-M025 ;
+    ex:students_with_disabilities 97 ;
+    ex:white 10 .
+
+ex:sch-S029 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M061 ;
+    ex:asian 31 ;
+    ex:black 33 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M061 ;
+    ex:economic_need_index "53.4%" ;
+    ex:elementaryStudents 284 ;
+    ex:english_language_learners 11 ;
+    ex:enrolment 320 ;
+    ex:female 149 ;
+    ex:grade_1 47 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 55 ;
+    ex:grade_3 43 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 48 ;
+    ex:grade_5 37 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 54 ;
+    ex:grade_pk_half_day_full_day 36 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M061 ;
+    ex:highStudents 0 ;
+    ex:hispanic 127 ;
+    ex:locationName "The Children's Workshop School" ;
+    ex:male 171 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 16 ;
+    ex:name "P.S. 361 - M",
+        "The Children's Workshop School" ;
+    ex:native_american 1 ;
+    ex:poverty "157" ;
+    ex:primaryBuilding ex:bldg-M061 ;
+    ex:studentsPerCapacityIn ex:bldg-M061 ;
+    ex:students_with_disabilities 81 ;
+    ex:white 112 .
+
+ex:sch-S030 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M061 ;
+    ex:asian 32 ;
+    ex:black 15 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M061 ;
+    ex:economic_need_index "34.9%" ;
+    ex:elementaryStudents 297 ;
+    ex:english_language_learners 5 ;
+    ex:enrolment 333 ;
+    ex:female 174 ;
+    ex:grade_1 49 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 50 ;
+    ex:grade_3 50 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 53 ;
+    ex:grade_5 45 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 50 ;
+    ex:grade_pk_half_day_full_day 36 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M061 ;
+    ex:highStudents 0 ;
+    ex:hispanic 77 ;
+    ex:locationName "The East Village Community School" ;
+    ex:male 159 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 17 ;
+    ex:name "P.S. 315 - M",
+        "The East Village Community School" ;
+    ex:native_american 1 ;
+    ex:poverty "94" ;
+    ex:primaryBuilding ex:bldg-M061 ;
+    ex:studentsPerCapacityIn ex:bldg-M061 ;
+    ex:students_with_disabilities 54 ;
+    ex:white 191 .
+
+ex:sch-S031 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M063 ;
+    ex:asian 4 ;
+    ex:black 45 ;
+    ex:category "Elementary" ;
+    ex:displacedIfCloses ex:bldg-M063 ;
+    ex:economic_need_index "73.7%" ;
+    ex:elementaryStudents 207 ;
+    ex:english_language_learners 4 ;
+    ex:enrolment 230 ;
+    ex:female 104 ;
+    ex:grade_1 41 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 28 ;
+    ex:grade_3 40 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 25 ;
+    ex:grade_5 24 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 0 ;
+    ex:grade_k 49 ;
+    ex:grade_pk_half_day_full_day 23 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M063 ;
+    ex:highStudents 0 ;
+    ex:hispanic 150 ;
+    ex:locationName "The STAR Academy - P.S.63" ;
+    ex:male 126 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 9 ;
+    ex:name "P.S. 63 - M",
+        "The STAR Academy - P.S.63" ;
+    ex:native_american 0 ;
+    ex:poverty "177" ;
+    ex:primaryBuilding ex:bldg-M063 ;
+    ex:studentsPerCapacityIn ex:bldg-M063 ;
+    ex:students_with_disabilities 77 ;
+    ex:white 22 .
+
+ex:sch-S032 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M064 ;
+    ex:asian 78 ;
+    ex:black 47 ;
+    ex:category "Junior High-Intermediate-Middle" ;
+    ex:displacedIfCloses ex:bldg-M064 ;
+    ex:economic_need_index "66.6%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 7 ;
+    ex:enrolment 362 ;
+    ex:female 193 ;
+    ex:grade_1 0 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 120 ;
+    ex:grade_7 122 ;
+    ex:grade_8 120 ;
+    ex:grade_9 0 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M064 ;
+    ex:highStudents 0 ;
+    ex:hispanic 147 ;
+    ex:locationName "Tompkins Square Middle School" ;
+    ex:male 169 ;
+    ex:middleStudents 362 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 11 ;
+    ex:name "I.S. 839 - M",
+        "Tompkins Square Middle School" ;
+    ex:native_american 3 ;
+    ex:poverty "244" ;
+    ex:primaryBuilding ex:bldg-M064 ;
+    ex:studentsPerCapacityIn ex:bldg-M064 ;
+    ex:students_with_disabilities 100 ;
+    ex:white 76 .
+
+ex:sch-S033 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M446 ;
+    ex:asian 178 ;
+    ex:black 94 ;
+    ex:category "High school" ;
+    ex:displacedIfCloses ex:bldg-M446 ;
+    ex:economic_need_index "82.8%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 71 ;
+    ex:enrolment 483 ;
+    ex:female 230 ;
+    ex:grade_1 0 ;
+    ex:grade_10 139 ;
+    ex:grade_11 120 ;
+    ex:grade_12 93 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 0 ;
+    ex:grade_7 0 ;
+    ex:grade_8 0 ;
+    ex:grade_9 131 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M446 ;
+    ex:highStudents 483 ;
+    ex:hispanic 184 ;
+    ex:locationName "University Neighborhood High School" ;
+    ex:male 253 ;
+    ex:middleStudents 0 ;
+    ex:missing_race_ethnicity_data 1 ;
+    ex:multi_racial 2 ;
+    ex:name "UNIVERSITY NEIGHBORHOOD HS - M",
+        "University Neighborhood High School" ;
+    ex:native_american 2 ;
+    ex:poverty "421" ;
+    ex:primaryBuilding ex:bldg-M446 ;
+    ex:studentsPerCapacityIn ex:bldg-M446 ;
+    ex:students_with_disabilities 82 ;
+    ex:white 22 .
+
+ex:sch-S034 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M056 ;
+    ex:asian 18 ;
+    ex:black 41 ;
+    ex:category "Junior High-Intermediate-Middle" ;
+    ex:displacedIfCloses ex:bldg-M056 ;
+    ex:economic_need_index "81.6%" ;
+    ex:elementaryStudents 0 ;
+    ex:english_language_learners 7 ;
+    ex:enrolment 209 ;
+    ex:female 90 ;
+    ex:grade_1 0 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 0 ;
+    ex:grade_3 0 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 0 ;
+    ex:grade_5 0 ;
+    ex:grade_6 69 ;
+    ex:grade_7 77 ;
+    ex:grade_8 63 ;
+    ex:grade_9 0 ;
+    ex:grade_k 0 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M056 ;
+    ex:highStudents 0 ;
+    ex:hispanic 131 ;
+    ex:locationName "University Neighborhood Middle School" ;
+    ex:male 119 ;
+    ex:middleStudents 209 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 2 ;
+    ex:name "I.S. 332 - M",
+        "University Neighborhood Middle School" ;
+    ex:native_american 0 ;
+    ex:poverty "176" ;
+    ex:primaryBuilding ex:bldg-M056 ;
+    ex:studentsPerCapacityIn ex:bldg-M056 ;
+    ex:students_with_disabilities 94 ;
+    ex:white 17 .
+
+ex:bldg-M751 a ex:Building ;
+    ex:code "M751" ;
+    ex:enrolment 157 ;
+    ex:targetCapacity 197 .
+
+ex:bldg-MAUD a ex:Building ;
+    ex:code "MAUD" .
+
+ex:sch-S007 a ex:School ;
+    ex:affectedIfCloses ex:bldg-M060,
+        ex:bldg-M188 ;
+    ex:asian 14 ;
+    ex:black 310 ;
+    ex:category "K-8" ;
+    ex:economic_need_index "79.3%" ;
+    ex:elementaryStudents 422 ;
+    ex:english_language_learners 9 ;
+    ex:enrolment 647 ;
+    ex:female 643 ;
+    ex:grade_1 52 ;
+    ex:grade_10 0 ;
+    ex:grade_11 0 ;
+    ex:grade_12 0 ;
+    ex:grade_2 74 ;
+    ex:grade_3 86 ;
+    ex:grade_3k 0 ;
+    ex:grade_4 78 ;
+    ex:grade_5 84 ;
+    ex:grade_6 90 ;
+    ex:grade_7 68 ;
+    ex:grade_8 67 ;
+    ex:grade_9 0 ;
+    ex:grade_k 48 ;
+    ex:grade_pk_half_day_full_day 0 ;
+    ex:hasDemographics true ;
+    ex:hasStudentsIn ex:bldg-M060,
+        ex:bldg-M188 ;
+    ex:highStudents 0 ;
+    ex:hispanic 301 ;
+    ex:locationName "Girls Preparatory Charter School of New York" ;
+    ex:male 4 ;
+    ex:middleStudents 225 ;
+    ex:missing_race_ethnicity_data 0 ;
+    ex:multi_racial 7 ;
+    ex:name "GIRLS PREP CHARTER SCHOOL - M",
+        "Girls Preparatory Charter School of New York" ;
+    ex:native_american 8 ;
+    ex:poverty "492" ;
+    ex:primaryBuilding ex:bldg-M188 ;
+    ex:studentsPerCapacityIn ex:bldg-M060,
+        ex:bldg-M188 ;
+    ex:students_with_disabilities 121 ;
+    ex:white 7 .
+
+ex:bldg-M015 a ex:Building ;
+    ex:code "M015" ;
+    ex:enrolment 227 ;
+    ex:targetCapacity 383 .
+
+ex:bldg-M019 a ex:Building ;
+    ex:code "M019" ;
+    ex:enrolment 249 ;
+    ex:targetCapacity 673 .
+
+ex:bldg-M022 a ex:Building ;
+    ex:code "M022" ;
+    ex:enrolment 1754 ;
+    ex:targetCapacity 1603 .
+
+ex:bldg-M034 a ex:Building ;
+    ex:code "M034" ;
+    ex:enrolment 305 ;
+    ex:targetCapacity 409 .
+
+ex:bldg-M097 a ex:Building ;
+    ex:code "M097" ;
+    ex:enrolment 615 ;
+    ex:targetCapacity 762 .
+
+ex:bldg-M110 a ex:Building ;
+    ex:code "M110" ;
+    ex:enrolment 372 ;
+    ex:targetCapacity 381 .
+
+ex:bldg-M134 a ex:Building ;
+    ex:code "M134" ;
+    ex:enrolment 281 ;
+    ex:targetCapacity 651 .
+
+ex:bldg-M137 a ex:Building ;
+    ex:code "M137" ;
+    ex:enrolment 678 ;
+    ex:targetCapacity 827 .
+
+ex:bldg-M140 a ex:Building ;
+    ex:code "M140" ;
+    ex:enrolment 385 ;
+    ex:targetCapacity 477 .
+
+ex:bldg-M446 a ex:Building ;
+    ex:code "M446" ;
+    ex:enrolment 483 ;
+    ex:targetCapacity 654 .
+
+ex:bldg-M060 a ex:Building ;
+    ex:code "M060" ;
+    ex:enrolment 989 ;
+    ex:targetCapacity 1189 .
+
+ex:bldg-M020 a ex:Building ;
+    ex:code "M020" ;
+    ex:enrolment 481 ;
+    ex:targetCapacity 720 .
+
+ex:bldg-M188 a ex:Building ;
+    ex:code "M188" ;
+    ex:enrolment 838 ;
+    ex:targetCapacity 1050 .
+
+ex:bldg-M061 a ex:Building ;
+    ex:code "M061" ;
+    ex:enrolment 719 ;
+    ex:targetCapacity 537 .
+
+ex:bldg-M063 a ex:Building ;
+    ex:code "M063" ;
+    ex:enrolment 536 ;
+    ex:targetCapacity 569 .
+
+ex:bldg-M142 a ex:Building ;
+    ex:code "M142" ;
+    ex:enrolment 594 ;
+    ex:targetCapacity 723 .
+
+ex:bldg-M510 a ex:Building ;
+    ex:code "M510" ;
+    ex:enrolment 589 ;
+    ex:targetCapacity 890 .
+
+ex:bldg-M025 a ex:Building ;
+    ex:code "M025" ;
+    ex:enrolment 920 ;
+    ex:targetCapacity 1487 .
+
+ex:bldg-M056 a ex:Building ;
+    ex:code "M056" ;
+    ex:enrolment 604 ;
+    ex:targetCapacity 1295 .
+
+ex:bldg-M064 a ex:Building ;
+    ex:code "M064" ;
+    ex:enrolment 935 ;
+    ex:targetCapacity 1000 .
+
+ex:Building a owl:Class ;
+    rdfs:comment "A school building. Its IRI is ex:bldg-<building code>, e.g. ex:bldg-X410; ex:code holds the code." .
+
+src:DemographicRecord a owl:Class ;
+    rdfs:comment "One row of the demographic snapshot (fields: school_name, total_enrollment, grade_3k, grade_pk_half_day_full_day, grade_k, grade_1 ... grade_12, female, male, asian, black, hispanic, multi_racial, native_american, white, missing_race_ethnicity_data, students_with_disabilities, english_language_learners, poverty, economic_need_index)." .
+
+src:LocationRecord a owl:Class ;
+    rdfs:comment "One row of the school locations list (fields: location_name, primary_address_line_1, primary_building_code, geographical_district_code, location_category_description, grades_final_text, managed_by_name)." .
+
+src:Unmatched a owl:Class ;
+    rdfs:comment "Derived. A demographic or capacity record the matching rules could not link to any school in the locations list (for example a clinic, school safety, or a school they missed)." .
+
+ex:School a owl:Class ;
+    rdfs:comment "A school in the locations list. Its IRI is ex:sch-S<number>; use ex:name to find it by any name." .
+
+src:CapacityRecord a owl:Class ;
+    rdfs:comment "One row of the capacity report: one organisation's enrolment in one building (fields: bldg_id, bldg_name, organization_name, org_enroll, org_target_cap, org_target_util, bldg_enroll, target_bldg_cap, target_bldg_util)." .
+

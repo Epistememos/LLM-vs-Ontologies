@@ -1,0 +1,938 @@
+[
+ {
+  "location_name": "Academy For Personal Leadership And Excellence",
+  "primary_address_line_1": "120 EAST 184 STREET",
+  "primary_building_code": "X115",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Amber Charter School II",
+  "primary_address_line_1": "3120 Corlear Avenue",
+  "primary_building_code": "XAFJ",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Ampark Neighborhood",
+  "primary_address_line_1": "3961 HILLMAN AVENUE",
+  "primary_building_code": "X095",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Atmosphere Charter School",
+  "primary_address_line_1": "22 MARBLE HILL AVENUE",
+  "primary_building_code": "XAZI",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Bedford Park Elementary School",
+  "primary_address_line_1": "3177 WEBSTER AVENUE",
+  "primary_building_code": "X177",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Belmont Preparatory High School",
+  "primary_address_line_1": "500 EAST FORDHAM ROAD",
+  "primary_building_code": "X435",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Bronx Academy for Software Engineering (BASE)",
+  "primary_address_line_1": "2474 CROTONA AVENUE",
+  "primary_building_code": "X660",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Bronx Collaborative High School",
+  "primary_address_line_1": "100 WEST MOSHOLU PARKWAY SOUTH",
+  "primary_building_code": "X440",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Bronx Community Charter School",
+  "primary_address_line_1": "3170 WEBSTER AVENUE",
+  "primary_building_code": "XAUT",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Bronx Dance Academy School",
+  "primary_address_line_1": "3617 BAINBRIDGE AVENUE",
+  "primary_building_code": "X852",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Bronx Engineering and Technology Academy",
+  "primary_address_line_1": "99 TERRACE VIEW AVENUE",
+  "primary_building_code": "X475",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Bronx High School for Law and Community Service",
+  "primary_address_line_1": "500 EAST FORDHAM ROAD",
+  "primary_building_code": "X435",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Bronx School of Law and Finance",
+  "primary_address_line_1": "99 TERRACE VIEW AVENUE",
+  "primary_building_code": "X475",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Bronx Theatre High School",
+  "primary_address_line_1": "99 TERRACE VIEW AVENUE",
+  "primary_building_code": "X475",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Celia Cruz Bronx High School of Music, The",
+  "primary_address_line_1": "2780 RESERVOIR AVENUE",
+  "primary_building_code": "X430",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Charter High School for Law and Social Justice",
+  "primary_address_line_1": "1960 UNIVERSITY AVENUE",
+  "primary_building_code": "XABN",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Creston Academy",
+  "primary_address_line_1": "125 EAST 181 STREET",
+  "primary_building_code": "X079",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Crotona International High School",
+  "primary_address_line_1": "2474 CROTONA AVENUE",
+  "primary_building_code": "X660",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "DeWitt Clinton High School",
+  "primary_address_line_1": "100 WEST MOSHOLU PARKWAY SOUTH",
+  "primary_building_code": "X440",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Discovery High School",
+  "primary_address_line_1": "2780 RESERVOIR AVENUE",
+  "primary_building_code": "X430",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "District 10 Superintendent Office",
+  "primary_address_line_1": "ONE FORDHAM PLAZA",
+  "primary_building_code": "X815",
+  "geographical_district_code": "10",
+  "location_category_description": "Community School District",
+  "grades_final_text": "",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "East Fordham Academy for the Arts",
+  "primary_address_line_1": "120 EAST 184 STREET",
+  "primary_building_code": "X115",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Elementary School for Math, Science, and Technolog",
+  "primary_address_line_1": "125 EAST 181 STREET",
+  "primary_building_code": "X079",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "English Language Learners and International Suppor",
+  "primary_address_line_1": "99 TERRACE VIEW AVENUE",
+  "primary_building_code": "X475",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Fordham High School for the Arts",
+  "primary_address_line_1": "500 EAST FORDHAM ROAD",
+  "primary_building_code": "X435",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Fordham Leadership Academy",
+  "primary_address_line_1": "500 EAST FORDHAM ROAD",
+  "primary_building_code": "X435",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "High School for Energy and Technology",
+  "primary_address_line_1": "2474 CROTONA AVENUE",
+  "primary_building_code": "X660",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "High School for Teaching and the Professions",
+  "primary_address_line_1": "2780 RESERVOIR AVENUE",
+  "primary_building_code": "X430",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "High School of American Studies at Lehman College",
+  "primary_address_line_1": "2925 GOULDEN AVENUE",
+  "primary_building_code": "X905",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "High School of American Studies at Lehman College",
+  "primary_address_line_1": "2925 GOULDEN AVENUE",
+  "primary_building_code": "X905",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "I.S. 206 Ann Mersereau",
+  "primary_address_line_1": "2280 AQUEDUCT AVENUE",
+  "primary_building_code": "X206",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "I.S. 254",
+  "primary_address_line_1": "2452 WASHINGTON AVENUE",
+  "primary_building_code": "X254",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "In-Tech Academy (M.S. / High School 368)",
+  "primary_address_line_1": "2975 TIBBETT AVENUE",
+  "primary_building_code": "X368",
+  "geographical_district_code": "10",
+  "location_category_description": "Secondary School",
+  "grades_final_text": "06,07,08,09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "International Leadership Charter High School",
+  "primary_address_line_1": "3030 Riverdale Avenue",
+  "primary_building_code": "XBAA",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "International School for Liberal Arts",
+  "primary_address_line_1": "2780 RESERVOIR AVENUE",
+  "primary_building_code": "X430",
+  "geographical_district_code": "10",
+  "location_category_description": "Secondary School",
+  "grades_final_text": "06,07,08,09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "J.H.S. 080 The Mosholu Parkway",
+  "primary_address_line_1": "149 EAST MOSHOLU PKWY N",
+  "primary_building_code": "X080",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "J.H.S. 080 The Mosholu Parkway",
+  "primary_address_line_1": "149 EAST MOSHOLU PKWY N",
+  "primary_building_code": "X080",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "J.H.S. 118 William W. Niles",
+  "primary_address_line_1": "577 EAST 179 STREET",
+  "primary_building_code": "X118",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Jonas Bronck Academy",
+  "primary_address_line_1": "400 EAST FORDHAM ROAD",
+  "primary_building_code": "X283",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Kingsbridge International High School",
+  "primary_address_line_1": "2780 RESERVOIR AVENUE",
+  "primary_building_code": "X430",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "KIPP Freedom Charter School",
+  "primary_address_line_1": "2246 JEROME AVENUE",
+  "primary_building_code": "X859",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Knowledge and Power Preparatory Academy Internatio",
+  "primary_address_line_1": "500 EAST FORDHAM ROAD",
+  "primary_building_code": "X435",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Luisa Pineiro Fuentes School of Science and Discov",
+  "primary_address_line_1": "124 EAMES PLACE",
+  "primary_building_code": "X886",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "M.S. 390",
+  "primary_address_line_1": "1930 ANDREWS AVENUE",
+  "primary_building_code": "X026",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Marble Hill High School for International Studies",
+  "primary_address_line_1": "99 TERRACE VIEW AVENUE",
+  "primary_building_code": "X475",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Milton Fein School",
+  "primary_address_line_1": "3201 KINGSBRIDGE AVENUE",
+  "primary_building_code": "X007",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "New Visions Charter High School for Advanced Math",
+  "primary_address_line_1": "99 TERRACE VIEW AVENUE",
+  "primary_building_code": "X475",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "New Visions Charter High School for the Humanities",
+  "primary_address_line_1": "99 TERRACE VIEW AVENUE",
+  "primary_building_code": "X475",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "P.S. 008 Isaac Varian",
+  "primary_address_line_1": "3010 BRIGGS AVENUE",
+  "primary_building_code": "X008",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 023 The New Children's School",
+  "primary_address_line_1": "2151 WASHINGTON AVENUE",
+  "primary_building_code": "X023",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 024 Spuyten Duyvil",
+  "primary_address_line_1": "660 WEST 236 STREET",
+  "primary_building_code": "X024",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 032 Belmont",
+  "primary_address_line_1": "690 EAST 183 STREET",
+  "primary_building_code": "X032",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 033 Timothy Dwight",
+  "primary_address_line_1": "2424 JEROME AVENUE",
+  "primary_building_code": "X033",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 046 Edgar Allan Poe",
+  "primary_address_line_1": "279 EAST 196 STREET",
+  "primary_building_code": "X046",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 051 Bronx New School",
+  "primary_address_line_1": "695 EAST 182ND STREET",
+  "primary_building_code": "X781",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 056 Norwood Heights",
+  "primary_address_line_1": "341 EAST 207 STREET",
+  "primary_building_code": "X056",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 059 The Community School of Technology",
+  "primary_address_line_1": "2185 BATHGATE AVENUE",
+  "primary_building_code": "X059",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 081 Robert J. Christen",
+  "primary_address_line_1": "5550 RIVERDALE AVENUE",
+  "primary_building_code": "X081",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 085 Great Expectations",
+  "primary_address_line_1": "2400 MARION AVENUE",
+  "primary_building_code": "X085",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 086 Kingsbridge Heights",
+  "primary_address_line_1": "2756 RESERVOIR AVENUE",
+  "primary_building_code": "X086",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 091 Bronx",
+  "primary_address_line_1": "2200 AQUEDUCT AVENUE",
+  "primary_building_code": "X091",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 091 Bronx",
+  "primary_address_line_1": "2200 AQUEDUCT AVENUE",
+  "primary_building_code": "X091",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 094 Kings College School",
+  "primary_address_line_1": "3530 KINGS COLLEGE PLACE",
+  "primary_building_code": "X094",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 095 Sheila Mencher",
+  "primary_address_line_1": "3961 HILLMAN AVENUE",
+  "primary_building_code": "X095",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 159 Luis Munoz Marin Biling",
+  "primary_address_line_1": "2315 WASHINGTON AVENUE",
+  "primary_building_code": "X159",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 168",
+  "primary_address_line_1": "3050 WEBSTER AVENUE",
+  "primary_building_code": "X020",
+  "geographical_district_code": "10",
+  "location_category_description": "K-12 all grades",
+  "grades_final_text": "PK,01,02,03,04,05,06,07,08,09,10,11,12,SE",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 205 Fiorello LaGuardia",
+  "primary_address_line_1": "2475 SOUTHERN BOULEVARD",
+  "primary_building_code": "X205",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 207",
+  "primary_address_line_1": "3030 GODWIN TERRACE",
+  "primary_building_code": "X819",
+  "geographical_district_code": "10",
+  "location_category_description": "Early Childhood",
+  "grades_final_text": "PK,0K,01,02",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 209",
+  "primary_address_line_1": "313 EAST 183RD STREET",
+  "primary_building_code": "X209",
+  "geographical_district_code": "10",
+  "location_category_description": "Early Childhood",
+  "grades_final_text": "PK,0K,01,02",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 226",
+  "primary_address_line_1": "1950 SEDGWICK AVENUE",
+  "primary_building_code": "X826",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 246 Poe Center",
+  "primary_address_line_1": "2641 GRAND CONCOURSE",
+  "primary_building_code": "X843",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05,06",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 279 Captain Manuel Rivera, Jr.",
+  "primary_address_line_1": "2100 WALTON AVENUE",
+  "primary_building_code": "X279",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 291",
+  "primary_address_line_1": "2195 ANDREWS AVENUE",
+  "primary_building_code": "X015",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 3 Raul Julia Micro Society",
+  "primary_address_line_1": "2100 LAFONTAINE AVENUE",
+  "primary_building_code": "X003",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 306",
+  "primary_address_line_1": "40 WEST TREMONT AVENUE",
+  "primary_building_code": "X306",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 310 Marble Hill",
+  "primary_address_line_1": "260 W KINGSBRIDGE RD",
+  "primary_building_code": "X122",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 315 Lab School",
+  "primary_address_line_1": "2865 CLAFLIN AVENUE",
+  "primary_building_code": "X779",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 340",
+  "primary_address_line_1": "25 WEST 195 STREET",
+  "primary_building_code": "X340",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 360",
+  "primary_address_line_1": "2880 KINGSBRIDGE TERRACE",
+  "primary_building_code": "X360",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 396",
+  "primary_address_line_1": "1930 ANDREWS AVENUE",
+  "primary_building_code": "X026",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 9 Ryer Avenue Elementary School",
+  "primary_address_line_1": "230 EAST 183 STREET",
+  "primary_building_code": "X009",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. X015 Institute for Environmental Learning",
+  "primary_address_line_1": "2195 ANDREWS AVENUE",
+  "primary_building_code": "X015",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. X037 - Multiple Intelligence School",
+  "primary_address_line_1": "360 WEST 230 STREET",
+  "primary_building_code": "X037",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. X188",
+  "primary_address_line_1": "770 GROTE STREET",
+  "primary_building_code": "X034",
+  "geographical_district_code": "10",
+  "location_category_description": "K-12 all grades",
+  "grades_final_text": "PK,01,02,03,04,05,06,07,08,09,10,11,12,SE",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. X188",
+  "primary_address_line_1": "770 GROTE STREET",
+  "primary_building_code": "X034",
+  "geographical_district_code": "10",
+  "location_category_description": "K-12 all grades",
+  "grades_final_text": "PK,01,02,03,04,05,06,07,08,09,10,11,12,SE",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S./I.S. 54",
+  "primary_address_line_1": "2703 WEBSTER AVENUE",
+  "primary_building_code": "X054",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S./M.S. 280 Mosholu Parkway",
+  "primary_address_line_1": "3202 STEUBEN AVENUE",
+  "primary_building_code": "X080",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S./M.S. 280 Mosholu Parkway",
+  "primary_address_line_1": "3202 STEUBEN AVENUE",
+  "primary_building_code": "X080",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P469X - The Bronx School for Continuous Learners",
+  "primary_address_line_1": "3177 WEBSTER AVENUE",
+  "primary_building_code": "X177",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Providing Urban Learners Success In Education High",
+  "primary_address_line_1": "560 EAST 179 STREET",
+  "primary_building_code": "X211",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "PS/MS 20 P.O.George J. Werdann, III",
+  "primary_address_line_1": "3050 WEBSTER AVENUE",
+  "primary_building_code": "X020",
+  "geographical_district_code": "10",
+  "location_category_description": "K-8",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Region 1",
+  "primary_address_line_1": "ONE FORDHAM PLAZA",
+  "primary_building_code": "X815",
+  "geographical_district_code": "10",
+  "location_category_description": "Region-Division",
+  "grades_final_text": "",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Regional Operations Center B",
+  "primary_address_line_1": "ONE FORDHAM PLAZA",
+  "primary_building_code": "X815",
+  "geographical_district_code": "10",
+  "location_category_description": "Regional Operational Center (ROC)",
+  "grades_final_text": "",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Riverdale / Kingsbridge Academy (Middle School / H",
+  "primary_address_line_1": "660 WEST 237 STREET",
+  "primary_building_code": "X141",
+  "geographical_district_code": "10",
+  "location_category_description": "Secondary School",
+  "grades_final_text": "06,07,08,09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "School for Environmental Citizenship",
+  "primary_address_line_1": "125 EAST 181 STREET",
+  "primary_building_code": "X079",
+  "geographical_district_code": "10",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The Angelo Patri Middle School",
+  "primary_address_line_1": "2225 WEBSTER AVENUE",
+  "primary_building_code": "X137",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The Bronx High School of Science",
+  "primary_address_line_1": "75 WEST 205 STREET",
+  "primary_building_code": "X445",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The Bronx School of Young Leaders",
+  "primary_address_line_1": "40 WEST TREMONT AVENUE",
+  "primary_building_code": "X306",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The Marie Curie School for Medicine, Nursing, and",
+  "primary_address_line_1": "120 WEST 231 STREET",
+  "primary_building_code": "X143",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The New School for Leadership and Journalism",
+  "primary_address_line_1": "120 WEST 231 STREET",
+  "primary_building_code": "X143",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Theatre Arts Production Company School",
+  "primary_address_line_1": "2225 WEBSTER AVENUE",
+  "primary_building_code": "X137",
+  "geographical_district_code": "10",
+  "location_category_description": "Secondary School",
+  "grades_final_text": "06,07,08,09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Thomas C. Giordano Middle School 45",
+  "primary_address_line_1": "2502 LORILLARD PLACE",
+  "primary_building_code": "X045",
+  "geographical_district_code": "10",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "West Bronx Academy for the Future",
+  "primary_address_line_1": "500 EAST FORDHAM ROAD",
+  "primary_building_code": "X435",
+  "geographical_district_code": "10",
+  "location_category_description": "Secondary School",
+  "grades_final_text": "06,07,08,09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "World View High School",
+  "primary_address_line_1": "100 WEST MOSHOLU PARKWAY SOUTH",
+  "primary_building_code": "X440",
+  "geographical_district_code": "10",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ }
+]

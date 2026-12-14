@@ -1,0 +1,308 @@
+[
+ {
+  "location_name": "Bard High School Early College",
+  "primary_address_line_1": "525 EAST HOUSTON STREET",
+  "primary_building_code": "M097",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Cascades High School",
+  "primary_address_line_1": "198 FORSYTH STREET",
+  "primary_building_code": "M510",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "District 1 Superintendent Office",
+  "primary_address_line_1": "166 ESSEX STREET",
+  "primary_building_code": "M020",
+  "geographical_district_code": "1",
+  "location_category_description": "Community School District",
+  "grades_final_text": "",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Earth School",
+  "primary_address_line_1": "600 EAST  6 STREET",
+  "primary_building_code": "M064",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "East Side Community School",
+  "primary_address_line_1": "420 EAST 12 STREET",
+  "primary_building_code": "M060",
+  "geographical_district_code": "1",
+  "location_category_description": "Secondary School",
+  "grades_final_text": "06,07,08,09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Forsyth Satellite Academy",
+  "primary_address_line_1": "198 FORSYTH STREET",
+  "primary_building_code": "M510",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Girls Preparatory Charter School of New York",
+  "primary_address_line_1": "442 EAST HOUSTON STREET",
+  "primary_building_code": "M188",
+  "geographical_district_code": "1",
+  "location_category_description": "K-8",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Great Oaks Charter School",
+  "primary_address_line_1": "38 DELANCEY STREET",
+  "primary_building_code": "MAUD",
+  "geographical_district_code": "1",
+  "location_category_description": "Secondary School",
+  "grades_final_text": "06,07,08,09,10,11,12",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Lower East Side Preparatory High School",
+  "primary_address_line_1": "145 STANTON STREET",
+  "primary_building_code": "M025",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Manhattan Charter School",
+  "primary_address_line_1": "100 ATTORNEY STREET",
+  "primary_building_code": "M142",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Manhattan Charter School II",
+  "primary_address_line_1": "220 HENRY STREET",
+  "primary_building_code": "M056",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "0K,01,02,03,04,05",
+  "managed_by_name": "Charter"
+ },
+ {
+  "location_name": "Manhattan School for Career Development",
+  "primary_address_line_1": "113 EAST  4TH STREET",
+  "primary_building_code": "M751",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "10,11,12,SE",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Marta Valle High School",
+  "primary_address_line_1": "145 STANTON STREET",
+  "primary_building_code": "M025",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Neighborhood School",
+  "primary_address_line_1": "121 EAST  3 STREET",
+  "primary_building_code": "M063",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "New Explorations into Science, Technology and Math",
+  "primary_address_line_1": "111 COLUMBIA STREET",
+  "primary_building_code": "M022",
+  "geographical_district_code": "1",
+  "location_category_description": "K-12 all grades",
+  "grades_final_text": "0K,01,02,03,04,05,06,07,08,09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Orchard Collegiate Academy",
+  "primary_address_line_1": "220 HENRY STREET",
+  "primary_building_code": "M056",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 015 Roberto Clemente",
+  "primary_address_line_1": "333 EAST  4 STREET",
+  "primary_building_code": "M015",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 019 Asher Levy",
+  "primary_address_line_1": "185 1 AVENUE",
+  "primary_building_code": "M019",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 020 Anna Silver",
+  "primary_address_line_1": "166 ESSEX STREET",
+  "primary_building_code": "M020",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 034 Franklin D. Roosevelt",
+  "primary_address_line_1": "730 EAST  12 STREET",
+  "primary_building_code": "M034",
+  "geographical_district_code": "1",
+  "location_category_description": "K-8",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 064 Robert Simon",
+  "primary_address_line_1": "600 EAST  6 STREET",
+  "primary_building_code": "M064",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 110 Florence Nightingale",
+  "primary_address_line_1": "285 DELANCY STREET",
+  "primary_building_code": "M110",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 134 Henrietta Szold",
+  "primary_address_line_1": "293 EAST BROADWAY",
+  "primary_building_code": "M134",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 140 Nathan Straus",
+  "primary_address_line_1": "123 RIDGE STREET",
+  "primary_building_code": "M140",
+  "geographical_district_code": "1",
+  "location_category_description": "K-8",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 142 Amalia Castro",
+  "primary_address_line_1": "100 ATTORNEY STREET",
+  "primary_building_code": "M142",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 184m Shuang Wen",
+  "primary_address_line_1": "327 CHERRY STREET",
+  "primary_building_code": "M137",
+  "geographical_district_code": "1",
+  "location_category_description": "K-8",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "P.S. 188 The Island School",
+  "primary_address_line_1": "442 EAST HOUSTON STREET",
+  "primary_building_code": "M188",
+  "geographical_district_code": "1",
+  "location_category_description": "K-8",
+  "grades_final_text": "PK,0K,01,02,03,04,05,06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "School for Global Leaders",
+  "primary_address_line_1": "145 STANTON STREET",
+  "primary_building_code": "M025",
+  "geographical_district_code": "1",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The Children's Workshop School",
+  "primary_address_line_1": "610 EAST  12 STREET",
+  "primary_building_code": "M061",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The East Village Community School",
+  "primary_address_line_1": "610 EAST  12 STREET",
+  "primary_building_code": "M061",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "The STAR Academy - P.S.63",
+  "primary_address_line_1": "121 EAST  3 STREET",
+  "primary_building_code": "M063",
+  "geographical_district_code": "1",
+  "location_category_description": "Elementary",
+  "grades_final_text": "PK,0K,01,02,03,04,05",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "Tompkins Square Middle School",
+  "primary_address_line_1": "600 EAST  6 STREET",
+  "primary_building_code": "M064",
+  "geographical_district_code": "1",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "University Neighborhood High School",
+  "primary_address_line_1": "200 MONROE STREET",
+  "primary_building_code": "M446",
+  "geographical_district_code": "1",
+  "location_category_description": "High school",
+  "grades_final_text": "09,10,11,12",
+  "managed_by_name": "DOE"
+ },
+ {
+  "location_name": "University Neighborhood Middle School",
+  "primary_address_line_1": "220 HENRY STREET",
+  "primary_building_code": "M056",
+  "geographical_district_code": "1",
+  "location_category_description": "Junior High-Intermediate-Middle",
+  "grades_final_text": "06,07,08",
+  "managed_by_name": "DOE"
+ }
+]

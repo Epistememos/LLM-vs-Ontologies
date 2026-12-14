@@ -1,0 +1,1512 @@
+[
+ {
+  "qid": "e4-D1-00",
+  "slice": "D1",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building M142 closes, how many students in kindergarten to grade 5 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-01",
+  "slice": "D1",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M056 closes, how many students in grades 9 to 12 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-02",
+  "slice": "D1",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M064 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-03",
+  "slice": "D1",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building M510 closes, how many students in grades 9 to 12 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-04",
+  "slice": "D1",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M063 closes, how many students in kindergarten to grade 5 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-05",
+  "slice": "D1",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M064 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-06",
+  "slice": "D1",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building M510 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-07",
+  "slice": "D1",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building M142 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-08",
+  "slice": "D1",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M063 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-09",
+  "slice": "D1",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M060 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D1-10",
+  "slice": "D1",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building M056 closes, which of the schools that have no other building where they have students are classified as \"Elementary\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-11",
+  "slice": "D1",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building M064 closes, which of the schools that have no other building where they have students are classified as \"Elementary\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-12",
+  "slice": "D1",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building M060 closes, which of the schools that have no other building where they have students are classified as \"Secondary School\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-13",
+  "slice": "D1",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building M142 closes, which of the schools that have no other building where they have students are classified as \"Elementary\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-14",
+  "slice": "D1",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building M510 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-15",
+  "slice": "D1",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"Forsyth Satellite Academy\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D1-16",
+  "slice": "D1",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"Orchard Collegiate Academy\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D1-17",
+  "slice": "D1",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "dev",
+  "text": "If the primary building of \"P.S. 142 Amalia Castro\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D1-18",
+  "slice": "D1",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"Manhattan Charter School II\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D1-19",
+  "slice": "D1",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "dev",
+  "text": "If the primary building of \"East Side Community School\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D1-20",
+  "slice": "D1",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Neighborhood School\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D1-21",
+  "slice": "D1",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"P.S. 064 Robert Simon\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D1-22",
+  "slice": "D1",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "Which other schools have students in a building where \"Manhattan Charter School\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D1-23",
+  "slice": "D1",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "Which other schools have students in a building where \"Manhattan Charter School II\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D1-24",
+  "slice": "D1",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"The STAR Academy - P.S.63\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D1-25",
+  "slice": "D1",
+  "kind": "bldg_students",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many students are enrolled in building M063?"
+ },
+ {
+  "qid": "e4-D1-26",
+  "slice": "D1",
+  "kind": "bldg_students",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many students are enrolled in building M064?"
+ },
+ {
+  "qid": "e4-D1-27",
+  "slice": "D1",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many schools in the school locations list have building M056 as their primary building?"
+ },
+ {
+  "qid": "e4-D1-28",
+  "slice": "D1",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many schools in the school locations list have building M064 as their primary building?"
+ },
+ {
+  "qid": "e4-D1-29",
+  "slice": "D1",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many schools in the school locations list have building M142 as their primary building?"
+ },
+ {
+  "qid": "e4-D10-00",
+  "slice": "D10",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X095 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-01",
+  "slice": "D10",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X137 closes, how many students in grades 9 to 12 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-02",
+  "slice": "D10",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X177 closes, how many students in kindergarten to grade 5 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-03",
+  "slice": "D10",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X435 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-04",
+  "slice": "D10",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X045 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-05",
+  "slice": "D10",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X435 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-06",
+  "slice": "D10",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X045 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-07",
+  "slice": "D10",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X475 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-08",
+  "slice": "D10",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X095 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-09",
+  "slice": "D10",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X430 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-10",
+  "slice": "D10",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X660 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-11",
+  "slice": "D10",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X430 closes, which of the schools that have no other building where they have students are classified as \"Secondary School\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-12",
+  "slice": "D10",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X440 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-13",
+  "slice": "D10",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X475 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-14",
+  "slice": "D10",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X095 closes, which of the schools that have no other building where they have students are classified as \"K-8\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-15",
+  "slice": "D10",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"P469X - The Bronx School for Continuous Learners\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D10-16",
+  "slice": "D10",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"High School for Energy and Technology\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D10-17",
+  "slice": "D10",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "dev",
+  "text": "If the primary building of \"PS/MS 20 P.O.George J. Werdann, III\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D10-18",
+  "slice": "D10",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "dev",
+  "text": "If the primary building of \"Crotona International High School\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D10-19",
+  "slice": "D10",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"P.S. 168\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D10-20",
+  "slice": "D10",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Creston Academy\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D10-21",
+  "slice": "D10",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Ampark Neighborhood\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D10-22",
+  "slice": "D10",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"High School for Teaching and the Professions\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D10-23",
+  "slice": "D10",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "Which other schools have students in a building where \"High School for Energy and Technology\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D10-24",
+  "slice": "D10",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "Which other schools have students in a building where \"Celia Cruz Bronx High School of Music, The\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D10-25",
+  "slice": "D10",
+  "kind": "bldg_students",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many students are enrolled in building X137?"
+ },
+ {
+  "qid": "e4-D10-26",
+  "slice": "D10",
+  "kind": "bldg_students",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many students are enrolled in building X660?"
+ },
+ {
+  "qid": "e4-D10-27",
+  "slice": "D10",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many schools in the school locations list have building X045 as their primary building?"
+ },
+ {
+  "qid": "e4-D10-28",
+  "slice": "D10",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many schools in the school locations list have building X475 as their primary building?"
+ },
+ {
+  "qid": "e4-D10-29",
+  "slice": "D10",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many schools in the school locations list have building X430 as their primary building?"
+ },
+ {
+  "qid": "e4-BX-00",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X229 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-01",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X435 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-02",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X120 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-03",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X240 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-04",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X193 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-05",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X470 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-06",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X193 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-07",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X116 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-08",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X973 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-09",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X045 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-10",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X082 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-11",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X052 closes, which of the schools that have no other building where they have students are classified as \"Junior High-Intermediate-Middle\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-12",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X049 closes, which of the schools that have no other building where they have students are classified as \"Elementary\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-13",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X154 closes, which of the schools that have no other building where they have students are classified as \"Elementary\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-14",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X131 closes, which of the schools that have no other building where they have students are classified as \"Elementary\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-15",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "dev",
+  "text": "If the primary building of \"Success Academy Charter School - Bronx 2\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-16",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"Kappa\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-17",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"P.S. X010\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-18",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"Fannie Lou Hamer Middle School\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-19",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "bool",
+  "split": "dev",
+  "text": "If the primary building of \"P469X - The Bronx School for Continuous Learners\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-20",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "Which other schools have students in a building where \"Bronx Health Sciences High School\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-21",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Mott Hall Bronx High School\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-22",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "Which other schools have students in a building where \"P.S./I.S. 218 Rafael Hernandez Dual Language Magne\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-23",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Fairmont Neighborhood School\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-24",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "clean",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Explorations Academy H.S.\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-25",
+  "slice": "BX",
+  "kind": "bldg_students",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many students are enrolled in building X839?"
+ },
+ {
+  "qid": "e4-BX-26",
+  "slice": "BX",
+  "kind": "bldg_students",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many students are enrolled in building X099?"
+ },
+ {
+  "qid": "e4-BX-27",
+  "slice": "BX",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many schools in the school locations list have building X660 as their primary building?"
+ },
+ {
+  "qid": "e4-BX-28",
+  "slice": "BX",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many schools in the school locations list have building X430 as their primary building?"
+ },
+ {
+  "qid": "e4-BX-29",
+  "slice": "BX",
+  "kind": "primary_count",
+  "scope": "control",
+  "stratum": "clean",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many schools in the school locations list have building X039 as their primary building?"
+ },
+ {
+  "qid": "e4-D10-x00",
+  "slice": "D10",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"P.S. 306\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-D10-x01",
+  "slice": "D10",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X015 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-x02",
+  "slice": "D10",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X015 closes, which of the schools that have no other building where they have students are classified as \"K-8\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-x03",
+  "slice": "D10",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X026 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-D10-x04",
+  "slice": "D10",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"P.S. 306\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-x00",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Pan American International High School at Monroe\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x01",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Hyde Leadership Charter School\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x02",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "Which other schools have students in a building where \"Bronx Studio School for Writers and Artists\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x03",
+  "slice": "BX",
+  "kind": "cohabitants",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "Which other schools have students in a building where \"P.S. 146 Edward Collins\" (as named in the demographic snapshot) has students? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x04",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X063 closes, how many students in kindergarten to grade 5 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x05",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X184 closes, how many students in grades 6 to 8 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x06",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X972 closes, how many students in kindergarten to grade 5 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x07",
+  "slice": "BX",
+  "kind": "displaced_band",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X044 closes, how many students in kindergarten to grade 5 attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x08",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X063 closes, which of the schools that have no other building where they have students are classified as \"Elementary\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x09",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X655 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x10",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X972 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x11",
+  "slice": "BX",
+  "kind": "displaced_category",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X790 closes, which of the schools that have no other building where they have students are classified as \"High school\" in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-x12",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X146 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x13",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X306 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x14",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X972 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x15",
+  "slice": "BX",
+  "kind": "displaced_ell",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X420 closes, how many English language learners attend the schools that have no other building where they have students?"
+ },
+ {
+  "qid": "e4-BX-x16",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"J. M. Rapport School Career Development\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-x17",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "bool",
+  "split": "dev",
+  "text": "If the primary building of \"South Bronx International Middle School\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-x18",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"KIPP Academy Charter School\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-BX-x19",
+  "slice": "BX",
+  "kind": "still_housed",
+  "scope": "cross",
+  "stratum": "exposed",
+  "answer_type": "bool",
+  "split": "test",
+  "text": "If the primary building of \"I.S. X318 Math, Science & Technology Through Arts\" (as named in the school locations list) closes, does that school still have students in another building?"
+ },
+ {
+  "qid": "e4-D1-h00",
+  "slice": "D1",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M060 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-D1-h01",
+  "slice": "D1",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building M056 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-D1-h02",
+  "slice": "D1",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building M142 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-D1-h03",
+  "slice": "D1",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building M510 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-D1-h04",
+  "slice": "D1",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building M064 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-D1-h05",
+  "slice": "D1",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building M056 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-D1-h06",
+  "slice": "D1",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building M510 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-h07",
+  "slice": "D1",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building M056 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-h08",
+  "slice": "D1",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building M060 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D1-h09",
+  "slice": "D1",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many of the schools with students in building M060 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-D1-h10",
+  "slice": "D1",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many of the schools with students in building M064 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-D1-h11",
+  "slice": "D1",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many of the schools with students in building M510 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-D10-h00",
+  "slice": "D10",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X475 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-D10-h01",
+  "slice": "D10",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X080 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-D10-h02",
+  "slice": "D10",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X660 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-D10-h03",
+  "slice": "D10",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X440 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-D10-h04",
+  "slice": "D10",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X660 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-D10-h05",
+  "slice": "D10",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X475 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-D10-h06",
+  "slice": "D10",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X440 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-h07",
+  "slice": "D10",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X660 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-h08",
+  "slice": "D10",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X475 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-D10-h09",
+  "slice": "D10",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many of the schools with students in building X440 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-D10-h10",
+  "slice": "D10",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many of the schools with students in building X045 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-D10-h11",
+  "slice": "D10",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many of the schools with students in building X020 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-BX-h00",
+  "slice": "BX",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X131 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-BX-h01",
+  "slice": "BX",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "If building X065 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-BX-h02",
+  "slice": "BX",
+  "kind": "charter_affected",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "If building X183 closes, how many of the schools with students in it are charter schools according to the school locations list?"
+ },
+ {
+  "qid": "e4-BX-h03",
+  "slice": "BX",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X110 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-BX-h04",
+  "slice": "BX",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X143 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-BX-h05",
+  "slice": "BX",
+  "kind": "largest_displaced",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X148 closes, which of the schools that have no other building where they have students has the highest enrolment? Name the school."
+ },
+ {
+  "qid": "e4-BX-h06",
+  "slice": "BX",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X405 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-h07",
+  "slice": "BX",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "test",
+  "text": "If building X162 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-h08",
+  "slice": "BX",
+  "kind": "serves_grade12",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "set",
+  "split": "dev",
+  "text": "If building X020 closes, which of the schools with students in it serve grade 12 according to the grades in the school locations list? Name the schools."
+ },
+ {
+  "qid": "e4-BX-h09",
+  "slice": "BX",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "dev",
+  "text": "How many of the schools with students in building X075 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-BX-h10",
+  "slice": "BX",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many of the schools with students in building X107 have a different primary building in the school locations list?"
+ },
+ {
+  "qid": "e4-BX-h11",
+  "slice": "BX",
+  "kind": "primary_elsewhere",
+  "scope": "cross",
+  "stratum": "h3",
+  "answer_type": "number",
+  "split": "test",
+  "text": "How many of the schools with students in building X147 have a different primary building in the school locations list?"
+ }
+]

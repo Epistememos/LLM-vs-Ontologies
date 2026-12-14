@@ -1,0 +1,45 @@
+@prefix ex:   <http://example.org/br#> .
+@prefix src:  <http://example.org/src#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+ex: a owl:Ontology ;
+    rdfs:comment """NYC public schools ontology, Experiment 4. The three exports are loaded as raw records (src:), linked
+to schools by the shared matching rules (src:ofSchool), and the rules in rules4.py derive the canonical graph (ex:)
+before any query: the authority rules and the definitions below. Everything marked 'Derived' is materialized and can be
+queried like an asserted fact.""" .
+
+# ---- Raw export records (asserted; one node per row, fields as src:<field name> literals) -------------
+src:LocationRecord a owl:Class ; rdfs:comment "One row of the school locations list (fields: location_name, primary_address_line_1, primary_building_code, geographical_district_code, location_category_description, grades_final_text, managed_by_name)." .
+src:DemographicRecord a owl:Class ; rdfs:comment "One row of the demographic snapshot (fields: school_name, total_enrollment, grade_3k, grade_pk_half_day_full_day, grade_k, grade_1 ... grade_12, female, male, asian, black, hispanic, multi_racial, native_american, white, missing_race_ethnicity_data, students_with_disabilities, english_language_learners, poverty, economic_need_index)." .
+src:CapacityRecord a owl:Class ; rdfs:comment "One row of the capacity report: one organisation's enrolment in one building (fields: bldg_id, bldg_name, organization_name, org_enroll, org_target_cap, org_target_util, bldg_enroll, target_bldg_cap, target_bldg_util)." .
+src:ofSchool a owl:ObjectProperty ; rdfs:range ex:School ; rdfs:comment "Asserted by the shared matching rules: the school a record describes. Records the rules could not link have none." .
+src:Unmatched a owl:Class ; rdfs:comment "Derived. A demographic or capacity record the matching rules could not link to any school in the locations list (for example a clinic, school safety, or a school they missed)." .
+
+# ---- Canonical classes ---------------------------------------------------------------------------------
+ex:School a owl:Class ; rdfs:comment "A school in the locations list. Its IRI is ex:sch-S<number>; use ex:name to find it by any name." .
+ex:Building a owl:Class ; rdfs:comment "A school building. Its IRI is ex:bldg-<building code>, e.g. ex:bldg-X410; ex:code holds the code." .
+
+# ---- Canonical properties (Derived by the authority rules) ---------------------------------------------
+ex:name a owl:DatatypeProperty ; rdfs:domain ex:School ; rdfs:comment "Derived. Every name any source gives the school (locations list, demographic snapshot, capacity report)." .
+ex:locationName a owl:DatatypeProperty ; rdfs:domain ex:School ; rdfs:comment "Derived (locations list). The school's name in the locations list." .
+ex:category a owl:DatatypeProperty ; rdfs:domain ex:School ; rdfs:comment "Derived (locations list). e.g. Elementary, High school, K-8." .
+ex:primaryBuilding a owl:ObjectProperty ; rdfs:domain ex:School ; rdfs:range ex:Building ; rdfs:comment "Derived (locations list)." .
+ex:code a owl:DatatypeProperty ; rdfs:domain ex:Building ; rdfs:comment "The building code, e.g. X410." .
+ex:enrolment a owl:DatatypeProperty ; rdfs:comment "Derived. For a Building: total enrolment (capacity report). For a School: total enrolment (demographic snapshot; with no demographic record, the sum of its capacity-report enrolment)." .
+ex:targetCapacity a owl:DatatypeProperty ; rdfs:domain ex:Building ; rdfs:comment "Derived (capacity report)." .
+ex:hasDemographics a owl:DatatypeProperty ; rdfs:domain ex:School ; rdfs:comment "Derived. true if the school has a demographic record." .
+ex:grade_k a owl:DatatypeProperty ; rdfs:comment "Derived (demographic snapshot). Every demographic count is copied to the school under the same name: ex:grade_3k, ex:grade_pk_half_day_full_day, ex:grade_k, ex:grade_1 ... ex:grade_12, ex:female, ex:male, ex:asian, ex:black, ex:hispanic, ex:multi_racial, ex:native_american, ex:white, ex:missing_race_ethnicity_data, ex:students_with_disabilities, ex:english_language_learners; and the text fields ex:poverty, ex:economic_need_index." .
+
+# ---- Definitions (Derived, materialized by the rules) --------------------------------------------------
+ex:hasStudentsIn a owl:ObjectProperty ; rdfs:domain ex:School ; rdfs:range ex:Building ;
+    rdfs:comment "Derived. The school has students in the building: a capacity record of the school at that building with enrolment above 0; a school with no such record has students only in its primary building." .
+ex:affectedIfCloses a owl:ObjectProperty ; rdfs:domain ex:School ; rdfs:range ex:Building ;
+    rdfs:comment "Derived. 'S affectedIfCloses B': S has students in B, so S is affected if B closes." .
+ex:displacedIfCloses a owl:ObjectProperty ; rdfs:domain ex:School ; rdfs:range ex:Building ;
+    rdfs:comment "Derived. 'S displacedIfCloses B': S has students in B and in no other building, so S has no building left if B closes." .
+ex:elementaryStudents a owl:DatatypeProperty ; rdfs:domain ex:School ; rdfs:comment "Derived (demographic snapshot). Students in kindergarten to grade 5." .
+ex:middleStudents a owl:DatatypeProperty ; rdfs:domain ex:School ; rdfs:comment "Derived (demographic snapshot). Students in grades 6 to 8." .
+ex:highStudents a owl:DatatypeProperty ; rdfs:domain ex:School ; rdfs:comment "Derived (demographic snapshot). Students in grades 9 to 12." .
