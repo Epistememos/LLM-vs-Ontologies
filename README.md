@@ -14,6 +14,10 @@ ordinary code carrying the same knowledge. What made the difference was the work
    around the same failure in the Python setup and gave 18 of 53 answers that looked normal but were wrong
    (Experiment 3, exploratory).
 
+A pre-registered re-run with five other models, from a 3B model on my laptop to GPT-4o-mini, broke the ceilings and
+gave the same answer: against code carrying the same knowledge, the ontology was never reliably better. Against prose,
+it was clearly better for the more capable models.
+
 Read more: [research notebook](notebook/blast_radius.ipynb) ·
 [Experiment 1](exp1/README.md) · [Experiment 2](exp2/README.md) · [Experiment 3](exp3/README.md) ·
 [consolidated report](REPORT.md)
@@ -30,6 +34,7 @@ the pre-registered primary tests.*
 | **[Experiment 1](exp1/README.md)** | Does an ontology (RDF + RDFS/OWL schema, queried with SPARQL) beat an LLM alone, and beat Python code given the same schema documentation? | C − B+ = **−0.005** [−0.055, +0.055]: **not supported**. Ontology and documented code tie; both beat the LLM alone (C − A = +0.163 [+0.083, +0.250]) | The ontology arm's failures may partly reflect lower model fluency in SPARQL than in Python (see below) | complete, tag `exp1-final` |
 | **[Experiment 2](exp2/README.md)** | Do *executable* definitions encoded in an ontology (rule-defined classes, materialized before querying) beat the same definitions written as prose? | C2 − B+ = **+0.026** [0.000, +0.071]: **not supported**. Ontology rules and equivalent Python helpers tie exactly (C2 − B++ = 0.000, as predicted) | Ceiling: prose scored 0.97 and both encoded forms 1.00, so little room was left to show a difference | complete, tag `exp2-final` |
 | **[Experiment 3](exp3/README.md)** | Do ontologies pay off with two sources that name the same entities differently (H1), and when definitions change over time (H2)? | C3 − B3 = **0.000** [0.000, 0.000]: **not supported**, both perfect, as expected on ceiling grounds. Both beat the LLM alone (B3 − A3 = C3 − A3 = +0.532 [+0.377, +0.687], two smaller graphs). H2 (exploratory): unchanged C3 broke loudly on all 53 questions, unchanged B3 silently on 18; after 4 changed code lines each, B3 0.981, C3 1.000 | Ceiling: both resolving setups were perfect, so the test could not have shown a difference either way. H2 is two changes, tried once each | complete |
+| **[Cross-model re-run](#cross-model-re-run-does-it-hold-with-other-models)** | Do the three primary tests come out the same way with five other models, from 3B to GPT-4o-mini? | Ontology vs equivalent code (C3 − B3): **no reliable advantage for any model** (Mistral 24B −0.125, contradicted; the rest include 0). Ontology vs prose: **better for 2 of 5 models** in Experiment 1 and **3 of 5** in Experiment 2 | Results count only when the same direction appears for at least 2 of the 5 models. The two smallest models often failed to produce a usable answer when they had to write code or queries | complete, TEST, 3 repeats |
 
 All differences are mean paired F1 differences on the pre-registered exam questions, with 95% bootstrap confidence
 intervals. The condition codes (A, B, B+, C, ...) are explained in the [legend](#condition-codes).
@@ -78,9 +83,9 @@ tested that, what I found, and what I think it means.
 
 **Large language model (LLM).** The kind of AI behind chat assistants. It reads text and writes text. It is very
 good with language, but it can make mistakes when it has to keep track of many precise facts at once, such as a long
-list of which system depends on which. All experiments here use one model, Anthropic's Haiku 4.5
+list of which system depends on which. Experiments 1-3 use one model, Anthropic's Haiku 4.5
 (`claude-haiku-4-5-20251001`), run at temperature 0, which makes answers nearly deterministic; every response is also
-cached.
+cached. A later re-run repeats all three with five other models.
 
 **Infrastructure as a map.** A company's technology looks like a map of connected points: *services* (the software
 that does the work, like a checkout service), *databases* (where data is stored), *teams* that own them, *regions*
@@ -288,6 +293,55 @@ exp3/LOG3.md or exp3/README.md; do not assume context length without checking. -
 
 Details: [Experiment 3 write-up](exp3/README.md), [pre-registration](exp3/PREREG_EXP3.md).
 
+### Cross-model re-run: does it hold with other models?
+
+**Setup.** All three experiments used one model, and Experiments 2 and 3 ended at a ceiling. So I re-ran all three,
+unchanged, with five other models: one small model on my laptop (Llama 3.2 3B, via Ollama) and four hosted models
+(Llama 3.1 8B, Mistral Small 3.2 24B, Qwen 2.5 72B and GPT-4o-mini, via OpenRouter). Same questions, prompts, tools,
+scoring and primary tests; only the model changed. Every exam question was asked three times and the scores averaged.
+I pre-registered the study first, and a mid-study change of models was pre-registered as an amendment before any of
+the new models had answered. Because there are 15 tests (5 models × 3), a single result counts only if at least 2 of
+the 5 models point the same way.
+
+**Results** (pre-registered primary tests; bold = the confidence interval excludes zero):
+
+| Test | Llama 3B | Llama 8B | Mistral 24B | Qwen 72B | GPT-4o-mini | Verdict |
+|---|---|---|---|---|---|---|
+| Exp 1: ontology vs code + manual (C − B+) | +0.08 | +0.08 | +0.04 | **+0.14** | **+0.25** | ontology better (2 of 5) |
+| Exp 2: ontology rules vs prose (C2 − B+) | 0.00 | **+0.43** | +0.02 | **+0.46** | **+0.41** | ontology better (3 of 5) |
+| Exp 3: ontology vs equivalent code (C3 − B3) | +0.01 | +0.10 | **−0.13** | −0.05 | −0.02 | no difference (1 of 5, tentative) |
+
+Mean scores, next to Haiku 4.5's (Exp 1 on the reasoning questions, Exp 2 on failure and rule questions, Exp 3 on
+cross-source questions; AI alone in Exp 3 on the two smaller companies only):
+
+| Model | Exp 1: A / B+ / C | Exp 2: B+ / B++ / C2 | Exp 3: A3 / B3 / C3 |
+|---|---|---|---|
+| Haiku 4.5 (Experiments 1-3) | 0.77 / 0.94 / 0.94 | 0.97 / 1.00 / 1.00 | 0.47 / 1.00 / 1.00 |
+| Llama 3.2 3B (local) | 0.19 / 0.03 / 0.11 | 0.04 / 0.27 / 0.04 | 0.46 / 0.15 / 0.16 |
+| Llama 3.1 8B | 0.18 / 0.14 / 0.21 | 0.14 / 0.46 / 0.57 | 0.28 / 0.29 / 0.39 |
+| Mistral Small 3.2 24B | 0.43 / 0.50 / 0.54 | 0.62 / 0.82 / 0.63 | 0.37 / 0.80 / 0.67 |
+| Qwen 2.5 72B | 0.14 / 0.61 / 0.75 | 0.54 / 0.94 / 1.00 | 0.51 / 0.97 / 0.92 |
+| GPT-4o-mini | 0.42 / 0.28 / 0.53 | 0.48 / 0.91 / 0.89 | 0.39 / 0.88 / 0.86 |
+
+- **The ceilings broke, and the main result held.** With room to differ, no model did reliably better with the ontology
+  than with code carrying the same knowledge (Experiment 2's B++ and Experiment 3's B3). Mistral did reliably worse
+  with it, mostly because a third of its SPARQL queries failed to parse. Counting Haiku, that is six models.
+- **Against prose, the ontology helped the more capable models.** Qwen and GPT-4o-mini gained in Experiment 1, and
+  three models gained a lot in Experiment 2 (+0.41 to +0.46). In Experiment 2 the precomputed Python helpers (B++)
+  gave about the same gain, so this is the gain from precomputed definitions, as with Haiku, not from the ontology form.
+- **For the smallest models, the tools were the obstacle.** Llama 3B produced a usable answer only 18-39% of the time
+  when it had to write Python or SPARQL, so it scored better reading the raw data alone (0.46 against 0.15-0.16 in
+  Experiment 3). Llama 8B gained nothing from either resolved form over reading the raw sources.
+- **One of my predictions was wrong.** I expected the ontology to do worse than code + manual in Experiment 1 for the
+  smaller models, because SPARQL is harder to write than Python. It came out positive or flat for all five.
+- **Caveat on "AI alone":** Qwen often answered Experiment 1's AI-alone questions with a bare list instead of the
+  required answer format, so those answers scored 0 under the pre-registered rules (36% parsed). Its large gap over
+  the AI alone there (+0.60) is mostly a formatting failure, not a reasoning one.
+- **Repeats:** the local model gave identical answers on all three repeats; the hosted models varied, which is why
+  every score is an average of three.
+
+Details: [pre-registration](crossmodel/PREREG_CROSSMODEL.md), [log](crossmodel/LOG.md).
+
 ---
 
 ## What this means for ontologies
@@ -344,8 +398,10 @@ support that approach and where they cut against it. It is commentary and infere
 
 - **The data is synthetic.** The companies are generated by a program. Real infrastructure is messier in ways a
   generator cannot fully imitate.
-- **One AI model.** All results come from Haiku 4.5. A stronger or weaker model might behave differently.
-- **One run per question** in Experiments 1 and 2, three in Experiment 3. Small differences could be noise.
+- **Few models, none at the frontier.** Experiments 1-3 used Haiku 4.5; the re-run added five models up to Qwen 2.5
+  72B and GPT-4o-mini. A much stronger model might behave differently.
+- **One run per question** in Experiments 1 and 2 with Haiku, three in Experiment 3 and in the cross-model re-run.
+  Small differences could be noise.
 - **I built everything.** I wrote the generator, the questions, the answer key and every tool the AI setups used.
   That makes it easier to keep the comparisons fair, but it also means the questions fit the tools by construction.
 - **Small numbers.** Each experiment has a few dozen exam questions, so breakdowns by size or question type are
@@ -368,13 +424,12 @@ bootstrap CIs for model comparisons). Do not add unverified references. -->
 
 ## Future work
 
-The three experiments could not separate the conditions, mostly because both arms were given perfect knowledge and hit
-a ceiling. A possible Experiment 4 that could separate them:
+With Haiku, the three experiments could not separate the conditions, mostly because both arms were given perfect
+knowledge and hit a ceiling. The cross-model re-run moved the ceiling by changing the model and still found no
+advantage for the ontology over equivalent code. A possible Experiment 4 that tests what was left out:
 
 - **Imperfect, noisy entity resolution.** Give both arms a resolution layer that is wrong some of the time, and measure
   how resolution errors propagate into answers and whether either arm can detect them.
-- **Several models of different strengths, with repeated runs**, so the result does not hinge on one model's fluency
-  and the ceiling can be moved by model choice rather than by tuning the questions.
 - **Questions outside the precomputed vocabulary**, where neither the helpers nor the rules already hold the answer.
 - **An ontology arm with Python + rdflib** instead of SPARQL only, to remove the SPARQL-fluency confound seen in
   Experiment 1.
@@ -438,6 +493,11 @@ exp3/                    Experiment 3 (complete): two conflicting sources, chang
   data/ results/         cmdb_*.json, monitoring_*.json, questions.json, rdf/, h2/; raw responses
   data/hidden/           canonical graphs, entity-resolution keys, answer keys (never shown to any condition)
   h2/                    H2 change test: make_h2.py run_h2.py verify_h2.py, edited artifacts, results
+crossmodel/              re-run of Experiments 1-3 with five other models
+  PREREG_CROSSMODEL.md LOG.md
+  ollama_llm.py openrouter_llm.py   drop-ins for exp1's llm.call (local Ollama, hosted OpenRouter)
+  run_crossmodel.py score_crossmodel.py run_all.ps1 run_hosted.ps1
+  results/               raw responses per model, experiment, condition and repeat; run logs
 notebook/                research notebook across experiments; summary_ci.png
 tools/                   verify_frozen.py, run_exp2_check_docs.py, summary_figure.py
 REPORT.md                consolidated technical report on all three experiments
@@ -470,6 +530,7 @@ python exp3/h2/verify_h2.py                      # exp3 H2 edited artifacts repr
 python exp1/score.py test                        # exp1 tables and the paired bootstrap
 python exp2/score2.py test                       # exp2 cluster and per-question bootstraps
 python exp3/analyze3.py                          # exp3 pre-registered TEST analysis
+python crossmodel/score_crossmodel.py --model qwen/qwen-2.5-72b-instruct --exp 3   # cross-model, per model and experiment
 python tools/summary_figure.py                   # the summary figure; checks every CI against the write-ups
 ```
 
@@ -507,6 +568,11 @@ so re-runs of completed experiments cost nothing. Raw responses for every questi
 - **Model and run dates:** `claude-haiku-4-5-20251001` (set in `exp1/llm.py`) at temperature 0 throughout. TEST
   results were committed on 2026-10-08 (Experiment 1), 2026-10-16 (Experiment 2) and 2026-10-21 (Experiment 3, TEST
   run from 2026-10-20; H2 from 2026-10-20 to 2026-10-21, per `exp3/LOG3.md`), per [PROGRESS.md](PROGRESS.md).
+- **Cross-model re-run:** pre-registered in `crossmodel/PREREG_CROSSMODEL.md` (committed 2026-11-06, a few minutes
+  after the TEST run started, as logged), amended on 2026-11-08 before any hosted model answered; its code is hashed
+  and checked by `tools/verify_frozen.py`. TEST ran from 2026-11-06 to 2026-11-19. The local model is the 4-bit Ollama
+  build identified by its digest; hosted calls record the host that answered. Every stop, restart and deviation is in
+  `crossmodel/LOG.md`.
 - **Cost:** Experiment 1 $3.08, Experiment 2 $0.84, Experiment 3 $4.07 (DEV pilot $0.68, TEST $2.22, H2 $1.17); $7.99 in
-  total.
+  total. Cross-model re-run: $4.23 in OpenRouter charges recorded with the saved answers (the local model is free).
 
