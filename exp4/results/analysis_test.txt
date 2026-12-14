@@ -1,0 +1,128 @@
+﻿
+### claude-haiku-4-5-20251001, test: 444 records, repeats [np.int64(1), np.int64(2)]
+                   records  mean_f1  parsed  caveat  silent_error
+condition stratum                                                
+A4        clean         36    1.000     1.0   0.000         0.000
+          h3            16    1.000     1.0   0.125         0.000
+B4        clean        108    1.000     1.0   0.019         0.000
+          exposed       40    0.667     1.0   0.000         0.400
+          h3            48    1.000     1.0   0.000         0.000
+C4        clean        108    1.000     1.0   0.000         0.000
+          exposed       40    0.676     1.0   0.000         0.400
+          h3            48    0.917     1.0   0.000         0.083
+  H1  C4 - B4, F1, clean cross (primary)       +0.000 [+0.000, +0.000] (97.5%)  n=45  not supported (CI includes 0)
+  H2  C4 - B4, silent-error rate, exposed (primary) +0.000 [+0.000, +0.000] (97.5%)  n=20  not supported (CI includes 0)
+      C4 - B4, F1, exposed (error propagation) +0.010 [+0.000, +0.029] (95.0%)  n=20  not supported (CI includes 0)
+  H3  C4 - B4, F1, H3 (exploratory)            -0.083 [-0.208, +0.000] (95.0%)  n=24  not supported (CI includes 0)
+      C4 - B4, F1, controls (descriptive)      +0.000 [+0.000, +0.000] (95.0%)  n=9  not supported (CI includes 0)
+      B4 - A4, F1, District 1 (descriptive)    +0.000 [+0.000, +0.000] (95.0%)  n=26  not supported (CI includes 0)
+      C4 - A4, F1, District 1 (descriptive)    -0.038 [-0.115, +0.000] (95.0%)  n=26  not supported (CI includes 0)
+  without 1 question(s) answered correctly closed-book:
+      H1 again                                 +0.000 [+0.000, +0.000] (97.5%)  n=45  not supported (CI includes 0)
+      H3 again                                 -0.083 [-0.208, +0.000] (95.0%)  n=24  not supported (CI includes 0)
+  mean F1 by kind and condition:
+condition                    A4     B4     C4
+stratum kind                                 
+clean   bldg_students       1.0  1.000  1.000
+        cohabitants         1.0  1.000  1.000
+        displaced_band      1.0  1.000  1.000
+        displaced_category  1.0  1.000  1.000
+        displaced_ell       1.0  1.000  1.000
+        primary_count       1.0  1.000  1.000
+        still_housed        1.0  1.000  1.000
+exposed cohabitants         NaN  0.667  0.667
+        displaced_band      NaN  0.500  0.500
+        displaced_category  NaN  0.917  0.964
+        displaced_ell       NaN  0.750  0.750
+        still_housed        NaN  0.500  0.500
+h3      charter_affected    1.0  1.000  0.833
+        largest_displaced   1.0  1.000  1.000
+        primary_elsewhere   1.0  1.000  0.833
+        serves_grade12      1.0  1.000  1.000
+
+### openai/gpt-4o-mini, test: 444 records, repeats [np.int64(1), np.int64(2)]
+                   records  mean_f1  parsed  caveat  silent_error
+condition stratum                                                
+A4        clean         36    0.525   1.000   1.000         0.000
+          h3            16    0.542   1.000   0.750         0.000
+B4        clean        108    0.991   1.000   0.000         0.009
+          exposed       40    0.650   1.000   0.000         0.400
+          h3            48    0.646   0.854   0.000         0.354
+C4        clean        108    0.723   0.898   0.028         0.333
+          exposed       40    0.443   0.975   0.000         0.600
+          h3            48    0.763   1.000   0.000         0.271
+  H1  C4 - B4, F1, clean cross (primary)       -0.243 [-0.363, -0.134] (97.5%)  n=45  contradicted
+  H2  C4 - B4, silent-error rate, exposed (primary) +0.200 [+0.000, +0.425] (97.5%)  n=20  not supported (CI includes 0)
+      C4 - B4, F1, exposed (error propagation) -0.207 [-0.392, -0.040] (95.0%)  n=20  contradicted
+  H3  C4 - B4, F1, H3 (exploratory)            +0.117 [-0.008, +0.263] (95.0%)  n=24  not supported (CI includes 0)
+      C4 - B4, F1, controls (descriptive)      -0.389 [-0.500, -0.222] (95.0%)  n=9  contradicted
+      B4 - A4, F1, District 1 (descriptive)    +0.335 [+0.115, +0.547] (95.0%)  n=26  supported
+      C4 - A4, F1, District 1 (descriptive)    +0.193 [-0.054, +0.422] (95.0%)  n=26  not supported (CI includes 0)
+  without 1 question(s) answered correctly closed-book:
+      H1 again                                 -0.243 [-0.363, -0.134] (97.5%)  n=45  contradicted
+      H3 again                                 +0.117 [-0.008, +0.263] (95.0%)  n=24  not supported (CI includes 0)
+  mean F1 by kind and condition:
+condition                      A4     B4     C4
+stratum kind                                   
+clean   bldg_students       1.000  1.000  0.500
+        cohabitants         0.000  1.000  0.506
+        displaced_band      0.500  1.000  0.944
+        displaced_category  0.648  1.000  0.778
+        displaced_ell       0.000  1.000  1.000
+        primary_count       1.000  1.000  0.667
+        still_housed        1.000  0.944  0.500
+exposed cohabitants           NaN  0.667  0.214
+        displaced_band        NaN  0.500  0.500
+        displaced_category    NaN  0.833  0.375
+        displaced_ell         NaN  0.750  0.750
+        still_housed          NaN  0.500  0.375
+h3      charter_affected    0.500  0.167  0.167
+        largest_displaced   0.000  1.000  1.000
+        primary_elsewhere   1.000  1.000  0.917
+        serves_grade12      0.667  0.417  0.967
+
+### qwen/qwen-2.5-72b-instruct, test: 444 records, repeats [np.int64(1), np.int64(2)]
+                   records  mean_f1  parsed  caveat  silent_error
+condition stratum                                                
+A4        clean         36    0.772   1.000   0.389         0.111
+          h3            16    0.792   0.938   0.500         0.000
+B4        clean        108    0.991   0.991   0.000         0.009
+          exposed       40    0.667   1.000   0.000         0.400
+          h3            48    0.688   0.854   0.000         0.312
+C4        clean        108    0.926   1.000   0.000         0.074
+          exposed       40    0.626   1.000   0.000         0.450
+          h3            48    0.554   1.000   0.000         0.479
+  H1  C4 - B4, F1, clean cross (primary)       -0.089 [-0.178, -0.022] (97.5%)  n=45  contradicted
+  H2  C4 - B4, silent-error rate, exposed (primary) +0.050 [+0.000, +0.125] (97.5%)  n=20  not supported (CI includes 0)
+      C4 - B4, F1, exposed (error propagation) -0.040 [-0.115, +0.019] (95.0%)  n=20  not supported (CI includes 0)
+  H3  C4 - B4, F1, H3 (exploratory)            -0.133 [-0.342, +0.083] (95.0%)  n=24  not supported (CI includes 0)
+      C4 - B4, F1, controls (descriptive)      +0.056 [+0.000, +0.167] (95.0%)  n=9  not supported (CI includes 0)
+      B4 - A4, F1, District 1 (descriptive)    +0.049 [-0.147, +0.241] (95.0%)  n=26  not supported (CI includes 0)
+      C4 - A4, F1, District 1 (descriptive)    +0.011 [-0.173, +0.186] (95.0%)  n=26  not supported (CI includes 0)
+  without 3 question(s) answered correctly closed-book:
+      H1 again                                 -0.089 [-0.178, -0.022] (97.5%)  n=45  contradicted
+      H3 again                                 -0.133 [-0.342, +0.083] (95.0%)  n=24  not supported (CI includes 0)
+  mean F1 by kind and condition:
+condition                      A4     B4     C4
+stratum kind                                   
+clean   bldg_students       1.000  1.000  1.000
+        cohabitants         0.574  1.000  0.556
+        displaced_band      0.667  1.000  1.000
+        displaced_category  0.722  1.000  1.000
+        displaced_ell       0.667  1.000  1.000
+        primary_count       1.000  0.917  1.000
+        still_housed        1.000  1.000  1.000
+exposed cohabitants           NaN  0.667  0.417
+        displaced_band        NaN  0.500  0.500
+        displaced_category    NaN  0.917  0.964
+        displaced_ell         NaN  0.750  0.750
+        still_housed          NaN  0.500  0.500
+h3      charter_affected    1.000  0.167  0.167
+        largest_displaced   0.500  1.000  0.583
+        primary_elsewhere   1.000  1.000  0.500
+        serves_grade12      0.667  0.583  0.967
+
+### Across models (a direction counts if it holds for at least 2 of 3)
+  H1: supported 0, contradicted 2 of 3 -> C4 below B4
+  H2: supported 0, contradicted 0 of 3 -> no consistent direction
+  H3: supported 0, contradicted 0 of 3 -> no consistent direction
