@@ -396,6 +396,21 @@ schools the rules missed. Three models (Haiku 4.5, GPT-4o-mini, Qwen 2.5 72B) an
 
 Details: [Experiment 4 write-up](exp4/README.md), [pre-registration](exp4/PREREG_EXP4.md), [log](exp4/LOG4.md).
 
+### Exploratory: what the nulls rule out, and where the errors come from
+
+These analyses were **not pre-registered**; they re-read the committed results (notebook, section 13), comparing the
+ontology with code carrying the same knowledge in every study.
+
+- **Only one tie is a proven equivalence.** In Experiment 1 the ontology and documented code are equal within about
+  ±0.05, and a real difference of about 0.08 would almost surely have been seen. The perfect-score ties of
+  Experiments 2 and 3 prove nothing either way, and elsewhere the intervals are too wide to call the forms equal.
+- **Pooled across the nine cleanest model runs, the ontology form is slightly worse:** −0.042 [−0.082, −0.003]. The
+  effect varies a lot by model (I² ≈ 0.75): near zero for models that write SPARQL well, negative for those that do
+  not.
+- **Experiment 4's accuracy is almost exactly r × q**, where r is how often the shared matching layer is right and q
+  how often the model's program reproduces the tools' answer. The ontology only ever lowered q (GPT-4o-mini: 0.63
+  against 0.99); r, the bigger lever, belongs to the matching layer both forms share.
+
 ---
 
 ## What this means for ontologies

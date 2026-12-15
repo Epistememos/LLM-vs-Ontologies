@@ -161,6 +161,26 @@ correctly closed-book changed nothing.
 **Deviation.** A run stopped by hand restarted in the background, so 949 TEST answers were saved twice; the first saved
 answer counts (pre-registered: saved answers are never replaced) and the others are archived in `exp4/results/`.
 
+### Exploratory analyses across studies (not pre-registered)
+
+Section 13 of the [notebook](notebook/blast_radius.ipynb) re-reads the committed results for every comparison of the
+ontology with code carrying the same knowledge (Experiment 1's C − B+, Experiment 2's C2 − B++, Experiment 3's
+C3 − B3, the same two in the cross-model re-run, Experiment 4's C4 − B4), with the experiments' own bootstraps.
+
+- **Equivalence and power.** Using TOST at 5% (the 90% interval inside ±δ) and the minimum detectable effect at 80%
+  power (2.8 × the bootstrap standard error), only Experiment 1 supports an equivalence claim: within ±0.048, with an
+  MDE of 0.079. The perfect-score ties of Experiments 2 and 3 have zero variance and say nothing about equivalence;
+  every other comparison has a margin between 0.10 and 0.36.
+- **Meta-analysis.** A DerSimonian-Laird random-effects pool of the nine C3 − B3 and C4 − B4 runs gives
+  **−0.042 [−0.082, −0.003]**, τ = 0.045, I² = 0.78; without the two Haiku ceiling runs, −0.065 [−0.138, +0.007]; over
+  all sixteen comparisons, −0.028 [−0.056, 0.000]. The runs share questions within an experiment, so they are not
+  independent, and the zero-variance runs' standard errors were floored at 0.01.
+- **Error decomposition (Experiment 4).** With r the share of questions on which the tools' own answer is right and q
+  the share of answers that reproduce it, observed accuracy is within a few points of r × q in every model, condition
+  and stratum. On clean and h3 questions r = 1, so every error is a program error (GPT-4o-mini: q = 0.63 for C4 against
+  0.99 for B4). On exposed questions r = 0.6; every wrong B4 answer repeated the tools' wrong answer, and C4 added
+  program errors on top.
+
 ## 3. What each study ruled out
 
 | Possible explanation for "ontologies help" | Tested by | Outcome |
